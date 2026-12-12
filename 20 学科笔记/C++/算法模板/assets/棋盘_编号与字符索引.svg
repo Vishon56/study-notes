@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" role="img">
+<title>棋盘：编号、行列下标、字符是三种不同信息</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B7791F"/></marker></defs>
+<rect width="980" height="470" rx="18" fill="#F7F3E8"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#253041">
+<text x="32" y="43" font-size="25" font-weight="700">棋盘：编号、行列下标、字符是三种不同信息</text>
+<text x="32" y="75" font-size="16">vector&lt;string&gt; board(3)；每行读一个字符串。这里画的是逻辑坐标。</text>
+<text x="128" y="110" font-size="17" fill="#253041" font-weight="400">col=0</text>
+<text x="240" y="110" font-size="17" fill="#253041" font-weight="400">col=1</text>
+<text x="352" y="110" font-size="17" fill="#253041" font-weight="400">col=2</text>
+<text x="32" y="162" font-size="17" fill="#253041" font-weight="400">row=0</text>
+<rect x="108" y="125" width="100" height="82" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="116" y="149" font-size="13" fill="#253041" font-weight="400">1号  [0][0]</text>
+<text x="146" y="187" font-size="29" fill="#253041" font-weight="700">C</text>
+<rect x="220" y="125" width="100" height="82" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="228" y="149" font-size="13" fill="#253041" font-weight="400">2号  [0][1]</text>
+<text x="258" y="187" font-size="29" fill="#253041" font-weight="700">O</text>
+<rect x="332" y="125" width="100" height="82" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="340" y="149" font-size="13" fill="#253041" font-weight="400">3号  [0][2]</text>
+<text x="370" y="187" font-size="29" fill="#253041" font-weight="700">W</text>
+<text x="32" y="256" font-size="17" fill="#253041" font-weight="400">row=1</text>
+<rect x="108" y="219" width="100" height="82" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="116" y="243" font-size="13" fill="#253041" font-weight="400">4号  [1][0]</text>
+<text x="146" y="281" font-size="29" fill="#253041" font-weight="700">X</text>
+<rect x="220" y="219" width="100" height="82" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="228" y="243" font-size="13" fill="#253041" font-weight="400">5号  [1][1]</text>
+<text x="258" y="281" font-size="29" fill="#253041" font-weight="700">X</text>
+<rect x="332" y="219" width="100" height="82" rx="5" fill="#FFF0CE" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="340" y="243" font-size="13" fill="#253041" font-weight="400">6号  [1][2]</text>
+<text x="370" y="281" font-size="29" fill="#253041" font-weight="700">O</text>
+<text x="32" y="350" font-size="17" fill="#253041" font-weight="400">row=2</text>
+<rect x="108" y="313" width="100" height="82" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="116" y="337" font-size="13" fill="#253041" font-weight="400">7号  [2][0]</text>
+<text x="146" y="375" font-size="29" fill="#253041" font-weight="700">A</text>
+<rect x="220" y="313" width="100" height="82" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="228" y="337" font-size="13" fill="#253041" font-weight="400">8号  [2][1]</text>
+<text x="258" y="375" font-size="29" fill="#253041" font-weight="700">B</text>
+<rect x="332" y="313" width="100" height="82" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="340" y="337" font-size="13" fill="#253041" font-weight="400">9号  [2][2]</text>
+<text x="370" y="375" font-size="29" fill="#253041" font-weight="700">C</text>
+<text x="490" y="143" font-size="23" fill="#253041" font-weight="700">例：访问第 6 号格</text>
+<text x="490" y="188" font-size="21" fill="#253041" font-weight="400">pos = 6 - 1 = 5</text>
+<text x="490" y="228" font-size="21" fill="#253041" font-weight="400">row = 5 / 3 = 1</text>
+<text x="490" y="268" font-size="21" fill="#253041" font-weight="400">col = 5 % 3 = 2</text>
+<text x="490" y="313" font-size="23" fill="#996316" font-weight="700">board[1][2] == &#x27;O&#x27;</text>
+<text x="38" y="428" font-size="18" fill="#253041" font-weight="400">一般式：row=(num-1)/cols，col=(num-1)%cols；反向：num=row*cols+col+1。</text>
+</g></svg>

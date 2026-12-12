@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="740" viewBox="0 0 1120 740" role="img" aria-labelledby="title desc">
+<title id="title">每轮清零：scores 只记本轮，maxi 累计整场</title><desc id="desc">反例：1 位朋友、2 轮，对手两轮都出 S。每轮三种选择 S/P/R 的得分都是 [1, 0, 2]。</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#A76815"/></marker></defs>
+<rect width="1120" height="740" rx="18" fill="#F7F3E8"/>
+<g font-family="Microsoft YaHei, sans-serif">
+<text x="30" y="43" fill="#253041" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" text-anchor="start">每轮清零：scores 只记本轮，maxi 累计整场</text>
+<text x="30" y="76" fill="#596779" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" text-anchor="start">反例：1 位朋友、2 轮，对手两轮都出 S。每轮三种选择 S/P/R 的得分都是 [1, 0, 2]。</text>
+<rect x="28" y="105" width="518" height="528" rx="10" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="48" y="145" fill="#BB4545" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" text-anchor="start">旧错误：scores 放在 i 循环外</text>
+<rect x="574" y="105" width="518" height="528" rx="10" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="594" y="145" fill="#247653" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" text-anchor="start">当前正确：scores 放在 i 循环内</text>
+<text x="48" y="184" fill="#BB4545" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start">只在整场开始时初始化一次</text>
+<text x="594" y="184" fill="#247653" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start">每轮开始创建 3 个值为 0 的元素</text>
+<text x="48" y="235" fill="#253041" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" text-anchor="start">第 1 轮结束：scores</text>
+<g data-row="bad_round1" data-values="1|0|2">
+<text x="106.0" y="258" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="72" y="267" width="63" height="46" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="103.5" y="298" fill="#BB4545" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">1</text>
+<text x="174.0" y="258" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<rect x="140" y="267" width="63" height="46" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="171.5" y="298" fill="#BB4545" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">0</text>
+<text x="242.0" y="258" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">2</text>
+<rect x="208" y="267" width="63" height="46" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="239.5" y="298" fill="#BB4545" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">2</text>
+</g>
+<text x="48" y="355" fill="#BB4545" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" font-weight="700" text-anchor="start">maxi = 0 + 2 = 2</text>
+<text x="48" y="409" fill="#253041" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" text-anchor="start">第 2 轮继续累加旧分数：</text>
+<g data-row="bad_round2" data-values="2|0|4">
+<text x="106.0" y="434" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="72" y="443" width="63" height="46" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="103.5" y="474" fill="#BB4545" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">2</text>
+<text x="174.0" y="434" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<rect x="140" y="443" width="63" height="46" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="171.5" y="474" fill="#BB4545" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">0</text>
+<text x="242.0" y="434" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">2</text>
+<rect x="208" y="443" width="63" height="46" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="239.5" y="474" fill="#BB4545" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">4</text>
+</g>
+<text x="48" y="533" fill="#BB4545" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" font-weight="700" text-anchor="start">maxi = 2 + 4 = 6</text>
+<text x="48" y="580" fill="#BB4545" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start">两轮最多 4 分，得到 6 分说明重复统计。</text>
+<text x="594" y="235" fill="#253041" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" text-anchor="start">第 1 轮结束：scores</text>
+<g data-row="good_round1" data-values="1|0|2">
+<text x="652.0" y="258" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="618" y="267" width="63" height="46" rx="5" fill="#E8F3EA" stroke="#247653" stroke-width="1.4"/>
+<text x="649.5" y="298" fill="#247653" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">1</text>
+<text x="720.0" y="258" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<rect x="686" y="267" width="63" height="46" rx="5" fill="#E8F3EA" stroke="#247653" stroke-width="1.4"/>
+<text x="717.5" y="298" fill="#247653" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">0</text>
+<text x="788.0" y="258" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">2</text>
+<rect x="754" y="267" width="63" height="46" rx="5" fill="#E8F3EA" stroke="#247653" stroke-width="1.4"/>
+<text x="785.5" y="298" fill="#247653" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">2</text>
+</g>
+<text x="594" y="355" fill="#247653" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" font-weight="700" text-anchor="start">maxi = 0 + 2 = 2</text>
+<text x="594" y="409" fill="#253041" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" text-anchor="start">第 2 轮先回到 [0,0,0]，再统计：</text>
+<g data-row="good_round2" data-values="1|0|2">
+<text x="652.0" y="434" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<rect x="618" y="443" width="63" height="46" rx="5" fill="#E8F3EA" stroke="#247653" stroke-width="1.4"/>
+<text x="649.5" y="474" fill="#247653" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">1</text>
+<text x="720.0" y="434" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<rect x="686" y="443" width="63" height="46" rx="5" fill="#E8F3EA" stroke="#247653" stroke-width="1.4"/>
+<text x="717.5" y="474" fill="#247653" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">0</text>
+<text x="788.0" y="434" fill="#596779" font-family="Consolas, Microsoft YaHei, monospace" font-size="15" font-weight="400" text-anchor="middle">2</text>
+<rect x="754" y="443" width="63" height="46" rx="5" fill="#E8F3EA" stroke="#247653" stroke-width="1.4"/>
+<text x="785.5" y="474" fill="#247653" font-family="Consolas, Microsoft YaHei, monospace" font-size="24" font-weight="700" text-anchor="middle">2</text>
+</g>
+<text x="594" y="533" fill="#247653" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" font-weight="700" text-anchor="start">maxi = 2 + 2 = 4</text>
+<text x="594" y="580" fill="#247653" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" text-anchor="start">每轮只记当轮得分，不沿用上一轮。</text>
+<text x="32" y="679" fill="#253041" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" text-anchor="start">vector&lt;int&gt; scores(3) 本身就会初始化为 0；关键是这句在哪个循环层级执行。</text>
+<text x="32" y="714" fill="#596779" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" text-anchor="start">sven_score、maxi 在轮次循环外；scores 在轮次循环内、朋友循环外。</text>
+</g></svg>

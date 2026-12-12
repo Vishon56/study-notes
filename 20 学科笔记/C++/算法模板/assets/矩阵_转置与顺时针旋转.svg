@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="460" viewBox="0 0 1040 460" role="img">
+<title>矩阵转置和顺时针 90°：输出尺寸相同，位置不同</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B7791F"/></marker></defs>
+<rect width="1040" height="460" rx="18" fill="#F7F3E8"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#253041">
+<text x="32" y="43" font-size="25" font-weight="700">矩阵转置和顺时针 90°：输出尺寸相同，位置不同</text>
+<text x="32" y="75" font-size="16">旧矩阵 a 为 2×3；两个结果 b 都是 3×2。高亮追踪旧元素 2。</text>
+<text x="50" y="116" font-size="20" fill="#253041" font-weight="700">输入 a：2×3</text>
+<text x="83" y="138" font-size="14" fill="#253041" font-weight="400">c0</text>
+<text x="144" y="138" font-size="14" fill="#253041" font-weight="400">c1</text>
+<text x="205" y="138" font-size="14" fill="#253041" font-weight="400">c2</text>
+<text x="36" y="184" font-size="14" fill="#253041" font-weight="400">r0</text>
+<rect x="65" y="150" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="85" y="186" font-size="23" fill="#253041" font-weight="400">1</text>
+<rect x="126" y="150" width="55" height="55" rx="5" fill="#FFF0CE" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="146" y="186" font-size="23" fill="#253041" font-weight="400">2</text>
+<rect x="187" y="150" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="207" y="186" font-size="23" fill="#253041" font-weight="400">3</text>
+<text x="36" y="245" font-size="14" fill="#253041" font-weight="400">r1</text>
+<rect x="65" y="211" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="85" y="247" font-size="23" fill="#253041" font-weight="400">4</text>
+<rect x="126" y="211" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="146" y="247" font-size="23" fill="#253041" font-weight="400">5</text>
+<rect x="187" y="211" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="207" y="247" font-size="23" fill="#253041" font-weight="400">6</text>
+<text x="390" y="116" font-size="20" fill="#253041" font-weight="700">转置：3×2</text>
+<text x="428" y="138" font-size="14" fill="#253041" font-weight="400">c0</text>
+<text x="489" y="138" font-size="14" fill="#253041" font-weight="400">c1</text>
+<text x="381" y="184" font-size="14" fill="#253041" font-weight="400">r0</text>
+<rect x="410" y="150" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="430" y="186" font-size="23" fill="#253041" font-weight="400">1</text>
+<rect x="471" y="150" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="491" y="186" font-size="23" fill="#253041" font-weight="400">4</text>
+<text x="381" y="245" font-size="14" fill="#253041" font-weight="400">r1</text>
+<rect x="410" y="211" width="55" height="55" rx="5" fill="#FFF0CE" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="430" y="247" font-size="23" fill="#253041" font-weight="400">2</text>
+<rect x="471" y="211" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="491" y="247" font-size="23" fill="#253041" font-weight="400">5</text>
+<text x="381" y="306" font-size="14" fill="#253041" font-weight="400">r2</text>
+<rect x="410" y="272" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="430" y="308" font-size="23" fill="#253041" font-weight="400">3</text>
+<rect x="471" y="272" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="491" y="308" font-size="23" fill="#253041" font-weight="400">6</text>
+<text x="730" y="116" font-size="20" fill="#253041" font-weight="700">顺时针旋转：3×2</text>
+<text x="768" y="138" font-size="14" fill="#253041" font-weight="400">c0</text>
+<text x="829" y="138" font-size="14" fill="#253041" font-weight="400">c1</text>
+<text x="721" y="184" font-size="14" fill="#253041" font-weight="400">r0</text>
+<rect x="750" y="150" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="770" y="186" font-size="23" fill="#253041" font-weight="400">4</text>
+<rect x="811" y="150" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="831" y="186" font-size="23" fill="#253041" font-weight="400">1</text>
+<text x="721" y="245" font-size="14" fill="#253041" font-weight="400">r1</text>
+<rect x="750" y="211" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="770" y="247" font-size="23" fill="#253041" font-weight="400">5</text>
+<rect x="811" y="211" width="55" height="55" rx="5" fill="#FFF0CE" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="831" y="247" font-size="23" fill="#253041" font-weight="400">2</text>
+<text x="721" y="306" font-size="14" fill="#253041" font-weight="400">r2</text>
+<rect x="750" y="272" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="770" y="308" font-size="23" fill="#253041" font-weight="400">6</text>
+<rect x="811" y="272" width="55" height="55" rx="5" fill="#FFFFFF" stroke="#8D99A3" stroke-width="1.5"/>
+<text x="831" y="308" font-size="23" fill="#253041" font-weight="400">3</text>
+<line x1="265" y1="210" x2="365" y2="210" stroke="#B7791F" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M 250 260 L 280 350 L 700 350 L 720 260" fill="none" stroke="#B7791F" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="42" y="382" font-size="20" fill="#253041" font-weight="400">旧元素 2 位于 (0,1)：转置后到 (1,0)；顺时针旋转后到 (1,1)。</text>
+<text x="42" y="424" font-size="20" fill="#253041" font-weight="400">搬运公式：转置 b[c][r]=a[r][c]；旋转 b[c][n-1-r]=a[r][c]。</text>
+</g></svg>

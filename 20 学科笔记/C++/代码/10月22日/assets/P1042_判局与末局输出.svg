@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+<title id="title">判局与末局：达到目标且领先两分，才结束一局</title><desc id="desc">以 11 分制为例。每个球先更新比分，再判断；记录结束时仍要输出当前局。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#A76815"/></marker></defs>
+<rect width="1120" height="680" rx="18" fill="#F7F3E8"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#253041">
+<text x="30" y="43" font-size="27" fill="#253041" font-weight="700">判局与末局：达到目标且领先两分，才结束一局</text>
+<text x="30" y="76" font-size="17" fill="#596779" font-weight="400">以 11 分制为例。每个球先更新比分，再判断；记录结束时仍要输出当前局。</text>
+<rect x="28" y="104" width="1064" height="80" rx="12" fill="#EAF3F7" stroke="#A1BEC9" stroke-width="1.4"/>
+<text x="48" y="153" font-size="25" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace">(win &gt;= num || lose &gt;= num) &amp;&amp; abs(win - lose) &gt;= 2</text>
+<text x="48" y="230" font-size="21" fill="#253041" font-weight="700">比分</text>
+<text x="254" y="230" font-size="21" fill="#253041" font-weight="700">至少一方达到 11</text>
+<text x="510" y="230" font-size="21" fill="#253041" font-weight="700">分差至少 2</text>
+<text x="789" y="230" font-size="21" fill="#253041" font-weight="700">结束一局？</text>
+<rect x="28" y="252" width="1064" height="56" rx="6" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="48" y="288" font-size="22" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">2 : 0</text>
+<text x="254" y="288" font-size="22" fill="#253041" font-weight="400">否</text>
+<text x="510" y="288" font-size="22" fill="#253041" font-weight="400">是</text>
+<text x="789" y="288" font-size="22" fill="#253041" font-weight="700">否</text>
+<rect x="28" y="316" width="1064" height="56" rx="6" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="48" y="352" font-size="22" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">11 : 10</text>
+<text x="254" y="352" font-size="22" fill="#253041" font-weight="400">是</text>
+<text x="510" y="352" font-size="22" fill="#253041" font-weight="400">否</text>
+<text x="789" y="352" font-size="22" fill="#253041" font-weight="700">否</text>
+<rect x="28" y="380" width="1064" height="56" rx="6" fill="#E8F3EA" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="48" y="416" font-size="22" fill="#247653" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">12 : 10</text>
+<text x="254" y="416" font-size="22" fill="#247653" font-weight="400">是</text>
+<text x="510" y="416" font-size="22" fill="#247653" font-weight="400">是</text>
+<text x="789" y="416" font-size="22" fill="#247653" font-weight="700">是</text>
+<text x="32" y="492" font-size="22" fill="#253041" font-weight="700">刚好结束一局后立刻遇到 E：</text>
+<rect x="28" y="517" width="326" height="83" rx="12" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<rect x="398" y="517" width="312" height="83" rx="12" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<rect x="754" y="517" width="338" height="83" rx="12" fill="#E8F3EA" stroke="#A5C9AF" stroke-width="1.4"/>
+<text x="48" y="552" font-size="21" fill="#253041" font-weight="400">最后一球后 11:0</text>
+<text x="48" y="582" font-size="20" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">输出 11:0</text>
+<text x="418" y="552" font-size="21" fill="#253041" font-weight="400">比分清零，新局开始</text>
+<text x="418" y="582" font-size="20" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">win = lose = 0</text>
+<text x="774" y="552" font-size="21" fill="#253041" font-weight="400">遇到 E，退出模拟循环</text>
+<text x="774" y="582" font-size="20" fill="#247653" font-weight="700">循环外输出 0:0</text>
+<path d="M361 559L389 559" stroke="#A76815" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+<path d="M717 559L745 559" stroke="#A76815" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+<text x="32" y="645" font-size="21" fill="#253041" font-weight="700">函数最后的 cout 不能省：它负责输出还没结束的当前局，也包括刚开始的 0:0。</text>
+</g></svg>

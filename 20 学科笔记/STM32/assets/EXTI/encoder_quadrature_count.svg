@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1210" viewBox="0 0 2400 1210">
+<rect x="0" y="0" width="2400" height="1210" fill="#101722"/>
+<text x="70" y="91.75" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="55" fill="#edf3fb">两路相位怎样变成 +1 / −1</text>
+<text x="70" y="166.9" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="34" fill="#b3c5d9">A = PB0，B = PB1；以下是理想逻辑序列，未测得实物转向与波形。</text>
+<rect x="80" y="255" width="1080" height="730" fill="#1c2939"/>
+<text x="115" y="330.4" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="44" fill="#8ad6ab">当前代码累计 +1</text>
+<text x="115" y="416.15" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="39" fill="#edf3fb">11 → 01 → 00 → 10 → 11</text>
+<text x="115" y="535.85" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="31" fill="#b3c5d9">A / PB0</text>
+<line x1="325" y1="490" x2="470" y2="490" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="470" y1="490" x2="470" y2="565" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="470" y1="565" x2="615" y2="565" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="615" y1="565" x2="615" y2="565" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="615" y1="565" x2="760" y2="565" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="760" y1="565" x2="760" y2="490" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="760" y1="490" x2="905" y2="490" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="905" y1="490" x2="905" y2="490" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="905" y1="490" x2="1050" y2="490" stroke="#8ad6ab" stroke-width="6"/>
+<text x="115" y="705.85" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="31" fill="#b3c5d9">B / PB1</text>
+<line x1="325" y1="660" x2="470" y2="660" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="470" y1="660" x2="470" y2="660" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="470" y1="660" x2="615" y2="660" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="615" y1="660" x2="615" y2="735" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="615" y1="735" x2="760" y2="735" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="760" y1="735" x2="760" y2="735" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="760" y1="735" x2="905" y2="735" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="905" y1="735" x2="905" y2="660" stroke="#8ad6ab" stroke-width="6"/>
+<line x1="905" y1="660" x2="1050" y2="660" stroke="#8ad6ab" stroke-width="6"/>
+<text x="115" y="891.9" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="34" fill="#8ad6ab">B 下降时 A = 0，进入 EXTI1 加一</text>
+<rect x="1240" y="255" width="1080" height="730" fill="#1c2939"/>
+<text x="1275" y="330.4" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="44" fill="#f2bd78">当前代码累计 −1</text>
+<text x="1275" y="416.15" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="39" fill="#edf3fb">11 → 10 → 00 → 01 → 11</text>
+<text x="1275" y="535.85" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="31" fill="#b3c5d9">A / PB0</text>
+<line x1="1485" y1="490" x2="1630" y2="490" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1630" y1="490" x2="1630" y2="490" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1630" y1="490" x2="1775" y2="490" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1775" y1="490" x2="1775" y2="565" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1775" y1="565" x2="1920" y2="565" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1920" y1="565" x2="1920" y2="565" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1920" y1="565" x2="2065" y2="565" stroke="#f2bd78" stroke-width="6"/>
+<line x1="2065" y1="565" x2="2065" y2="490" stroke="#f2bd78" stroke-width="6"/>
+<line x1="2065" y1="490" x2="2210" y2="490" stroke="#f2bd78" stroke-width="6"/>
+<text x="1275" y="705.85" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="31" fill="#b3c5d9">B / PB1</text>
+<line x1="1485" y1="660" x2="1630" y2="660" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1630" y1="660" x2="1630" y2="735" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1630" y1="735" x2="1775" y2="735" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1775" y1="735" x2="1775" y2="735" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1775" y1="735" x2="1920" y2="735" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1920" y1="735" x2="1920" y2="660" stroke="#f2bd78" stroke-width="6"/>
+<line x1="1920" y1="660" x2="2065" y2="660" stroke="#f2bd78" stroke-width="6"/>
+<line x1="2065" y1="660" x2="2065" y2="660" stroke="#f2bd78" stroke-width="6"/>
+<line x1="2065" y1="660" x2="2210" y2="660" stroke="#f2bd78" stroke-width="6"/>
+<text x="1275" y="891.9" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="34" fill="#f2bd78">A 下降时 B = 0，进入 EXTI0 减一</text>
+<text x="80" y="1084.75" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="35" fill="#b3c5d9">这里只统计满足条件的下降沿；每圈计数须按实际编码器与本算法标定。</text>
+</svg>

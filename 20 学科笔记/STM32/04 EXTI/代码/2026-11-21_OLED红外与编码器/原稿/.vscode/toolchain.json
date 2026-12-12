@@ -1,0 +1,8 @@
+{
+  "uv4": "D:/keil/UV4/UV4.exe",
+  "armclang": "D:/keil/ARM/ARMCLANG/bin/armclang.exe",
+  "programmer": "D:/STM32/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin/STM32_Programmer_CLI.exe",
+  "clangd": "C:/Users/reng9/AppData/Local/stm32cube/bundles/st-arm-clangd/21.1.0+st.2/bin/starm-clangd.exe",
+  "intellisenseInclude": "D:/STM32/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/arm-none-eabi/include",
+  "sharedLibrary": "D:/STM32/goat-hardware"
+}

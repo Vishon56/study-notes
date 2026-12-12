@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="670" viewBox="0 0 1100 670" role="img"><title>P1838：题目编号、棋盘坐标与玩家标记</title><desc>棋盘逻辑坐标从零开始。题目编号减一后除以三、对三取余，得到行列。格内保存的是玩家标记。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#566477"/></marker></defs>
+<rect width="1100" height="670" fill="#F7F3E8"/>
+<text x="40" y="52" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="32" fill="#9B5F11" text-anchor="start" font-weight="700">先找格子，再写玩家</text>
+<text x="40" y="91" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="23" fill="#253041" text-anchor="start" font-weight="400">位置回答“在哪里”，格内数值回答“是谁”。</text>
+<text x="60" y="137" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="21" fill="#566477" text-anchor="start" font-weight="400">列 col →</text>
+<text x="60" y="220" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="21" fill="#566477" text-anchor="start" font-weight="400">行 row = 0</text>
+<rect x="225" y="163" width="145" height="116" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-row="0" data-col="0" data-number="1"/>
+<text x="297" y="202" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="25" fill="#253041" text-anchor="middle" font-weight="700">编号 1</text>
+<text x="297" y="241" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="400">board[0][0]</text>
+<rect x="380" y="163" width="145" height="116" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-row="0" data-col="1" data-number="2"/>
+<text x="452" y="202" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="25" fill="#253041" text-anchor="middle" font-weight="700">编号 2</text>
+<text x="452" y="241" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="400">board[0][1]</text>
+<rect x="535" y="163" width="145" height="116" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-row="0" data-col="2" data-number="3"/>
+<text x="607" y="202" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="25" fill="#253041" text-anchor="middle" font-weight="700">编号 3</text>
+<text x="607" y="241" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="400">board[0][2]</text>
+<text x="60" y="346" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="21" fill="#566477" text-anchor="start" font-weight="400">行 row = 1</text>
+<rect x="225" y="289" width="145" height="116" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-row="1" data-col="0" data-number="4"/>
+<text x="297" y="328" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="25" fill="#253041" text-anchor="middle" font-weight="700">编号 4</text>
+<text x="297" y="367" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="400">board[1][0]</text>
+<rect x="380" y="289" width="145" height="116" rx="9" fill="#FFF0DF" stroke="#A84B15" stroke-width="1.5" data-row="1" data-col="1" data-number="5"/>
+<text x="452" y="328" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="25" fill="#253041" text-anchor="middle" font-weight="700">编号 5</text>
+<text x="452" y="367" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="400">board[1][1]</text>
+<rect x="535" y="289" width="145" height="116" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-row="1" data-col="2" data-number="6"/>
+<text x="607" y="328" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="25" fill="#253041" text-anchor="middle" font-weight="700">编号 6</text>
+<text x="607" y="367" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="400">board[1][2]</text>
+<text x="60" y="472" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="21" fill="#566477" text-anchor="start" font-weight="400">行 row = 2</text>
+<rect x="225" y="415" width="145" height="116" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-row="2" data-col="0" data-number="7"/>
+<text x="297" y="454" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="25" fill="#253041" text-anchor="middle" font-weight="700">编号 7</text>
+<text x="297" y="493" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="400">board[2][0]</text>
+<rect x="380" y="415" width="145" height="116" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-row="2" data-col="1" data-number="8"/>
+<text x="452" y="454" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="25" fill="#253041" text-anchor="middle" font-weight="700">编号 8</text>
+<text x="452" y="493" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="400">board[2][1]</text>
+<rect x="535" y="415" width="145" height="116" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-row="2" data-col="2" data-number="9"/>
+<text x="607" y="454" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="25" fill="#253041" text-anchor="middle" font-weight="700">编号 9</text>
+<text x="607" y="493" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="400">board[2][2]</text>
+<text x="735" y="168" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="23" fill="#253041" text-anchor="start" font-weight="700">以第一次落子 “5” 为例</text>
+<text x="735" y="214" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">str[0] = &#x27;5&#x27;</text>
+<text x="735" y="258" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">pos = &#x27;5&#x27; - &#x27;0&#x27; - 1 = 4</text>
+<text x="735" y="302" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">row = 4 / 3 = 1</text>
+<text x="735" y="346" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">col = 4 % 3 = 1</text>
+<text x="735" y="390" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">player = 0 % 2 = 0</text>
+<text x="735" y="434" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">board[1][1] = 0;</text>
+<rect x="40" y="578" width="1020" height="55" rx="9" fill="#E8EEE8" stroke="#226846" stroke-width="1.5" />
+<text x="60" y="614" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">标记约定：-1 = 空格，0 = 小 a，1 = uim；此图是逻辑坐标，并非物理内存布局。</text>
+<text x="297" y="137" font-family="Microsoft YaHei" font-size="23" fill="#566477" text-anchor="middle">0</text><text x="452" y="137" font-family="Microsoft YaHei" font-size="23" fill="#566477" text-anchor="middle">1</text><text x="607" y="137" font-family="Microsoft YaHei" font-size="23" fill="#566477" text-anchor="middle">2</text></svg>

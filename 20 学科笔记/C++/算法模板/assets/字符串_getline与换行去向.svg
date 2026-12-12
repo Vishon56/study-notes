@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-labelledby="title desc">
+<title id="title">getline：换行被取走，字符串里没有自动保存它</title><desc id="desc">例子使用 getline(cin, status)，每轮随后执行 line += status。蓝色是数据，红色是换行标记。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#A76815"/></marker></defs>
+<rect width="1120" height="720" rx="18" fill="#F7F3E8"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#253041">
+<text x="30" y="43" font-size="27" fill="#253041" font-weight="700">getline：换行被取走，字符串里没有自动保存它</text>
+<text x="30" y="76" font-size="17" fill="#596779" font-weight="400">例子使用 getline(cin, status)，每轮随后执行 line += status。蓝色是数据，红色是换行标记。</text>
+<text x="32" y="128" font-size="21" fill="#253041" font-weight="700">输入流</text>
+<g data-row="input_stream" data-sequence="W|W|W|\n|L|W|E|\n" data-start="0">
+<text x="255.0" y="100" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">0</text>
+<rect x="220" y="109" width="66" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="253.0" y="138" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="325.0" y="100" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">1</text>
+<rect x="290" y="109" width="66" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="323.0" y="138" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="395.0" y="100" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">2</text>
+<rect x="360" y="109" width="66" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="393.0" y="138" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="465.0" y="100" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">3</text>
+<rect x="430" y="109" width="66" height="44" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="463.0" y="138" font-size="23" fill="#BB4545" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">\n</text>
+<text x="535.0" y="100" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">4</text>
+<rect x="500" y="109" width="66" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="533.0" y="138" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">L</text>
+<text x="605.0" y="100" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">5</text>
+<rect x="570" y="109" width="66" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="603.0" y="138" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="675.0" y="100" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">6</text>
+<rect x="640" y="109" width="66" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="673.0" y="138" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">E</text>
+<text x="745.0" y="100" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">7</text>
+<rect x="710" y="109" width="66" height="44" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="743.0" y="138" font-size="23" fill="#BB4545" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">\n</text>
+</g>
+<text x="220" y="181" font-size="17" fill="#596779" font-weight="400">图中的 \n 表示一个换行符，不是反斜杠与 n 两个输入字符。</text>
+<rect x="28" y="205" width="1064" height="165" rx="12" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="48" y="240" font-size="22" fill="#253041" font-weight="700">第 1 次 getline</text>
+<text x="48" y="281" font-size="20" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">status =</text>
+<g data-row="getline_first" data-sequence="W|W|W" data-start="0">
+<text x="230.0" y="243" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">0</text>
+<rect x="206" y="252" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="228.0" y="281" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="278.0" y="243" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">1</text>
+<rect x="254" y="252" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="276.0" y="281" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="326.0" y="243" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">2</text>
+<rect x="302" y="252" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="324.0" y="281" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+</g>
+<text x="415" y="282" font-size="20" fill="#BB4545" font-weight="400">遇到第一个 \n：取走并丢弃，本次读取结束。</text>
+<text x="48" y="337" font-size="21" fill="#247653" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">line += status  →  line = &quot;WWW&quot;；下一次读取从 L 开始。</text>
+<rect x="28" y="389" width="1064" height="165" rx="12" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="48" y="424" font-size="22" fill="#253041" font-weight="700">第 2 次 getline</text>
+<text x="48" y="465" font-size="20" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">status =</text>
+<g data-row="getline_second" data-sequence="L|W|E" data-start="0">
+<text x="230.0" y="427" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">0</text>
+<rect x="206" y="436" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="228.0" y="465" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">L</text>
+<text x="278.0" y="427" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">1</text>
+<rect x="254" y="436" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="276.0" y="465" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="326.0" y="427" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">2</text>
+<rect x="302" y="436" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="324.0" y="465" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">E</text>
+</g>
+<text x="415" y="466" font-size="20" fill="#BB4545" font-weight="400">再丢弃第二个 \n；status 本身仍不含换行。</text>
+<text x="48" y="521" font-size="21" fill="#247653" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">line += status  →  line = &quot;WWWLWE&quot;</text>
+<rect x="28" y="578" width="1064" height="108" rx="12" fill="#EAF3F7" stroke="#A1BEC9" stroke-width="1.4"/>
+<text x="48" y="613" font-size="21" fill="#237494" font-weight="700">读取成功与有没有换行、是不是空串，是不同的问题。</text>
+<text x="48" y="648" font-size="20" fill="#253041" font-weight="400">getline 返回输入流引用；while 判断流状态。成功读到空行也会进入循环。</text>
+</g></svg>

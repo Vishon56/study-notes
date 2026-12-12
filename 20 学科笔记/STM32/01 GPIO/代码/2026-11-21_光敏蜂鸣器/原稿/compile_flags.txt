@@ -1,0 +1,13 @@
+--target=arm-none-eabi
+-mcpu=cortex-m3
+-mthumb
+-std=c99
+-DSTM32F10X_MD
+-DUSE_STDPERIPH_DRIVER
+-Istd_periph_driver/inc
+-Iuser
+-Imy_lib
+-Imy_lib/font
+-IHardware
+-isystem
+D:/STM32/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/arm-none-eabi/include

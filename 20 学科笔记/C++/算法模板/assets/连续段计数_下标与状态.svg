@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img"><title>cat dog：下标、当前判断、旧状态、新状态与计数</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#496879"/></marker></defs>
+<rect width="1000" height="760" rx="18" fill="#F7F3E8"/>
+<text x="40" y="50" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#253041" text-anchor="start" font-weight="700">cat dog：到底在哪个位置执行 cnt++？</text>
+<text x="40" y="91" font-family="Consolas, Microsoft YaHei, monospace" font-size="20" fill="#253041" text-anchor="start" font-weight="400">string str = &quot;cat dog&quot;;   bool inWord = false;   int cnt = 0;</text>
+<text x="40" y="138" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="400">下标 i</text>
+<text x="252" y="138" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" fill="#253041" text-anchor="middle" font-weight="400">0</text>
+<rect x="210" y="157" width="84" height="67" rx="12" fill="#DFEFE4" stroke="#608975" stroke-width="2"/>
+<text x="252" y="201" font-family="Consolas, Microsoft YaHei, monospace" font-size="31" fill="#253041" text-anchor="middle" font-weight="400">c</text>
+<text x="252" y="258" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#946215" text-anchor="middle" font-weight="700">新段 +1</text>
+<text x="352" y="138" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" fill="#253041" text-anchor="middle" font-weight="400">1</text>
+<rect x="310" y="157" width="84" height="67" rx="12" fill="#E2EBF5" stroke="#9FAAAE" stroke-width="2"/>
+<text x="352" y="201" font-family="Consolas, Microsoft YaHei, monospace" font-size="31" fill="#253041" text-anchor="middle" font-weight="400">a</text>
+<text x="452" y="138" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" fill="#253041" text-anchor="middle" font-weight="400">2</text>
+<rect x="410" y="157" width="84" height="67" rx="12" fill="#E2EBF5" stroke="#9FAAAE" stroke-width="2"/>
+<text x="452" y="201" font-family="Consolas, Microsoft YaHei, monospace" font-size="31" fill="#253041" text-anchor="middle" font-weight="400">t</text>
+<text x="552" y="138" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" fill="#253041" text-anchor="middle" font-weight="400">3</text>
+<rect x="510" y="157" width="84" height="67" rx="12" fill="#E5EBED" stroke="#9FAAAE" stroke-width="2"/>
+<text x="552" y="201" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#253041" text-anchor="middle" font-weight="400">空格</text>
+<text x="652" y="138" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" fill="#253041" text-anchor="middle" font-weight="400">4</text>
+<rect x="610" y="157" width="84" height="67" rx="12" fill="#DFEFE4" stroke="#608975" stroke-width="2"/>
+<text x="652" y="201" font-family="Consolas, Microsoft YaHei, monospace" font-size="31" fill="#253041" text-anchor="middle" font-weight="400">d</text>
+<text x="652" y="258" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#946215" text-anchor="middle" font-weight="700">新段 +1</text>
+<text x="752" y="138" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" fill="#253041" text-anchor="middle" font-weight="400">5</text>
+<rect x="710" y="157" width="84" height="67" rx="12" fill="#E2EBF5" stroke="#9FAAAE" stroke-width="2"/>
+<text x="752" y="201" font-family="Consolas, Microsoft YaHei, monospace" font-size="31" fill="#253041" text-anchor="middle" font-weight="400">o</text>
+<text x="852" y="138" font-family="Consolas, Microsoft YaHei, monospace" font-size="23" fill="#253041" text-anchor="middle" font-weight="400">6</text>
+<rect x="810" y="157" width="84" height="67" rx="12" fill="#E2EBF5" stroke="#9FAAAE" stroke-width="2"/>
+<text x="852" y="201" font-family="Consolas, Microsoft YaHei, monospace" font-size="31" fill="#253041" text-anchor="middle" font-weight="400">g</text>
+<text x="40" y="199" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="start" font-weight="400">str[i]</text>
+<text x="40" y="310" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="400">当前是字母</text>
+<line x1="205" y1="327" x2="910" y2="327" stroke="#D4D8D3"/>
+<text x="40" y="371" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="400">旧 inWord</text>
+<line x1="205" y1="388" x2="910" y2="388" stroke="#D4D8D3"/>
+<text x="40" y="432" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="400">是否加1</text>
+<line x1="205" y1="449" x2="910" y2="449" stroke="#D4D8D3"/>
+<text x="40" y="493" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="400">新 inWord</text>
+<line x1="205" y1="510" x2="910" y2="510" stroke="#D4D8D3"/>
+<text x="40" y="554" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="400">cnt</text>
+<line x1="205" y1="571" x2="910" y2="571" stroke="#D4D8D3"/>
+<text x="252" y="310" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">true</text>
+<text x="252" y="371" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">false</text>
+<text x="252" y="432" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">加1</text>
+<text x="252" y="493" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">true</text>
+<text x="252" y="554" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">1</text>
+<text x="352" y="310" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="352" y="371" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="352" y="432" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">不加</text>
+<text x="352" y="493" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="352" y="554" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">1</text>
+<text x="452" y="310" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="452" y="371" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="452" y="432" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">不加</text>
+<text x="452" y="493" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="452" y="554" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">1</text>
+<text x="552" y="310" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">false</text>
+<text x="552" y="371" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="552" y="432" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">不加</text>
+<text x="552" y="493" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">false</text>
+<text x="552" y="554" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">1</text>
+<text x="652" y="310" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">true</text>
+<text x="652" y="371" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">false</text>
+<text x="652" y="432" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">加1</text>
+<text x="652" y="493" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">true</text>
+<text x="652" y="554" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#946215" text-anchor="middle" font-weight="700">2</text>
+<text x="752" y="310" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="752" y="371" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="752" y="432" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">不加</text>
+<text x="752" y="493" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="752" y="554" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">2</text>
+<text x="852" y="310" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="852" y="371" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="852" y="432" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">不加</text>
+<text x="852" y="493" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">true</text>
+<text x="852" y="554" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">2</text>
+<rect x="40" y="605" width="920" height="112" rx="12" fill="#FFF7DB" stroke="#C69C49" stroke-width="2"/>
+<text x="60" y="637" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="400">字母判断通过：i = 0、1、2、4、5、6</text>
+<text x="60" y="668" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="700">同时满足“当前是字母，而且旧 inWord 为 false”：只有 i = 0、4</text>
+<text x="60" y="699" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#253041" text-anchor="start" font-weight="400">这里只展示 str.size() 范围内的字符；不展开底层容量或末尾终止字符。</text>
+</svg>

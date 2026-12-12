@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="990" viewBox="0 0 1200 990" role="img" aria-labelledby="title desc">
+<title id="title">多次查询复用子问题答案</title><desc id="desc">依次查询w(1,1,1)、w(2,2,2)、w(2,2,2)，先缓存2，再在四项合并中复用它并缓存4，最后只查表返回4。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#66829d"/></marker></defs>
+<rect width="1200" height="990" rx="22" fill="#f5f8fc"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="40" y="56" font-size="32" fill="#152740" font-weight="700" text-anchor="start">P1464 · 03  不同输入，共用同一本答案登记册</text>
+<text x="40" y="94" font-size="20" fill="#50637a" font-weight="400" text-anchor="start">以下是依赖关系图，不规定加法各子调用的实际先后；每次都复用 while 外的 saved。</text>
+<rect x="40" y="145" width="1120" height="130" rx="14" fill="#edf4ff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="64" y="185" font-size="27" fill="#2765b2" font-weight="700" text-anchor="start">第1组：w(1,1,1)</text>
+<text x="64" y="228" font-size="28" fill="#152740" font-weight="700" text-anchor="start">四个边界答案：1 + 1 + 1 - 1 = 2</text>
+<text x="720" y="185" font-size="24" fill="#147d74" font-weight="700" text-anchor="start">写 saved[1][1][1] = 2</text>
+<text x="720" y="228" font-size="21" fill="#50637a" font-weight="400" text-anchor="start">本次新计算1格；函数共调用5次。</text>
+<rect x="40" y="322" width="1120" height="354" rx="14" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="64" y="363" font-size="27" fill="#2765b2" font-weight="700" text-anchor="start">第2组：w(2,2,2) 需要四个子答案</text>
+<rect x="65" y="405" width="230" height="144" rx="14" fill="#edf4ff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="180" y="445" font-size="24" fill="#2765b2" font-weight="700" text-anchor="middle">w(1,2,2)</text>
+<text x="180" y="491" font-size="34" fill="#147d74" font-weight="700" text-anchor="middle">2</text>
+<text x="180" y="528" font-size="20" fill="#50637a" font-weight="400" text-anchor="middle">首次计算</text>
+<rect x="345" y="405" width="230" height="144" rx="14" fill="#edf4ff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="460" y="445" font-size="24" fill="#2765b2" font-weight="700" text-anchor="middle">w(1,1,2)</text>
+<text x="460" y="491" font-size="34" fill="#147d74" font-weight="700" text-anchor="middle">2</text>
+<text x="460" y="528" font-size="20" fill="#50637a" font-weight="400" text-anchor="middle">首次计算</text>
+<rect x="625" y="405" width="230" height="144" rx="14" fill="#edf4ff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="740" y="445" font-size="24" fill="#2765b2" font-weight="700" text-anchor="middle">w(1,2,1)</text>
+<text x="740" y="491" font-size="34" fill="#147d74" font-weight="700" text-anchor="middle">2</text>
+<text x="740" y="528" font-size="20" fill="#50637a" font-weight="400" text-anchor="middle">首次计算</text>
+<rect x="905" y="405" width="230" height="144" rx="14" fill="#fff0cd" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="1020" y="445" font-size="24" fill="#ac6509" font-weight="700" text-anchor="middle">w(1,1,1)</text>
+<text x="1020" y="491" font-size="34" fill="#147d74" font-weight="700" text-anchor="middle">2</text>
+<text x="1020" y="528" font-size="20" fill="#50637a" font-weight="400" text-anchor="middle">已有缓存，直接取</text>
+<text x="320" y="485" font-size="29" fill="#50637a" font-weight="700" text-anchor="middle">+</text>
+<text x="600" y="485" font-size="29" fill="#50637a" font-weight="700" text-anchor="middle">+</text>
+<text x="880" y="485" font-size="29" fill="#50637a" font-weight="700" text-anchor="middle">−</text>
+<text x="65" y="597" font-size="28" fill="#147d74" font-weight="700" text-anchor="start">合并：2 + 2 + 2 - 2 = 4 → 写 saved[2][2][2] = 4</text>
+<text x="65" y="644" font-size="23" fill="#50637a" font-weight="400" text-anchor="start">本次新计算4格；函数共调用17次，其中1次命中旧缓存。</text>
+<line x1="600" y1="281" x2="600" y2="316" stroke="#66829d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="600" y1="682" x2="600" y2="731" stroke="#66829d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="40" y="740" width="1120" height="148" rx="14" fill="#e7f5ef" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="64" y="783" font-size="27" fill="#147d74" font-weight="700" text-anchor="start">第3组：再问 w(2,2,2)</text>
+<text x="64" y="826" font-size="26" fill="#152740" font-weight="700" text-anchor="start">格子里已有4 → 直接返回4，不再展开四个子问题。</text>
+<text x="64" y="866" font-size="23" fill="#50637a" font-weight="400" text-anchor="start">本次新计算0格；函数只调用1次。</text>
+<text x="40" y="948" font-size="25" fill="#152740" font-weight="700" text-anchor="start">记忆化不是删掉递归，而是让已经算过的状态不再重复展开。</text>
+</g></svg>

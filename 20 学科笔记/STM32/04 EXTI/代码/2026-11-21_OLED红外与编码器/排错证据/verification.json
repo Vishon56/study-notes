@@ -1,0 +1,12 @@
+{
+  "flashBytes": 5348,
+  "expectedSha256": "3F6E897506EEA9E27AA32E8EA09A8F506AA719E40A299E1EA6E816364E0EB4DB",
+  "flashSha256": "3F6E897506EEA9E27AA32E8EA09A8F506AA719E40A299E1EA6E816364E0EB4DB",
+  "flashMatches": true,
+  "gpioB_IDR": "0x0000BCB3",
+  "afioExticr1": "0x11",
+  "extiMask": "0x4003",
+  "extiFalling": "0x4003",
+  "nvicEnabled": "0xC0",
+  "cpuHalted": false
+}

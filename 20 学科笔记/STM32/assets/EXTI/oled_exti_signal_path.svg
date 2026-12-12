@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1270" viewBox="0 0 2400 1270">
+<rect x="0" y="0" width="2400" height="1270" fill="#101722"/>
+<text x="70" y="91.75" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="55" fill="#edf3fb">OLED 工程的信号与中断链路</text>
+<text x="70" y="164.4" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="34" fill="#b3c5d9">按当前源码绘制 · PB14 红外计数 / PB0、PB1 编码器 · 原理示意</text>
+<text x="310.0" y="265.1" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="36" fill="#75d9ed">输入引脚</text>
+<text x="750.0" y="265.1" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="36" fill="#75d9ed">AFIO 映射</text>
+<text x="1190.0" y="265.1" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="36" fill="#75d9ed">EXTI 边沿检测</text>
+<text x="1630.0" y="265.1" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="36" fill="#75d9ed">NVIC 调度</text>
+<text x="2070.0" y="265.1" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="36" fill="#75d9ed">中断函数</text>
+<rect x="130" y="340" width="360" height="115" fill="#1c2939"/>
+<text x="310.0" y="407.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">PB14 / 红外</text>
+<rect x="570" y="340" width="360" height="115" fill="#1c2939"/>
+<text x="750.0" y="407.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">EXTI14 ← PB14</text>
+<rect x="1010" y="340" width="360" height="115" fill="#1c2939"/>
+<text x="1190.0" y="407.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">下降沿 1 → 0</text>
+<rect x="1450" y="340" width="360" height="115" fill="#1c2939"/>
+<text x="1630.0" y="407.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">EXTI15_10_IRQn</text>
+<rect x="1890" y="340" width="360" height="115" fill="#1c2939"/>
+<text x="2070.0" y="407.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">CountNumber++</text>
+<line x1="500" y1="398" x2="555" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="537" y1="386" x2="555" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="537" y1="410" x2="555" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="940" y1="398" x2="995" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="977" y1="386" x2="995" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="977" y1="410" x2="995" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1380" y1="398" x2="1435" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1417" y1="386" x2="1435" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1417" y1="410" x2="1435" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1820" y1="398" x2="1875" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1857" y1="386" x2="1875" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1857" y1="410" x2="1875" y2="398" stroke="#75d9ed" stroke-width="5"/>
+<rect x="130" y="540" width="360" height="115" fill="#1c2939"/>
+<text x="310.0" y="607.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">PB0 / 编码器 A</text>
+<rect x="570" y="540" width="360" height="115" fill="#1c2939"/>
+<text x="750.0" y="607.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">EXTI0 ← PB0</text>
+<rect x="1010" y="540" width="360" height="115" fill="#1c2939"/>
+<text x="1190.0" y="607.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">下降沿 1 → 0</text>
+<rect x="1450" y="540" width="360" height="115" fill="#1c2939"/>
+<text x="1630.0" y="607.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">EXTI0_IRQn</text>
+<rect x="1890" y="540" width="360" height="115" fill="#1c2939"/>
+<text x="2070.0" y="607.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">B = 0 时计数 −1</text>
+<line x1="500" y1="598" x2="555" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="537" y1="586" x2="555" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="537" y1="610" x2="555" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="940" y1="598" x2="995" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="977" y1="586" x2="995" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="977" y1="610" x2="995" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1380" y1="598" x2="1435" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1417" y1="586" x2="1435" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1417" y1="610" x2="1435" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1820" y1="598" x2="1875" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1857" y1="586" x2="1875" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1857" y1="610" x2="1875" y2="598" stroke="#75d9ed" stroke-width="5"/>
+<rect x="130" y="740" width="360" height="115" fill="#1c2939"/>
+<text x="310.0" y="807.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">PB1 / 编码器 B</text>
+<rect x="570" y="740" width="360" height="115" fill="#1c2939"/>
+<text x="750.0" y="807.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">EXTI1 ← PB1</text>
+<rect x="1010" y="740" width="360" height="115" fill="#1c2939"/>
+<text x="1190.0" y="807.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">下降沿 1 → 0</text>
+<rect x="1450" y="740" width="360" height="115" fill="#1c2939"/>
+<text x="1630.0" y="807.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">EXTI1_IRQn</text>
+<rect x="1890" y="740" width="360" height="115" fill="#1c2939"/>
+<text x="2070.0" y="807.65" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">A = 0 时计数 +1</text>
+<line x1="500" y1="798" x2="555" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="537" y1="786" x2="555" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="537" y1="810" x2="555" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="940" y1="798" x2="995" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="977" y1="786" x2="995" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="977" y1="810" x2="995" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1380" y1="798" x2="1435" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1417" y1="786" x2="1435" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1417" y1="810" x2="1435" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1820" y1="798" x2="1875" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1857" y1="786" x2="1875" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1857" y1="810" x2="1875" y2="798" stroke="#75d9ed" stroke-width="5"/>
+<rect x="130" y="980" width="2110" height="190" fill="#1c2939"/>
+<text x="170" y="1047.2" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="42" fill="#8ad6ab">红外累计值 → 第 2 行；编码器增量 → Num 累计 → 第 4 行</text>
+<text x="170" y="1121.55" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="33" fill="#b3c5d9">每次处理中检查并清除对应 EXTI 挂起位；OLED 刷新放在主循环。</text>
+</svg>

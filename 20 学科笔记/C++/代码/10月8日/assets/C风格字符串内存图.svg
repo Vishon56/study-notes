@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <style>
+      .bg { fill: #14171d; }
+      .panel { fill: #1d222b; stroke: #343c49; stroke-width: 2; }
+      .title { fill: #f4b860; font: 700 34px "Microsoft YaHei", sans-serif; }
+      .subtitle { fill: #f3f4f6; font: 700 23px "Microsoft YaHei", sans-serif; }
+      .label { fill: #cdd5df; font: 19px "Microsoft YaHei", sans-serif; }
+      .small { fill: #97a3b3; font: 16px "Microsoft YaHei", sans-serif; }
+      .index { fill: #8290a2; font: 15px Consolas, monospace; }
+      .cell { fill: #252c37; stroke: #d9dee7; stroke-width: 2; }
+      .zeroCell { fill: #3a2630; stroke: #ff6b6b; stroke-width: 3; }
+      .value { fill: #f6f7f9; font: 700 28px Consolas, monospace; text-anchor: middle; dominant-baseline: middle; }
+      .zero { fill: #ff7b7b; font: 700 27px Consolas, monospace; text-anchor: middle; dominant-baseline: middle; }
+      .unused { fill: #667283; font: 700 26px Consolas, monospace; text-anchor: middle; dominant-baseline: middle; }
+      .arrow { stroke: #f4b860; stroke-width: 4; fill: none; marker-end: url(#arrowhead); }
+      .good { fill: #a8d98f; font: 700 18px "Microsoft YaHei", sans-serif; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f4b860"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1200" height="900" rx="24"/>
+  <text class="title" x="60" y="62">C 风格字符串：内存里真正保存了什么</text>
+
+  <rect class="panel" x="45" y="90" width="1110" height="205" rx="18"/>
+  <text class="subtitle" x="75" y="132">① char str[] = "abcd";</text>
+  <text class="label" x="75" y="168">双引号初始化会自动在末尾加入终止字符 \0</text>
+  <g transform="translate(320,190)">
+    <text class="index" x="45" y="-12">0</text><text class="index" x="135" y="-12">1</text>
+    <text class="index" x="225" y="-12">2</text><text class="index" x="315" y="-12">3</text>
+    <text class="index" x="405" y="-12">4</text>
+    <rect class="cell" x="0" y="0" width="90" height="68"/><rect class="cell" x="90" y="0" width="90" height="68"/>
+    <rect class="cell" x="180" y="0" width="90" height="68"/><rect class="cell" x="270" y="0" width="90" height="68"/>
+    <rect class="zeroCell" x="360" y="0" width="90" height="68"/>
+    <text class="value" x="45" y="34">a</text><text class="value" x="135" y="34">b</text>
+    <text class="value" x="225" y="34">c</text><text class="value" x="315" y="34">d</text>
+    <text class="zero" x="405" y="34">\0</text>
+  </g>
+  <text class="good" x="820" y="221">strlen(str) = 4</text>
+  <text class="good" x="820" y="252">sizeof(str) = 5</text>
+
+  <rect class="panel" x="45" y="320" width="1110" height="520" rx="18"/>
+  <text class="subtitle" x="75" y="365">② strcat(a, b)：从 a 原来的 \0 位置开始接上 b</text>
+
+  <text class="label" x="75" y="416">调用前　char a[8] = "ab";</text>
+  <g transform="translate(300,390)">
+    <text class="index" x="42" y="-8">0</text><text class="index" x="122" y="-8">1</text><text class="index" x="202" y="-8">2</text>
+    <text class="index" x="282" y="-8">3</text><text class="index" x="362" y="-8">4</text><text class="index" x="442" y="-8">5</text>
+    <text class="index" x="522" y="-8">6</text><text class="index" x="602" y="-8">7</text>
+    <rect class="cell" x="0" y="0" width="80" height="62"/><rect class="cell" x="80" y="0" width="80" height="62"/>
+    <rect class="zeroCell" x="160" y="0" width="80" height="62"/><rect class="cell" x="240" y="0" width="80" height="62"/>
+    <rect class="cell" x="320" y="0" width="80" height="62"/><rect class="cell" x="400" y="0" width="80" height="62"/>
+    <rect class="cell" x="480" y="0" width="80" height="62"/><rect class="cell" x="560" y="0" width="80" height="62"/>
+    <text class="value" x="40" y="31">a</text><text class="value" x="120" y="31">b</text><text class="zero" x="200" y="31">\0</text>
+    <text class="unused" x="280" y="31">·</text><text class="unused" x="360" y="31">·</text><text class="unused" x="440" y="31">·</text>
+    <text class="unused" x="520" y="31">·</text><text class="unused" x="600" y="31">·</text>
+  </g>
+
+  <text class="label" x="75" y="515">源字符串　char b[] = "ABC";</text>
+  <g transform="translate(380,490)">
+    <rect class="cell" x="0" y="0" width="80" height="62"/><rect class="cell" x="80" y="0" width="80" height="62"/>
+    <rect class="cell" x="160" y="0" width="80" height="62"/><rect class="zeroCell" x="240" y="0" width="80" height="62"/>
+    <text class="value" x="40" y="31">A</text><text class="value" x="120" y="31">B</text>
+    <text class="value" x="200" y="31">C</text><text class="zero" x="280" y="31">\0</text>
+  </g>
+
+  <path class="arrow" d="M 705 560 C 705 600, 650 610, 650 640"/>
+  <text class="label" x="725" y="590">连同 b 的 \0 一起复制</text>
+
+  <text class="label" x="75" y="690">调用后　a 的内容变为 "abABC"</text>
+  <g transform="translate(300,665)">
+    <rect class="cell" x="0" y="0" width="80" height="62"/><rect class="cell" x="80" y="0" width="80" height="62"/>
+    <rect class="cell" x="160" y="0" width="80" height="62"/><rect class="cell" x="240" y="0" width="80" height="62"/>
+    <rect class="cell" x="320" y="0" width="80" height="62"/><rect class="zeroCell" x="400" y="0" width="80" height="62"/>
+    <rect class="cell" x="480" y="0" width="80" height="62"/><rect class="cell" x="560" y="0" width="80" height="62"/>
+    <text class="value" x="40" y="31">a</text><text class="value" x="120" y="31">b</text><text class="value" x="200" y="31">A</text>
+    <text class="value" x="280" y="31">B</text><text class="value" x="360" y="31">C</text><text class="zero" x="440" y="31">\0</text>
+    <text class="unused" x="520" y="31">·</text><text class="unused" x="600" y="31">·</text>
+  </g>
+
+  <text class="good" x="75" y="785">容量要求：原 a 长度 2 + b 长度 3 + 终止字符 1 = 至少 6 个 char</text>
+  <text class="small" x="75" y="817">· 表示数组中未使用的位置；它们不属于字符串内容，因为读取遇到第一个 \0 就停止。</text>
+  <text class="small" x="60" y="875">核心：\0 不是字符 '0'，而是数值为 0 的终止字符。</text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="580" viewBox="0 0 1400 580" role="img" aria-labelledby="title desc">
+<title id="title">STM32F103 USART 四种异步帧格式</title>
+<desc id="desc">按时间顺序，从起始位到停止位。8 位字长无校验时 8 位数据，有校验时 7 位数据加 P。9 位字长无校验时 9 位数据，有校验时 8 位数据加 P。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect width="1400" height="580" rx="24" fill="#0f1724"/>
+<path d="M322 137H1171m-11-8 11 8-11 8" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46 338H1354" fill="none" stroke="#34445d" stroke-width="2"/>
+<text x="46" y="66" font-size="40" fill="#edf3ff" text-anchor="start" font-weight="700">STM32F103 USART 的四种异步帧</text>
+<text x="46" y="108" font-size="25" fill="#b9c6d9" text-anchor="start" font-weight="400">启用奇偶校验时，字长中的最后一个位置放 P</text>
+<text x="1179" y="145" font-size="20" fill="#b9c6d9" text-anchor="start" font-weight="400">时间</text>
+<text x="46" y="205" font-size="27" fill="#edf3ff" text-anchor="start" font-weight="700">8 位字长 · 无校验</text>
+<g data-word-length="8" data-parity="0">
+<rect x="322" y="169" width="72" height="55" rx="8" fill="#202c3f" stroke="#50617a" stroke-width="2"/>
+<text x="358" y="205" font-size="24" fill="#e1eafa" text-anchor="middle" font-weight="700">起始</text>
+<rect x="400" y="169" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="436" y="205" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D0</text>
+<rect x="478" y="169" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="514" y="205" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D1</text>
+<rect x="556" y="169" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="592" y="205" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D2</text>
+<rect x="634" y="169" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="670" y="205" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D3</text>
+<rect x="712" y="169" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="748" y="205" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D4</text>
+<rect x="790" y="169" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="826" y="205" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D5</text>
+<rect x="868" y="169" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="904" y="205" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D6</text>
+<rect x="946" y="169" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="982" y="205" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D7</text>
+<rect x="1024" y="169" width="72" height="55" rx="8" fill="#202c3f" stroke="#50617a" stroke-width="2"/>
+<text x="1060" y="205" font-size="24" fill="#e1eafa" text-anchor="middle" font-weight="700">停止</text>
+</g>
+<text x="1220" y="205" font-size="25" fill="#b9e2ff" text-anchor="start" font-weight="700">8 位数据</text>
+<text x="46" y="290" font-size="27" fill="#edf3ff" text-anchor="start" font-weight="700">8 位字长 · 有校验</text>
+<g data-word-length="8" data-parity="1">
+<rect x="322" y="254" width="72" height="55" rx="8" fill="#202c3f" stroke="#50617a" stroke-width="2"/>
+<text x="358" y="290" font-size="24" fill="#e1eafa" text-anchor="middle" font-weight="700">起始</text>
+<rect x="400" y="254" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="436" y="290" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D0</text>
+<rect x="478" y="254" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="514" y="290" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D1</text>
+<rect x="556" y="254" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="592" y="290" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D2</text>
+<rect x="634" y="254" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="670" y="290" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D3</text>
+<rect x="712" y="254" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="748" y="290" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D4</text>
+<rect x="790" y="254" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="826" y="290" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D5</text>
+<rect x="868" y="254" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="904" y="290" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D6</text>
+<rect x="946" y="254" width="72" height="55" rx="8" fill="#48351f" stroke="#f5b858" stroke-width="2"/>
+<text x="982" y="290" font-size="24" fill="#ffda94" text-anchor="middle" font-weight="700">P</text>
+<rect x="1024" y="254" width="72" height="55" rx="8" fill="#202c3f" stroke="#50617a" stroke-width="2"/>
+<text x="1060" y="290" font-size="24" fill="#e1eafa" text-anchor="middle" font-weight="700">停止</text>
+</g>
+<text x="1220" y="290" font-size="25" fill="#b9e2ff" text-anchor="start" font-weight="700">7 位数据</text>
+<text x="46" y="397" font-size="27" fill="#edf3ff" text-anchor="start" font-weight="700">9 位字长 · 无校验</text>
+<g data-word-length="9" data-parity="0">
+<rect x="322" y="361" width="72" height="55" rx="8" fill="#202c3f" stroke="#50617a" stroke-width="2"/>
+<text x="358" y="397" font-size="24" fill="#e1eafa" text-anchor="middle" font-weight="700">起始</text>
+<rect x="400" y="361" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="436" y="397" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D0</text>
+<rect x="478" y="361" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="514" y="397" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D1</text>
+<rect x="556" y="361" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="592" y="397" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D2</text>
+<rect x="634" y="361" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="670" y="397" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D3</text>
+<rect x="712" y="361" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="748" y="397" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D4</text>
+<rect x="790" y="361" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="826" y="397" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D5</text>
+<rect x="868" y="361" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="904" y="397" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D6</text>
+<rect x="946" y="361" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="982" y="397" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D7</text>
+<rect x="1024" y="361" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="1060" y="397" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D8</text>
+<rect x="1102" y="361" width="72" height="55" rx="8" fill="#202c3f" stroke="#50617a" stroke-width="2"/>
+<text x="1138" y="397" font-size="24" fill="#e1eafa" text-anchor="middle" font-weight="700">停止</text>
+</g>
+<text x="1220" y="397" font-size="25" fill="#b9e2ff" text-anchor="start" font-weight="700">9 位数据</text>
+<text x="46" y="482" font-size="27" fill="#edf3ff" text-anchor="start" font-weight="700">9 位字长 · 有校验</text>
+<g data-word-length="9" data-parity="1">
+<rect x="322" y="446" width="72" height="55" rx="8" fill="#202c3f" stroke="#50617a" stroke-width="2"/>
+<text x="358" y="482" font-size="24" fill="#e1eafa" text-anchor="middle" font-weight="700">起始</text>
+<rect x="400" y="446" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="436" y="482" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D0</text>
+<rect x="478" y="446" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="514" y="482" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D1</text>
+<rect x="556" y="446" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="592" y="482" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D2</text>
+<rect x="634" y="446" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="670" y="482" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D3</text>
+<rect x="712" y="446" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="748" y="482" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D4</text>
+<rect x="790" y="446" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="826" y="482" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D5</text>
+<rect x="868" y="446" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="904" y="482" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D6</text>
+<rect x="946" y="446" width="72" height="55" rx="8" fill="#173553" stroke="#3a719d" stroke-width="2"/>
+<text x="982" y="482" font-size="24" fill="#b9e2ff" text-anchor="middle" font-weight="700">D7</text>
+<rect x="1024" y="446" width="72" height="55" rx="8" fill="#48351f" stroke="#f5b858" stroke-width="2"/>
+<text x="1060" y="482" font-size="24" fill="#ffda94" text-anchor="middle" font-weight="700">P</text>
+<rect x="1102" y="446" width="72" height="55" rx="8" fill="#202c3f" stroke="#50617a" stroke-width="2"/>
+<text x="1138" y="482" font-size="24" fill="#e1eafa" text-anchor="middle" font-weight="700">停止</text>
+</g>
+<text x="1220" y="482" font-size="25" fill="#b9e2ff" text-anchor="start" font-weight="700">8 位数据</text>
+<text x="46" y="550" font-size="22" fill="#b9c6d9" text-anchor="start" font-weight="400">D0 先发   ·   P 为校验位   ·   图中均使用 1 个停止位</text>
+</svg>

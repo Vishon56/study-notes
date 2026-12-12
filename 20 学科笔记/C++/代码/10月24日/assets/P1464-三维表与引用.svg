@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+<title id="title">三维缓存的逻辑坐标与引用别名</title><desc id="desc">三维vector每维21格；图只显示a=1平面中b和c的0到3局部。首次求w(1,1,1)后只有该格为2，其余所示格为初始化的-1。memo引用指向原格子。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#66829d"/></marker></defs>
+<rect width="1200" height="920" rx="22" fill="#f5f8fc"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="40" y="56" font-size="32" fill="#152740" font-weight="700" text-anchor="start">P1464 · 02  三个下标定位一个格子，memo只是它的别名</text>
+<text x="40" y="94" font-size="20" fill="#50637a" font-weight="400" text-anchor="start">逻辑索引示意，不是实际地址图；嵌套 vector 不保证整张三维表连续存储。</text>
+<rect x="40" y="145" width="480" height="112" rx="14" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="62" y="178" font-size="22" fill="#2765b2" font-weight="700" text-anchor="start">auto saved = vector(21,</text>
+<text x="62" y="214" font-size="22" fill="#2765b2" font-weight="700" text-anchor="start">    vector(21, vector(21, -1)));</text>
+<text x="62" y="244" font-size="20" fill="#50637a" font-weight="400" text-anchor="start">三层各21个元素；下标都是0～20。</text>
+<text x="600" y="154" font-size="23" fill="#147d74" font-weight="700" text-anchor="start">选 a=1；仅截取 b、c=0～3</text>
+<text x="664" y="191" font-size="21" fill="#50637a" font-weight="400" text-anchor="middle">c=0</text>
+<text x="752" y="191" font-size="21" fill="#50637a" font-weight="400" text-anchor="middle">c=1</text>
+<text x="840" y="191" font-size="21" fill="#50637a" font-weight="400" text-anchor="middle">c=2</text>
+<text x="928" y="191" font-size="21" fill="#50637a" font-weight="400" text-anchor="middle">c=3</text>
+<text x="600" y="252" font-size="21" fill="#50637a" font-weight="400" text-anchor="end">b=0</text>
+<g data-b="0" data-c="0" data-value="-1">
+<rect x="620" y="210" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="664" y="264" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="0" data-c="1" data-value="-1">
+<rect x="708" y="210" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="752" y="264" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="0" data-c="2" data-value="-1">
+<rect x="796" y="210" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="840" y="264" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="0" data-c="3" data-value="-1">
+<rect x="884" y="210" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="928" y="264" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<text x="600" y="340" font-size="21" fill="#50637a" font-weight="400" text-anchor="end">b=1</text>
+<g data-b="1" data-c="0" data-value="-1">
+<rect x="620" y="298" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="664" y="352" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="1" data-c="1" data-value="2">
+<rect x="708" y="298" width="88" height="88" rx="2" fill="#e7f5ef" stroke="#5ca697" stroke-width="1.5"/>
+<text x="752" y="352" font-size="29" fill="#147d74" font-weight="700" text-anchor="middle">2</text>
+</g>
+<g data-b="1" data-c="2" data-value="-1">
+<rect x="796" y="298" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="840" y="352" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="1" data-c="3" data-value="-1">
+<rect x="884" y="298" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="928" y="352" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<text x="600" y="428" font-size="21" fill="#50637a" font-weight="400" text-anchor="end">b=2</text>
+<g data-b="2" data-c="0" data-value="-1">
+<rect x="620" y="386" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="664" y="440" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="2" data-c="1" data-value="-1">
+<rect x="708" y="386" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="752" y="440" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="2" data-c="2" data-value="-1">
+<rect x="796" y="386" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="840" y="440" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="2" data-c="3" data-value="-1">
+<rect x="884" y="386" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="928" y="440" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<text x="600" y="516" font-size="21" fill="#50637a" font-weight="400" text-anchor="end">b=3</text>
+<g data-b="3" data-c="0" data-value="-1">
+<rect x="620" y="474" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="664" y="528" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="3" data-c="1" data-value="-1">
+<rect x="708" y="474" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="752" y="528" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="3" data-c="2" data-value="-1">
+<rect x="796" y="474" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="840" y="528" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<g data-b="3" data-c="3" data-value="-1">
+<rect x="884" y="474" width="88" height="88" rx="2" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="928" y="528" font-size="29" fill="#50637a" font-weight="400" text-anchor="middle">-1</text>
+</g>
+<rect x="40" y="302" width="480" height="104" rx="14" fill="#fff0cd" stroke="#dfb86c" stroke-width="1.5"/>
+<text x="62" y="340" font-size="23" fill="#ac6509" font-weight="700" text-anchor="start">int&amp; memo = saved[1][1][1];</text>
+<text x="62" y="381" font-size="23" fill="#ac6509" font-weight="700" text-anchor="start">memo = 2;   // 直接改原格子</text>
+<line x1="527" y1="310" x2="700" y2="310" stroke="#66829d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="540" y="294" font-size="19" fill="#ac6509" font-weight="400" text-anchor="start">同一对象</text>
+<rect x="40" y="448" width="480" height="150" rx="14" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="62" y="487" font-size="23" fill="#2765b2" font-weight="700" text-anchor="start">saved[1] → 选二维表</text>
+<text x="62" y="528" font-size="23" fill="#152740" font-weight="400" text-anchor="start">再选 [1] 行 → 再选 [1] 列</text>
+<text x="62" y="570" font-size="23" fill="#147d74" font-weight="700" text-anchor="start">memo 不会另建一个答案格子。</text>
+<text x="620" y="600" font-size="21" fill="#50637a" font-weight="400" text-anchor="start">快照：只求完一次 w(1,1,1) 后</text>
+<rect x="40" y="660" width="1120" height="202" rx="14" fill="#ffffff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="64" y="703" font-size="23" fill="#152740" font-weight="400" text-anchor="start">首次 w(1,1,1) = 1 + 1 + 1 - 1 = 2，因此这个格子写入 2。</text>
+<text x="64" y="748" font-size="23" fill="#152740" font-weight="400" text-anchor="start">其余所示格子仍为 -1；含0的边界直接返回，不会自动把表填成1。</text>
+<text x="64" y="793" font-size="23" fill="#152740" font-weight="400" text-anchor="start">未画出的 b、c=4～20 都存在；这只是21×21平面的局部。</text>
+<text x="64" y="838" font-size="23" fill="#ac6509" font-weight="700" text-anchor="start">若去掉 &amp;，memo 成为副本，修改它不会写回 saved[1][1][1]。</text>
+</g></svg>

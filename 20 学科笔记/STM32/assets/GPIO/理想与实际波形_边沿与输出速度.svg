@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="title desc">
+<title id="title">理想方波与实际 GPIO 电压边沿</title><desc id="desc">上部比较理想瞬时跳变和实际有限上升下降；下部标注10%至90%的上升时间与90%至10%的下降时间。时间不按比例，不是实测波形。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect x="0" y="0" width="1600" height="1080" rx="0" fill="#0f1724"/>
+<text x="45" y="68" font-size="41" fill="#eef3fb" font-weight="700" text-anchor="start">数字写入 0 / 1，电压并不会瞬间跳变</text>
+<text x="45" y="112" font-size="25" fill="#b9c6d9" font-weight="400" text-anchor="start">写入值是逻辑要求；引脚电压是随时间变化的物理量。示意图不按实际时间比例。</text>
+<g transform="translate(35,145)">
+<rect x="0" y="0" width="750" height="480" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="25" y="47" font-size="30" fill="#73b8ff" font-weight="700" text-anchor="start">理想：边沿时间看成 0</text>
+<line x1="80" y1="390" x2="690" y2="390" stroke="#b9c6d9" stroke-width="5" stroke-linecap="round"/>
+<polygon points="690.0,390.0 676.0,383.0 676.0,397.0" fill="#b9c6d9"/>
+<line x1="80" y1="390" x2="80" y2="95" stroke="#b9c6d9" stroke-width="5" stroke-linecap="round"/>
+<polygon points="80.0,95.0 73.0,109.0 87.0,109.0" fill="#b9c6d9"/>
+<text x="37" y="98" font-size="21" fill="#b9c6d9" font-weight="400" text-anchor="start">电压</text>
+<text x="654" y="425" font-size="21" fill="#b9c6d9" font-weight="400" text-anchor="start">时间</text>
+<line x1="110" y1="350" x2="200" y2="350" stroke="#73b8ff" stroke-width="5" stroke-linecap="round"/>
+<line x1="200" y1="350" x2="200" y2="170" stroke="#73b8ff" stroke-width="5" stroke-linecap="round"/>
+<line x1="200" y1="170" x2="500" y2="170" stroke="#73b8ff" stroke-width="5" stroke-linecap="round"/>
+<line x1="500" y1="170" x2="500" y2="350" stroke="#73b8ff" stroke-width="5" stroke-linecap="round"/>
+<line x1="500" y1="350" x2="660" y2="350" stroke="#73b8ff" stroke-width="5" stroke-linecap="round"/>
+<text x="200" y="91" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="middle">写 1</text>
+<line x1="200" y1="102" x2="200" y2="144" stroke="#ffd17a" stroke-width="5" stroke-linecap="round"/>
+<polygon points="200.0,144.0 207.0,130.0 193.0,130.0" fill="#ffd17a"/>
+<line x1="200" y1="150" x2="200" y2="365" stroke="#34445d" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="500" y="91" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="middle">写 0</text>
+<line x1="500" y1="102" x2="500" y2="144" stroke="#ffd17a" stroke-width="5" stroke-linecap="round"/>
+<polygon points="500.0,144.0 507.0,130.0 493.0,130.0" fill="#ffd17a"/>
+<line x1="500" y1="150" x2="500" y2="365" stroke="#34445d" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="25" y="457" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">用于逻辑分析，忽略真实的边沿过程。</text>
+</g>
+<g transform="translate(815,145)">
+<rect x="0" y="0" width="750" height="480" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="25" y="47" font-size="30" fill="#76dfb0" font-weight="700" text-anchor="start">实际：切换需要时间</text>
+<line x1="80" y1="390" x2="690" y2="390" stroke="#b9c6d9" stroke-width="5" stroke-linecap="round"/>
+<polygon points="690.0,390.0 676.0,383.0 676.0,397.0" fill="#b9c6d9"/>
+<line x1="80" y1="390" x2="80" y2="95" stroke="#b9c6d9" stroke-width="5" stroke-linecap="round"/>
+<polygon points="80.0,95.0 73.0,109.0 87.0,109.0" fill="#b9c6d9"/>
+<text x="37" y="98" font-size="21" fill="#b9c6d9" font-weight="400" text-anchor="start">电压</text>
+<text x="654" y="425" font-size="21" fill="#b9c6d9" font-weight="400" text-anchor="start">时间</text>
+<line x1="110" y1="350" x2="200" y2="350" stroke="#76dfb0" stroke-width="5" stroke-linecap="round"/>
+<line x1="200" y1="350" x2="320" y2="170" stroke="#76dfb0" stroke-width="5" stroke-linecap="round"/>
+<line x1="320" y1="170" x2="500" y2="170" stroke="#76dfb0" stroke-width="5" stroke-linecap="round"/>
+<line x1="500" y1="170" x2="620" y2="350" stroke="#76dfb0" stroke-width="5" stroke-linecap="round"/>
+<line x1="620" y1="350" x2="660" y2="350" stroke="#76dfb0" stroke-width="5" stroke-linecap="round"/>
+<text x="200" y="91" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="middle">写 1</text>
+<line x1="200" y1="102" x2="200" y2="144" stroke="#ffd17a" stroke-width="5" stroke-linecap="round"/>
+<polygon points="200.0,144.0 207.0,130.0 193.0,130.0" fill="#ffd17a"/>
+<line x1="200" y1="150" x2="200" y2="365" stroke="#34445d" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="500" y="91" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="middle">写 0</text>
+<line x1="500" y1="102" x2="500" y2="144" stroke="#ffd17a" stroke-width="5" stroke-linecap="round"/>
+<polygon points="500.0,144.0 507.0,130.0 493.0,130.0" fill="#ffd17a"/>
+<line x1="500" y1="150" x2="500" y2="365" stroke="#34445d" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="200" y1="137" x2="320" y2="137" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="200" y1="130" x2="200" y2="146" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="320" y1="130" x2="320" y2="146" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<text x="260.0" y="123" font-size="20" fill="#b9c6d9" font-weight="400" text-anchor="middle">上升</text>
+<line x1="320" y1="137" x2="500" y2="137" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="320" y1="130" x2="320" y2="146" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="500" y1="130" x2="500" y2="146" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<text x="410.0" y="123" font-size="20" fill="#b9c6d9" font-weight="400" text-anchor="middle">高电平保持</text>
+<line x1="500" y1="137" x2="620" y2="137" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="500" y1="130" x2="500" y2="146" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="620" y1="130" x2="620" y2="146" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<text x="560.0" y="123" font-size="20" fill="#b9c6d9" font-weight="400" text-anchor="middle">下降</text>
+<text x="25" y="457" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">斜线用于说明；真实边沿可能弯曲、振铃。</text>
+</g>
+<rect x="35" y="650" width="1530" height="310" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="60" y="696" font-size="29" fill="#c6a5ff" font-weight="700" text-anchor="start">数据手册怎样定义 tr / tf？用指定电压百分比测量</text>
+<text x="60" y="748" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">90%</text>
+<line x1="120" y1="740" x2="930" y2="740" stroke="#34445d" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="60" y="868" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">10%</text>
+<line x1="120" y1="860" x2="930" y2="860" stroke="#34445d" stroke-width="2" stroke-dasharray="7 7"/>
+<line x1="130" y1="875" x2="200" y2="875" stroke="#c6a5ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="200" y1="875" x2="350" y2="725" stroke="#c6a5ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="350" y1="725" x2="650" y2="725" stroke="#c6a5ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="650" y1="725" x2="800" y2="875" stroke="#c6a5ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="800" y1="875" x2="910" y2="875" stroke="#c6a5ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="215" y1="885" x2="215" y2="917" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="335" y1="885" x2="335" y2="917" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="215" y1="904" x2="335" y2="904" stroke="#ffd17a" stroke-width="3" stroke-linecap="round"/>
+<line x1="215" y1="898" x2="215" y2="910" stroke="#ffd17a" stroke-width="3" stroke-linecap="round"/>
+<line x1="335" y1="898" x2="335" y2="910" stroke="#ffd17a" stroke-width="3" stroke-linecap="round"/>
+<text x="275.0" y="946" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="middle">tr：10% → 90%</text>
+<line x1="665" y1="885" x2="665" y2="917" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="785" y1="885" x2="785" y2="917" stroke="#b9c6d9" stroke-width="2" stroke-linecap="round"/>
+<line x1="665" y1="904" x2="785" y2="904" stroke="#ffd17a" stroke-width="3" stroke-linecap="round"/>
+<line x1="665" y1="898" x2="665" y2="910" stroke="#ffd17a" stroke-width="3" stroke-linecap="round"/>
+<line x1="785" y1="898" x2="785" y2="910" stroke="#ffd17a" stroke-width="3" stroke-linecap="round"/>
+<text x="725.0" y="946" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="middle">tf：90% → 10%</text>
+<text x="980" y="756" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">电压摆幅：低电平 → 高电平</text>
+<text x="980" y="802" font-size="24" fill="#b9c6d9" font-weight="400" text-anchor="start">阈值口径见具体器件手册。</text>
+<text x="980" y="848" font-size="27" fill="#76dfb0" font-weight="700" text-anchor="start">平台保持 ≠ 边沿切换</text>
+<text x="980" y="894" font-size="24" fill="#b9c6d9" font-weight="400" text-anchor="start">也不是接口规格中的 thold。</text>
+<text x="45" y="1006" font-size="27" fill="#ffd17a" font-weight="400" text-anchor="start">GPIO Speed：影响边沿快慢；HAL_Delay / 定时器：决定状态切换的节奏。</text>
+<text x="45" y="1051" font-size="24" fill="#b9c6d9" font-weight="400" text-anchor="start">示意省略传播延迟；边沿、负载和电压阈值应以具体器件规格或示波器测量为准。</text>
+</svg>

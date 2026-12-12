@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="850" viewBox="0 0 1100 850" role="img"><title>P1838：函数调用与目标玩家</title><desc>main调用isWin检查小a，isWin调用isSame检查目标玩家零。找到一条线后true逐层返回。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#566477"/></marker></defs>
+<rect width="1100" height="850" fill="#F7F3E8"/>
+<text x="40" y="52" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="30" fill="#9B5F11" text-anchor="start" font-weight="700">player 是“本次要检查谁”，不是坐标</text>
+<rect x="45" y="125" width="1010" height="113" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="67" y="165" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="25" fill="#253041" text-anchor="start" font-weight="700">main：isWin(board, 0)</text>
+<text x="67" y="208" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="22" fill="#253041" text-anchor="start" font-weight="400">把玩家标记 0 作为实参交给 isWin。</text>
+<path d="M550,243 L550,278" stroke="#566477" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="45" y="285" width="1010" height="113" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="67" y="325" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="25" fill="#253041" text-anchor="start" font-weight="700">isWin：player = 0</text>
+<text x="67" y="368" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="22" fill="#253041" text-anchor="start" font-weight="400">依次检查 3 行、3 列、2 条对角线。</text>
+<path d="M550,403 L550,438" stroke="#566477" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="45" y="445" width="1010" height="113" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="67" y="485" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="25" fill="#253041" text-anchor="start" font-weight="700">isSame(0, 0, 0, 0)</text>
+<text x="67" y="528" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="22" fill="#253041" text-anchor="start" font-weight="400">目标玩家是 0，三个格子也都是 0 → true。</text>
+<path d="M550,563 L550,598" stroke="#566477" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="45" y="605" width="1010" height="113" rx="9" fill="white" stroke="#226846" stroke-width="1.5" />
+<text x="67" y="645" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="25" fill="#253041" text-anchor="start" font-weight="700">isWin 返回 true → main 输出 xiaoa wins.</text>
+<text x="67" y="688" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="22" fill="#253041" text-anchor="start" font-weight="400">return 先结束当前函数；调用处接到返回值后继续。</text>
+<text x="45" y="777" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="21" fill="#A84B15" text-anchor="start" font-weight="400">isSame(0, -1, -1, -1) = false：三个空格相同，也不等于玩家 0。</text>
+<text x="45" y="818" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">main 的 row/col 与检查函数的 player 是不同局部变量；名字相同也不会自动关联。</text>
+</svg>

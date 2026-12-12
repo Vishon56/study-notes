@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940" role="img" aria-labelledby="title desc">
+<title id="title">推电流与拉电流：推挽输出的两种负载接法</title><desc id="desc">传统电流方向：高电平时由P-MOS经GPIO向外部负载供电；低电平时电流从外部负载流入GPIO并经N-MOS到地。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect x="0" y="0" width="1600" height="940" rx="0" fill="#0f1724"/>
+<text x="45" y="65" font-size="41" fill="#eef3fb" font-weight="700" text-anchor="start">Push / Pull：从 GPIO 看电流的流向</text>
+<text x="45" y="109" font-size="24" fill="#b9c6d9" font-weight="400" text-anchor="start">蓝线为连接，绿色箭头为传统电流方向；有电源、负载和闭合回路，才会形成电流。</text>
+<g transform="translate(35,145)">
+<rect x="0" y="0" width="750" height="690" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="25" y="47" font-size="30" fill="#73b8ff" font-weight="700" text-anchor="start">推 / Source：GPIO 输出 1</text>
+<rect x="25" y="95" width="310" height="430" rx="9" fill="#132035" stroke="#34445d" stroke-width="2"/>
+<text x="45" y="127" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">芯片内部（简化）</text>
+<circle cx="195" cy="300" r="6" fill="#73b8ff"/>
+<line x1="195" y1="300" x2="400" y2="300" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="335" cy="300" r="6" fill="#73b8ff"/>
+<text x="335" y="343" font-size="23" fill="#73b8ff" font-weight="400" text-anchor="middle">GPIO</text>
+<text x="195" y="166" font-size="21" fill="#b9c6d9" font-weight="400" text-anchor="middle">VDD ≈ 3.3 V</text>
+<line x1="195" y1="180" x2="195" y2="210" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="195" cy="210" r="4" fill="#76dfb0"/>
+<circle cx="195" cy="250" r="4" fill="#76dfb0"/>
+<line x1="195" y1="210" x2="195" y2="250" stroke="#76dfb0" stroke-width="4" stroke-linecap="round"/>
+<text x="45" y="232" font-size="21" fill="#76dfb0" font-weight="400" text-anchor="start">P-MOS 导通</text>
+<line x1="195" y1="250" x2="195" y2="300" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<text x="65" y="467" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">N-MOS 关闭</text>
+<rect x="400" y="285" width="64" height="30" rx="0" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<text x="432" y="270" font-size="22" fill="#ffd17a" font-weight="400" text-anchor="middle">R：1 kΩ</text>
+<line x1="464" y1="300" x2="520" y2="300" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="520" y="277" width="80" height="46" rx="5" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<text x="560" y="308" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="middle">LED</text>
+<text x="530" y="263" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">+</text>
+<text x="582" y="263" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">−</text>
+<line x1="600" y1="300" x2="660" y2="300" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="660" y1="300" x2="660" y2="460" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="660" y1="463" x2="660" y2="475" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="638" y1="475" x2="682" y2="475" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="646" y1="483" x2="674" y2="483" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="654" y1="491" x2="666" y2="491" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="340" y1="300" x2="383" y2="300" stroke="#76dfb0" stroke-width="5" stroke-linecap="round"/>
+<polygon points="383.0,300.0 369.0,293.0 369.0,307.0" fill="#76dfb0"/>
+<line x1="660" y1="347" x2="660" y2="410" stroke="#76dfb0" stroke-width="5" stroke-linecap="round"/>
+<polygon points="660.0,410.0 667.0,396.0 653.0,396.0" fill="#76dfb0"/>
+<text x="25" y="575" font-size="28" fill="#76dfb0" font-weight="700" text-anchor="start">电流从 GPIO 流向外部负载</text>
+<text x="25" y="621" font-size="24" fill="#b9c6d9" font-weight="400" text-anchor="start">VDD → P-MOS → GPIO → R → LED → GND</text>
+</g>
+<g transform="translate(815,145)">
+<rect x="0" y="0" width="750" height="690" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="25" y="47" font-size="30" fill="#c6a5ff" font-weight="700" text-anchor="start">挽 / Sink：GPIO 输出 0</text>
+<rect x="25" y="95" width="310" height="430" rx="9" fill="#132035" stroke="#34445d" stroke-width="2"/>
+<text x="45" y="127" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">芯片内部（简化）</text>
+<circle cx="195" cy="300" r="6" fill="#73b8ff"/>
+<line x1="195" y1="300" x2="660" y2="300" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="335" cy="300" r="6" fill="#73b8ff"/>
+<text x="335" y="343" font-size="23" fill="#73b8ff" font-weight="400" text-anchor="middle">GPIO</text>
+<text x="65" y="183" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">P-MOS 关闭</text>
+<line x1="195" y1="300" x2="195" y2="365" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="195" cy="365" r="4" fill="#76dfb0"/>
+<circle cx="195" cy="415" r="4" fill="#76dfb0"/>
+<line x1="195" y1="365" x2="195" y2="415" stroke="#76dfb0" stroke-width="4" stroke-linecap="round"/>
+<text x="45" y="396" font-size="21" fill="#76dfb0" font-weight="400" text-anchor="start">N-MOS 导通</text>
+<line x1="195" y1="415" x2="195" y2="460" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="195" y1="463" x2="195" y2="475" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="173" y1="475" x2="217" y2="475" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="181" y1="483" x2="209" y2="483" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="189" y1="491" x2="201" y2="491" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="660" y="127" font-size="24" fill="#b9c6d9" font-weight="400" text-anchor="middle">3.3 V</text>
+<line x1="660" y1="140" x2="660" y2="165" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="660" y1="165" x2="660" y2="175" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<rect x="650" y="175" width="20" height="40" rx="0" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<line x1="660" y1="215" x2="660" y2="225" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<text x="455" y="200" font-size="22" fill="#ffd17a" font-weight="400" text-anchor="start">R：1 kΩ</text>
+<line x1="660" y1="225" x2="660" y2="238" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="620" y="238" width="80" height="46" rx="5" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<text x="660" y="269" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="middle">LED</text>
+<text x="712" y="247" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">+</text>
+<text x="712" y="284" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">−</text>
+<line x1="660" y1="284" x2="660" y2="300" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<line x1="530" y1="300" x2="450" y2="300" stroke="#76dfb0" stroke-width="5" stroke-linecap="round"/>
+<polygon points="450.0,300.0 464.0,307.0 464.0,293.0" fill="#76dfb0"/>
+<line x1="195" y1="422" x2="195" y2="452" stroke="#76dfb0" stroke-width="5" stroke-linecap="round"/>
+<polygon points="195.0,452.0 202.0,438.0 188.0,438.0" fill="#76dfb0"/>
+<text x="25" y="575" font-size="28" fill="#76dfb0" font-weight="700" text-anchor="start">电流从外部负载流入 GPIO</text>
+<text x="25" y="621" font-size="24" fill="#b9c6d9" font-weight="400" text-anchor="start">3.3 V → R → LED → GPIO → N-MOS → GND</text>
+</g>
+<text x="45" y="881" font-size="26" fill="#ffd17a" font-weight="400" text-anchor="start">两种接法都能让 LED 发光，但点亮电平相反。右图为对照，不表示要修改当前接线。</text>
+<text x="45" y="919" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">LED 框是标明极性的负载示意；VDD / VSS 为电源 / 地；箭头不是电子运动方向。</text>
+</svg>

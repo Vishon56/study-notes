@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+<title id="title">先过边界门，再查缓存</title><desc id="desc">任意参数不大于0先返回1；否则任意参数大于20改问w(20,20,20)；其余参数均为1到20，才可查表，没缓存时递归计算并写回。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#66829d"/></marker></defs>
+<rect width="1200" height="1000" rx="22" fill="#f5f8fc"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="40" y="56" font-size="32" fill="#152740" font-weight="700" text-anchor="start">P1464 · 01  请求先过两道门，才能拿参数当下标</text>
+<text x="40" y="94" font-size="20" fill="#50637a" font-weight="400" text-anchor="start">顺序很重要：负数与超大输入，不允许直接走到 saved[a][b][c]。</text>
+<rect x="40" y="150" width="710" height="112" rx="14" fill="#edf4ff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="64" y="190" font-size="27" fill="#2765b2" font-weight="700" text-anchor="start">① 任意一个参数 ≤ 0？</text>
+<text x="64" y="235" font-size="23" fill="#152740" font-weight="400" text-anchor="start">a &lt;= 0 || b &lt;= 0 || c &lt;= 0</text>
+<rect x="830" y="150" width="330" height="112" rx="14" fill="#e7f5ef" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="995" y="193" font-size="25" fill="#147d74" font-weight="700" text-anchor="middle">直接返回 1</text>
+<text x="995" y="233" font-size="19" fill="#50637a" font-weight="400" text-anchor="middle">不查表，不继续递归</text>
+<line x1="757" y1="207" x2="822" y2="207" stroke="#66829d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="784" y="192" font-size="18" fill="#50637a" font-weight="400" text-anchor="middle">是</text>
+<rect x="40" y="330" width="710" height="112" rx="14" fill="#edf4ff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="64" y="370" font-size="27" fill="#2765b2" font-weight="700" text-anchor="start">② 任意一个参数 &gt; 20？</text>
+<text x="64" y="415" font-size="23" fill="#152740" font-weight="400" text-anchor="start">a &gt; 20 || b &gt; 20 || c &gt; 20</text>
+<rect x="830" y="330" width="330" height="112" rx="14" fill="#e7f5ef" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="995" y="373" font-size="25" fill="#147d74" font-weight="700" text-anchor="middle">改问 w(20,20,20)</text>
+<text x="995" y="413" font-size="19" fill="#50637a" font-weight="400" text-anchor="middle">整组替换，沿同样流程求值</text>
+<line x1="757" y1="387" x2="822" y2="387" stroke="#66829d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="784" y="372" font-size="18" fill="#50637a" font-weight="400" text-anchor="middle">是</text>
+<rect x="40" y="510" width="710" height="112" rx="14" fill="#edf4ff" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="64" y="550" font-size="27" fill="#2765b2" font-weight="700" text-anchor="start">③ 取对应格子，已有答案吗？</text>
+<text x="64" y="595" font-size="23" fill="#152740" font-weight="400" text-anchor="start">int&amp; memo = saved[a][b][c]</text>
+<rect x="830" y="510" width="330" height="112" rx="14" fill="#e7f5ef" stroke="#d8e2ee" stroke-width="1.5"/>
+<text x="995" y="553" font-size="25" fill="#147d74" font-weight="700" text-anchor="middle">直接返回 memo</text>
+<text x="995" y="593" font-size="19" fill="#50637a" font-weight="400" text-anchor="middle">只读答案，不展开子问题</text>
+<line x1="757" y1="567" x2="822" y2="567" stroke="#66829d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="784" y="552" font-size="18" fill="#50637a" font-weight="400" text-anchor="middle">是</text>
+<line x1="365" y1="270" x2="365" y2="320" stroke="#66829d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="390" y="301" font-size="21" fill="#50637a" font-weight="400" text-anchor="start">否：还要检查上界</text>
+<line x1="365" y1="450" x2="365" y2="500" stroke="#66829d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="390" y="481" font-size="21" fill="#50637a" font-weight="400" text-anchor="start">否：现在三项都在 1～20</text>
+<line x1="365" y1="630" x2="365" y2="680" stroke="#66829d" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="390" y="661" font-size="21" fill="#50637a" font-weight="400" text-anchor="start">否：需要第一次计算</text>
+<rect x="40" y="700" width="1120" height="112" rx="14" fill="#fff6e7" stroke="#ecd5ad" stroke-width="1.5"/>
+<text x="64" y="742" font-size="27" fill="#ac6509" font-weight="700" text-anchor="start">④ 按定义递归求子答案 → 合并 → 写入 memo → 返回 memo</text>
+<text x="64" y="783" font-size="23" fill="#152740" font-weight="400" text-anchor="start">以后遇到同一个 (a,b,c)，第③步就会直接拿到答案。</text>
+<text x="40" y="878" font-size="24" fill="#152740" font-weight="700" text-anchor="start">w(30,-1,0)：第①步返回 1，不能先走第②步。</text>
+<text x="40" y="926" font-size="24" fill="#152740" font-weight="700" text-anchor="start">w(21,1,1)：改问 (20,20,20)，不是只把 21 改为 20。</text>
+</g></svg>

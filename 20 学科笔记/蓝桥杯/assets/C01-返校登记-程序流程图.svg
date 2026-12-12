@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1420" viewBox="0 0 1200 1420">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#526477"/>
+    </marker>
+    <style>
+      .title { font: 700 34px 'Microsoft YaHei', sans-serif; fill: #253041; }
+      .subtitle { font: 18px 'Microsoft YaHei', sans-serif; fill: #5f6d7a; }
+      .node { fill: #fffdf7; stroke: #526477; stroke-width: 3; }
+      .action { fill: #fff5dc; stroke: #b7791f; stroke-width: 3; }
+      .decision { fill: #edf6f2; stroke: #337864; stroke-width: 3; }
+      .text { font: 21px 'Microsoft YaHei', sans-serif; fill: #253041; text-anchor: middle; dominant-baseline: middle; }
+      .code { font: 20px Consolas, monospace; fill: #253041; text-anchor: middle; dominant-baseline: middle; }
+      .edge { fill: none; stroke: #526477; stroke-width: 3; marker-end: url(#arrow); }
+      .label { font: 18px 'Microsoft YaHei', sans-serif; fill: #337864; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1200" height="1420" rx="24" fill="#f7f3e8"/>
+  <text x="600" y="58" class="title" text-anchor="middle">C01 返校登记：程序流程图</text>
+  <text x="600" y="94" class="subtitle" text-anchor="middle">每小时严格遵守：先到达 → 记录登记前峰值 → 最多办理 K 人</text>
+
+  <ellipse cx="600" cy="160" rx="150" ry="48" class="node"/>
+  <text x="600" y="160" class="text">开始</text>
+  <path d="M600 208 V255" class="edge"/>
+
+  <rect x="370" y="260" width="460" height="82" rx="14" class="action"/>
+  <text x="600" y="290" class="code">读入 N、K 和 a[0...N-1]</text>
+  <text x="600" y="321" class="text">waiting = 0，maxQueue = 0</text>
+  <path d="M600 342 V390" class="edge"/>
+
+  <polygon points="600,392 790,482 600,572 410,482" class="decision"/>
+  <text x="600" y="472" class="code">还有下一小时？</text>
+  <text x="600" y="501" class="text">i &lt; N</text>
+
+  <path d="M600 572 V628" class="edge"/>
+  <text x="620" y="608" class="label">是</text>
+
+  <rect x="350" y="635" width="500" height="82" rx="14" class="action"/>
+  <text x="600" y="676" class="code">waiting += a[i]</text>
+  <path d="M600 717 V765" class="edge"/>
+
+  <rect x="300" y="770" width="600" height="86" rx="14" class="action"/>
+  <text x="600" y="801" class="code">maxQueue = max(maxQueue, waiting)</text>
+  <text x="600" y="834" class="text">此刻是办理登记前，才能记录峰值</text>
+  <path d="M600 856 V904" class="edge"/>
+
+  <rect x="300" y="910" width="600" height="86" rx="14" class="action"/>
+  <text x="600" y="941" class="code">waiting = max(0, waiting - K)</text>
+  <text x="600" y="974" class="text">办理最多 K 人，人数不能变成负数</text>
+
+  <path d="M300 953 H220 V482 H398" class="edge"/>
+  <text x="236" y="928" class="code">i++</text>
+
+  <path d="M790 482 H1020 V1080 H808" class="edge"/>
+  <text x="820" y="463" class="label">否</text>
+
+  <rect x="390" y="1040" width="420" height="86" rx="14" class="action"/>
+  <text x="600" y="1070" class="code">输出 maxQueue、waiting</text>
+  <text x="600" y="1103" class="text">最大登记前人数、最后剩余人数</text>
+  <path d="M600 1126 V1182" class="edge"/>
+
+  <ellipse cx="600" cy="1232" rx="150" ry="48" class="node"/>
+  <text x="600" y="1232" class="text">结束</text>
+
+  <rect x="170" y="1320" width="860" height="60" rx="12" fill="#e9e1ce"/>
+  <text x="600" y="1350" class="text">循环不变量：waiting 始终表示“上一小时办理结束后仍在排队的人数”</text>
+</svg>

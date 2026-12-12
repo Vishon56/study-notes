@@ -1,0 +1,371 @@
+{
+  "captured_at": "2026-11-21T14:40:08.420646+08:00",
+  "source": "D:\\STM32\\STM32_Workspace\\key-control-light",
+  "snapshot": "D:\\Obsidian\\my_data\\vishon_document\\20 学科笔记\\STM32\\01 GPIO\\代码\\2026-11-21_按键控制LED\\原稿",
+  "files": [
+    {
+      "path": "compile_flags.txt",
+      "sha256": "ef0a268340560b664925e6d38b1cc03a454c864362f07e48f939257dbfa0c60d"
+    },
+    {
+      "path": "template.uvoptx",
+      "sha256": "96736155767b8293375cf008629ab57fd4f9c0f4f2355ad1196c5d76237adc64"
+    },
+    {
+      "path": "template.uvprojx",
+      "sha256": "c30a867c9262a873985359d6bd231622ec928bfe9124479857753814bb61ea16"
+    },
+    {
+      "path": ".vscode/settings.json",
+      "sha256": "29f3abad8854c128ad623527dee95432758202699fc482688bcb489d07288a9e"
+    },
+    {
+      "path": "Hardware/key.c",
+      "sha256": "f7a3578c3762cffb7d38198dedf4ae0c862eb8627bd84f0604df57856943954a"
+    },
+    {
+      "path": "Hardware/key.h",
+      "sha256": "5e1a90f25194f4f80a7401e46931c9cadf855020a9b8536185dcbfaa48805243"
+    },
+    {
+      "path": "Hardware/led.c",
+      "sha256": "fed9efa759a8deb7a7e5d1446f198d4cca2c5bccd40b3d09ba7dec561f96bea4"
+    },
+    {
+      "path": "Hardware/led.h",
+      "sha256": "56ed9ef6642978dbf2249ebda37844a0f5d349b430aa8d3fee39a1380b81b840"
+    },
+    {
+      "path": "my_lib/button.c",
+      "sha256": "c309224e186d151917420e670241a2032ba360b730ca3960b0d463a7deb102a8"
+    },
+    {
+      "path": "my_lib/button.h",
+      "sha256": "c2b869946962707e3db48248fed7a0e4c8ca5962249f374fb705c4c2058a433c"
+    },
+    {
+      "path": "my_lib/delay.c",
+      "sha256": "d58018a1dd88ff2e14cc7191a3dfea713f56e999138d4a245e0d9c920b8a45a4"
+    },
+    {
+      "path": "my_lib/delay.h",
+      "sha256": "73a58625cdebafe4dcecd7d080b712f0d735f7ce482130bab2dc403a665821d4"
+    },
+    {
+      "path": "my_lib/i2c.c",
+      "sha256": "16856fc3092d5ae3df87290cf98673df0c7ef291164dee86801656ee7c02445f"
+    },
+    {
+      "path": "my_lib/i2c.h",
+      "sha256": "533ceca0f62a11eac8a505f28cca8d654745a70fc0f9cf833e3aa1fcfe764669"
+    },
+    {
+      "path": "my_lib/oled.c",
+      "sha256": "d3d7fbe3c575e3e381486fa7882b4f26ec21d395e0568382d6659c41a971eb22"
+    },
+    {
+      "path": "my_lib/oled.h",
+      "sha256": "58f73a407cbac88f912b622560dcafe41774d430196187f634f9c2680b04b186"
+    },
+    {
+      "path": "my_lib/oled_default_font.h",
+      "sha256": "17782d5f7199bda212a61b8ea6b98a11232d2f30f7c5ba9d891545f0d788d90b"
+    },
+    {
+      "path": "my_lib/oled_font.h",
+      "sha256": "339ae83f7e98e12205f4c3c6d11b3be78eaa632449e53988f7dc030550d49a1e"
+    },
+    {
+      "path": "my_lib/si2c.c",
+      "sha256": "9825231fe82b16311ab801be181650f4af944fb7adf4d3c88d054b3bc595fb53"
+    },
+    {
+      "path": "my_lib/si2c.h",
+      "sha256": "892f5e96a6d7438da691ec27e8ac91a42a37474054ba57ed04c3211014681f01"
+    },
+    {
+      "path": "my_lib/spi.c",
+      "sha256": "fc49a84e62f3c36296efa3328b9020afc350cf9be40738effddc734cc512e029"
+    },
+    {
+      "path": "my_lib/spi.h",
+      "sha256": "c89349d6ed8dc08f44b597af256f0ede36573453cf9fe745c9cd8d700810681d"
+    },
+    {
+      "path": "my_lib/usart.c",
+      "sha256": "5db8c17611f0a0dae6a9e8470b8204131a1950b513b55d117a4662a00e90a3d9"
+    },
+    {
+      "path": "my_lib/usart.h",
+      "sha256": "97f4e81a826cc2375a9285e314568eac0df91a665563a6ae6148236fe283ccfd"
+    },
+    {
+      "path": "startup/startup_stm32f10x_cl.s",
+      "sha256": "d0e863d2db570eecd1871ebbca34657f4ea69debdda98a6bf0a16c1119f6dc82"
+    },
+    {
+      "path": "startup/startup_stm32f10x_hd.s",
+      "sha256": "84f20bc5db69c483b92a2e3c2beb75da2c403ff0bd40f32af39df8463fbae0c7"
+    },
+    {
+      "path": "startup/startup_stm32f10x_hd_vl.s",
+      "sha256": "35f0a45b534d6b593ddb85487f2087c49f29f0903e9a3b5d1ac63d4d8a96dd41"
+    },
+    {
+      "path": "startup/startup_stm32f10x_ld.s",
+      "sha256": "d5633dbf6898aa067f51b2280ac3aa8d21cbeaabc11875ebd8ae952b5ff54a9e"
+    },
+    {
+      "path": "startup/startup_stm32f10x_ld_vl.s",
+      "sha256": "a58d8a6de8548c160d62cd1401d5444e24360315b7062bd8091e5d1d98e93796"
+    },
+    {
+      "path": "startup/startup_stm32f10x_md.s",
+      "sha256": "061dd94cb3b35f2e3b86c18afc48940712c3f183e27b4a0edac37fa5f97d036c"
+    },
+    {
+      "path": "startup/startup_stm32f10x_md_vl.s",
+      "sha256": "c3a1caeff5e4f8fb729766910a99a10de6b2fd921810372a5560a66fe4eb8b48"
+    },
+    {
+      "path": "startup/startup_stm32f10x_xl.s",
+      "sha256": "22e1d4040a957780e2cf27e5adb9a723e2cf1451d8bd92b2304ff29805c31e76"
+    },
+    {
+      "path": "user/main.c",
+      "sha256": "f4ac7dbc3c73baa08e671db975361189734c5383fae1e21b1c1f935d55bf107c"
+    },
+    {
+      "path": "user/stm32f10x_conf.h",
+      "sha256": "8a3dada35c409a0c48ffa29ef1e2b5b286a9e6c76efff735698d623d902b8792"
+    },
+    {
+      "path": "user/stm32f10x_it.c",
+      "sha256": "a5e1cdaffa53e5ca26129c8d51f928adc0074a848a6a9c81455009fae41a56b8"
+    },
+    {
+      "path": "user/stm32f10x_it.h",
+      "sha256": "98bed0697c2fc399f7e9e3e62f17ccbe7b4343a95af16ae595dcab1bfea554a0"
+    },
+    {
+      "path": "user/system_stm32f10x.c",
+      "sha256": "42599b96d5d72942db461dc39bb1fe8817dea894fa1add44dbdf7f58b91f741f"
+    },
+    {
+      "path": "user/system_stm32f10x.h",
+      "sha256": "94c42088cb2e8ee8cce2e4341aa66f83e47e3f05fa93ed8f2da6071205b5cd20"
+    },
+    {
+      "path": "std_periph_driver/inc/cmsis_armcc.h",
+      "sha256": "5bc0d7ed8e36e9bcb868c4042fff350c702eca305df4162fb00384789e35ee1c"
+    },
+    {
+      "path": "std_periph_driver/inc/cmsis_armclang.h",
+      "sha256": "da29dbad3cf27f6c86437af6bd0b302e105210742ad7a602bea51b104f1661c9"
+    },
+    {
+      "path": "std_periph_driver/inc/cmsis_compiler.h",
+      "sha256": "b51963d271c1571ca3463654c76aa7ea50c4eac5d0a2710df10414ac64d9e0f8"
+    },
+    {
+      "path": "std_periph_driver/inc/cmsis_gcc.h",
+      "sha256": "8c16d51f7884a9fc07c5cbe6f2bcd24e5e092ddc519f71d36740c2d2e2ff6a27"
+    },
+    {
+      "path": "std_periph_driver/inc/cmsis_version.h",
+      "sha256": "184c19fd3ee73632edf35a0b4d49cd48be75fbf49e6ccb19d9db05fa83bea4b3"
+    },
+    {
+      "path": "std_periph_driver/inc/core_cm3.h",
+      "sha256": "c9937781259a8897adf514445441c68570087d6a72a558d8a4afe75cdb62dbd2"
+    },
+    {
+      "path": "std_periph_driver/inc/misc.h",
+      "sha256": "97d7414336a55e1fd22c5d1c1d1b7a66583d158732db3bb60c601bd9b62d55e1"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x.h",
+      "sha256": "543c6d47585ec10511f3fecd561c055b9f246c934cc1a10236be19e1f0b23f49"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_adc.h",
+      "sha256": "ed7f95fbbac933195b6f78951c063b20c92ee7a0feaa5b3c35ffb3d1e6827875"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_bkp.h",
+      "sha256": "47c41f16d586f7d4b2097726da0e093a5fb98f2b2535d56b404cc48127bb8109"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_can.h",
+      "sha256": "3229f604e895fd510219a44cc3eca6f7c8c159cab4792579f4225704463d8ebb"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_cec.h",
+      "sha256": "a79a46e2d09d151553e11043a3ae715a7b41be17b356520da7765145eb5da2d2"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_crc.h",
+      "sha256": "c81463fbcc940a6006c39452a102b13c100531a9b5ce2ac42844aa58416bdc30"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_dac.h",
+      "sha256": "d49423ed9a83e1d8a8e1bb7c5f887b179b5270d58c6b14cab73e3e737c890979"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_dbgmcu.h",
+      "sha256": "06584fa1a80d5f6c2885a47b821e886ae80dec3b89f256cab6b82383d04856f3"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_dma.h",
+      "sha256": "18fdcd86938d2b6633df470bb5b8923649bd06a8f2b260e2f80338dd604eb689"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_exti.h",
+      "sha256": "e352d96e5f61c4e1b9281a5bd8fa60f1841d9a5870719fdecf4cfa36a7ebeff3"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_flash.h",
+      "sha256": "425dc48c22762c87e8561e42a4776dc241580c0289bb4132ba2767e4122c0edf"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_fsmc.h",
+      "sha256": "90414e5b578e182719c42153efdb8a4986a2e57cba9167908f6076c3a6605c6e"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_gpio.h",
+      "sha256": "543647ca5547c6db6193ab014936027ecbd0991cd52de66a31a183a42c780e37"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_i2c.h",
+      "sha256": "90218c5ff9f01f805f4a86901ad1662bc5fd0a01fde48db22a472ef4e1a68bc2"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_iwdg.h",
+      "sha256": "022ebb8f10ec94e118d5ec05b2069990b4493821d279e6c2ba34c1e3e8d34f4a"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_pwr.h",
+      "sha256": "eec75ba7931b9f28a09dae57fb6a5644f0d67f8a936b209afc15bd2d354fda8b"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_rcc.h",
+      "sha256": "4d846ea385234266155a52d5701183c57d290d823ddb0e94c0c2d16cc6785c24"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_rtc.h",
+      "sha256": "b4e34936f1f1f22b977faa99e74945571a4aeaa10ec2f705cafae849d994322e"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_sdio.h",
+      "sha256": "8d2c2d7defacded9216399704fdd8dd035f1ca7e1f901238ae88971ce269078d"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_spi.h",
+      "sha256": "63f8394ef649802cc13173e34674e5404b10f3f8981a8ba1b233005ad886f85d"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_tim.h",
+      "sha256": "8c008a1b87fab8be6588ce997e5863ebc6c1e51ceaed682ee57527720c3451ef"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_usart.h",
+      "sha256": "34e41470ab37857162f5db9bb1f1b78be8cedfa3cd0d0e29f133eadbbb40ad93"
+    },
+    {
+      "path": "std_periph_driver/inc/stm32f10x_wwdg.h",
+      "sha256": "8769211b6447aa1762b2216270c6c97662e9b4c99704ff3383b1b89c2152c68c"
+    },
+    {
+      "path": "std_periph_driver/src/misc.c",
+      "sha256": "26f3185c833e194c2935b2e75e3a44088a453be15b5717e4ba73495b3bf8879e"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_adc.c",
+      "sha256": "2e852fd85dfbf72dc32828ac206d4fae0f766e81011226def325f40fc3440ccd"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_bkp.c",
+      "sha256": "14709e2ae4a1059853d186c7c9cc20f87e72e1b71f384af947965b993c472de3"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_can.c",
+      "sha256": "0076401917685412a7249a5c231312dc9895582a3ae7cefe7ed1cf12f910524d"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_cec.c",
+      "sha256": "2809de98d8f6585da209890e84e691af806c1fadf7fffeb46ef1621543758172"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_crc.c",
+      "sha256": "47222eee22b03dae904d6ba3c0d36032050cacbc9510119680dc019e697627d8"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_dac.c",
+      "sha256": "3303a0f7f0a646084ea83fa6687a40760529b789bfd9dc1dbd2c970e3e1e42cf"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_dbgmcu.c",
+      "sha256": "83266150a52023d7f8c638ed44fcfa158af7597018b8b032b519d939ece35100"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_dma.c",
+      "sha256": "9b88c7f4ad6153612295002757c732251e9056e639b0d4aec8b80bcbfaadcf43"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_exti.c",
+      "sha256": "c472b11d2ab7c18c8a06214815ca34895347e55a1eadbd87410263caa0057422"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_flash.c",
+      "sha256": "3892046c3ff99785ad1dcef4d21340d9d3b15a31b8c4a6f1a453508e0b5bf252"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_fsmc.c",
+      "sha256": "9803ed7a3ee09c52477816e85444b5d16df45cb08112c825d29c9b983c5ad087"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_gpio.c",
+      "sha256": "827fc27aeb7160a0e3282a1124fd2430fe00a0fdf1b8184cc3b26dd147c17060"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_i2c.c",
+      "sha256": "2ca22c2c6f463f43a31a6a1db9676f9a3912a4df9da1d323ffa9a2bc7d94a6f6"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_iwdg.c",
+      "sha256": "2aa2682f705408bcda67e173beb55fd71f6facda87fe3794e1f55b21f374c245"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_pwr.c",
+      "sha256": "4a4bff32f84dcd516ba1f4ba18ee2895f8d1f19edebe65c8b3b7d4a00b5eed8d"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_rcc.c",
+      "sha256": "0ddce9581915c2cdb8e76b26f8c65504db6058f984650f7fa6f4e117c617d503"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_rtc.c",
+      "sha256": "4f7444ed6306bfd4711c5942fa1de67f8c3342b9657f46b18552be94317f70b5"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_sdio.c",
+      "sha256": "56d8917ba9190335cd2926356bfd9009c884124005bbcf5a0f355c28629d9fa5"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_spi.c",
+      "sha256": "f68543f864bc2ab35dba984418f7c7294b4be4523db2077d166dca143565e21d"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_tim.c",
+      "sha256": "2a3fc3fbd83a653ecccaed6d39d58ea9f8a0a2febf8550e8ea09d63cf185e600"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_usart.c",
+      "sha256": "796883d0317edebe6abfdb27b823650c22ea23b4a1abf9adc0a2b8cf79527345"
+    },
+    {
+      "path": "std_periph_driver/src/stm32f10x_wwdg.c",
+      "sha256": "4b5c8327544ecc047b6c2344b53bb0df40c6604e584637210669390d9f5db08a"
+    }
+  ]
+}

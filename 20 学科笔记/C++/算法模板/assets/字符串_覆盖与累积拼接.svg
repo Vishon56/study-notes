@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="690" viewBox="0 0 1120 690" role="img" aria-labelledby="title desc">
+<title id="title">字符串拼接：读取会覆盖，+= 才会保留前文</title><desc id="desc">输入两行：WWW 与 LWE。方格表示 string 的正文字符，下标从 0 开始。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#A76815"/></marker></defs>
+<rect width="1120" height="690" rx="18" fill="#F7F3E8"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#253041">
+<text x="30" y="43" font-size="27" fill="#253041" font-weight="700">字符串拼接：读取会覆盖，+= 才会保留前文</text>
+<text x="30" y="76" font-size="17" fill="#596779" font-weight="400">输入两行：WWW 与 LWE。方格表示 string 的正文字符，下标从 0 开始。</text>
+<rect x="28" y="104" width="520" height="502" rx="12" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<rect x="572" y="104" width="520" height="502" rx="12" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="48" y="140" font-size="23" fill="#BB4545" font-weight="700">直接读取同一个串</text>
+<text x="592" y="140" font-size="23" fill="#247653" font-weight="700">临时串接收，总串累积</text>
+<text x="48" y="177" font-size="20" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">getline(cin, status);</text>
+<text x="592" y="177" font-size="20" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">cin &gt;&gt; status;  line += status;</text>
+<text x="48" y="220" font-size="19" fill="#253041" font-weight="400">第 1 次读取后：status</text>
+<g data-row="overwrite_first" data-sequence="W|W|W" data-start="0">
+<text x="104.0" y="238" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">0</text>
+<rect x="80" y="247" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="102.0" y="276" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="152.0" y="238" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">1</text>
+<rect x="128" y="247" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="150.0" y="276" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="200.0" y="238" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">2</text>
+<rect x="176" y="247" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="198.0" y="276" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+</g>
+<text x="592" y="220" font-size="19" fill="#253041" font-weight="400">第 1 次追加后：line</text>
+<g data-row="append_first" data-sequence="W|W|W" data-start="0">
+<text x="648.0" y="238" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">0</text>
+<rect x="624" y="247" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="646.0" y="276" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="696.0" y="238" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">1</text>
+<rect x="672" y="247" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="694.0" y="276" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="744.0" y="238" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">2</text>
+<rect x="720" y="247" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="742.0" y="276" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+</g>
+<path d="M152 310L152 343" stroke="#A76815" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+<path d="M696 310L696 343" stroke="#A76815" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+<text x="48" y="375" font-size="19" fill="#253041" font-weight="400">第 2 次读取后：status</text>
+<g data-row="overwrite_second" data-sequence="L|W|E" data-start="0">
+<text x="104.0" y="393" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">0</text>
+<rect x="80" y="402" width="44" height="44" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="102.0" y="431" font-size="23" fill="#BB4545" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">L</text>
+<text x="152.0" y="393" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">1</text>
+<rect x="128" y="402" width="44" height="44" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="150.0" y="431" font-size="23" fill="#BB4545" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="200.0" y="393" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">2</text>
+<rect x="176" y="402" width="44" height="44" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="198.0" y="431" font-size="23" fill="#BB4545" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">E</text>
+</g>
+<text x="592" y="375" font-size="19" fill="#253041" font-weight="400">第 2 次读取：status = &quot;LWE&quot;</text>
+<text x="592" y="410" font-size="21" fill="#247653" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">line += status;</text>
+<g data-row="append_second" data-sequence="W|W|W|L|W|E" data-start="0">
+<text x="648.0" y="436" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">0</text>
+<rect x="624" y="445" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="646.0" y="474" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="696.0" y="436" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">1</text>
+<rect x="672" y="445" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="694.0" y="474" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="744.0" y="436" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">2</text>
+<rect x="720" y="445" width="44" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="742.0" y="474" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="792.0" y="436" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">3</text>
+<rect x="768" y="445" width="44" height="44" rx="5" fill="#E8F3EA" stroke="#247653" stroke-width="1.4"/>
+<text x="790.0" y="474" font-size="23" fill="#247653" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">L</text>
+<text x="840.0" y="436" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">4</text>
+<rect x="816" y="445" width="44" height="44" rx="5" fill="#E8F3EA" stroke="#247653" stroke-width="1.4"/>
+<text x="838.0" y="474" font-size="23" fill="#247653" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="888.0" y="436" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">5</text>
+<rect x="864" y="445" width="44" height="44" rx="5" fill="#E8F3EA" stroke="#247653" stroke-width="1.4"/>
+<text x="886.0" y="474" font-size="23" fill="#247653" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">E</text>
+</g>
+<text x="48" y="492" font-size="21" fill="#BB4545" font-weight="700">原来的 WWW 被覆盖。</text>
+<text x="48" y="528" font-size="18" fill="#596779" font-weight="400">没有另一个串保存，就只剩最后一段。</text>
+<text x="592" y="528" font-size="18" fill="#247653" font-weight="400">原来的 WWW 保留，新片段追加到末尾。</text>
+<text x="592" y="565" font-size="21" fill="#247653" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace">最终 line = &quot;WWWLWE&quot;</text>
+<text x="32" y="646" font-size="21" fill="#253041" font-weight="700">关键：临时串可以每轮覆盖；总串定义在循环外，每轮执行“总串 += 新片段”。</text>
+</g></svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1060" viewBox="0 0 1600 1060" role="img" aria-labelledby="title desc">
+<title id="title">STM32F103 GPIO 八种常用工作模式</title><desc id="desc">输出四种、数字输入三种，加模拟模式一种；模式名称、信号特征与使用场景。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect x="0" y="0" width="1600" height="1060" rx="0" fill="#0f1724"/>
+<text x="50" y="70" font-size="44" fill="#eef3fb" font-weight="700" text-anchor="start">GPIO 的八种常用工作模式</text>
+<text x="50" y="113" font-size="25" fill="#b9c6d9" font-weight="400" text-anchor="start">以 STM32F103 / RM0008 为准 · 课程截图重绘 + 官方资料核对</text>
+<rect x="40" y="146" width="745" height="67" rx="15" fill="#203651"/>
+<rect x="815" y="146" width="745" height="67" rx="15" fill="#2b2c48"/>
+<text x="65" y="191" font-size="32" fill="#73b8ff" font-weight="700" text-anchor="start">输出：4 种</text>
+<text x="840" y="191" font-size="30" fill="#c6a5ff" font-weight="700" text-anchor="start">数字输入：3 种 + 模拟模式：1 种</text>
+<rect x="40" y="229" width="745" height="161" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="62" y="269" font-size="25" fill="#73b8ff" font-weight="700" text-anchor="start">01</text>
+<text x="118" y="269" font-size="31" fill="#eef3fb" font-weight="700" text-anchor="start">通用推挽输出</text>
+<text x="64" y="306" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">CPU 决定 0 / 1；能主动拉低、拉高</text>
+<text x="64" y="340" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">例：PA7 控制 LED</text>
+<text x="64" y="372" font-size="21" fill="#73b8ff" font-weight="400" text-anchor="start">GPIO_MODE_OUTPUT_PP</text>
+<rect x="40" y="406" width="745" height="161" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="62" y="446" font-size="25" fill="#73b8ff" font-weight="700" text-anchor="start">02</text>
+<text x="118" y="446" font-size="31" fill="#eef3fb" font-weight="700" text-anchor="start">通用开漏输出</text>
+<text x="64" y="483" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">CPU 写 0 拉低；写 1 释放引脚</text>
+<text x="64" y="517" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">获得稳定高电平通常需要上拉</text>
+<text x="64" y="549" font-size="21" fill="#73b8ff" font-weight="400" text-anchor="start">GPIO_MODE_OUTPUT_OD</text>
+<rect x="40" y="583" width="745" height="161" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="62" y="623" font-size="25" fill="#73b8ff" font-weight="700" text-anchor="start">03</text>
+<text x="118" y="623" font-size="31" fill="#eef3fb" font-weight="700" text-anchor="start">复用推挽输出</text>
+<text x="64" y="660" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">输出信号来自片上外设</text>
+<text x="64" y="694" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">例：定时器 PWM、USART 的 TX</text>
+<text x="64" y="726" font-size="21" fill="#73b8ff" font-weight="400" text-anchor="start">GPIO_MODE_AF_PP</text>
+<rect x="40" y="760" width="745" height="161" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="62" y="800" font-size="25" fill="#73b8ff" font-weight="700" text-anchor="start">04</text>
+<text x="118" y="800" font-size="31" fill="#eef3fb" font-weight="700" text-anchor="start">复用开漏输出</text>
+<text x="64" y="837" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">外设控制：拉低或释放</text>
+<text x="64" y="871" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">例：I²C 的 SCL / SDA</text>
+<text x="64" y="903" font-size="21" fill="#73b8ff" font-weight="400" text-anchor="start">GPIO_MODE_AF_OD</text>
+<rect x="815" y="229" width="745" height="161" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="837" y="269" font-size="25" fill="#c6a5ff" font-weight="700" text-anchor="start">05</text>
+<text x="893" y="269" font-size="31" fill="#eef3fb" font-weight="700" text-anchor="start">上拉输入</text>
+<text x="839" y="306" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">无外部驱动时，弱上拉提供默认高电平</text>
+<text x="839" y="340" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">例：PB12 按钮接 GND，按下读 0</text>
+<text x="839" y="372" font-size="21" fill="#c6a5ff" font-weight="400" text-anchor="start">GPIO_MODE_INPUT + GPIO_PULLUP</text>
+<rect x="815" y="406" width="745" height="161" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="837" y="446" font-size="25" fill="#c6a5ff" font-weight="700" text-anchor="start">06</text>
+<text x="893" y="446" font-size="31" fill="#eef3fb" font-weight="700" text-anchor="start">下拉输入</text>
+<text x="839" y="483" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">无外部驱动时，弱下拉提供默认低电平</text>
+<text x="839" y="517" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">例：按钮接 3.3 V，按下读 1</text>
+<text x="839" y="549" font-size="21" fill="#c6a5ff" font-weight="400" text-anchor="start">GPIO_MODE_INPUT + GPIO_PULLDOWN</text>
+<rect x="815" y="583" width="745" height="161" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="837" y="623" font-size="25" fill="#c6a5ff" font-weight="700" text-anchor="start">07</text>
+<text x="893" y="623" font-size="31" fill="#eef3fb" font-weight="700" text-anchor="start">浮空输入</text>
+<text x="839" y="660" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">内部不上拉、不下拉；电平由外部决定</text>
+<text x="839" y="694" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">悬空时读值不可靠，不等于固定 0</text>
+<text x="839" y="726" font-size="21" fill="#c6a5ff" font-weight="400" text-anchor="start">GPIO_MODE_INPUT + GPIO_NOPULL</text>
+<rect x="815" y="760" width="745" height="161" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="837" y="800" font-size="25" fill="#c6a5ff" font-weight="700" text-anchor="start">08</text>
+<text x="893" y="800" font-size="31" fill="#eef3fb" font-weight="700" text-anchor="start">模拟模式</text>
+<text x="839" y="837" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">关闭数字输入缓冲，供模拟通路使用</text>
+<text x="839" y="871" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">例：支持 ADC 功能的引脚采样</text>
+<text x="839" y="903" font-size="21" fill="#c6a5ff" font-weight="400" text-anchor="start">GPIO_MODE_ANALOG</text>
+<text x="50" y="985" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="start">通用 / 复用：谁控制信号？    推挽 / 开漏：怎样驱动电平？    上拉 / 下拉：没有外部驱动时默认读什么？</text>
+<text x="50" y="1023" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">模拟模式单独理解；八种分类不是所有 STM32 系列通用的 HAL 枚举。教学示意，不是实物引脚排列图。</text>
+</svg>

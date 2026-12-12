@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+<title id="title">推挽与开漏的四个输出状态</title><desc id="desc">推挽写一主动拉高、写零主动拉低；开漏写一释放、写零拉低。图中开漏增加外部上拉。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect x="0" y="0" width="1600" height="1050" rx="0" fill="#0f1724"/>
+<text x="45" y="67" font-size="39" fill="#eef3fb" font-weight="700" text-anchor="start">推挽 vs 开漏：写入 0 / 1 后，电路做了什么？</text>
+<text x="45" y="108" font-size="25" fill="#b9c6d9" font-weight="400" text-anchor="start">用互斥的等效开关理解输出级；开漏两图都画有外部上拉 R。</text>
+<g transform="translate(35,140)">
+<rect x="0" y="0" width="750" height="390" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="24" y="43" font-size="31" fill="#73b8ff" font-weight="700" text-anchor="start">推挽：写 1</text>
+<text x="150" y="83" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="middle">VDD ≈ 3.3 V</text>
+<line x1="150" y1="94" x2="150" y2="110" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="110" r="4" fill="#76dfb0"/>
+<circle cx="150" cy="155" r="4" fill="#76dfb0"/>
+<line x1="150" y1="110" x2="150" y2="155" stroke="#76dfb0" stroke-width="4" stroke-linecap="round"/>
+<text x="195" y="139" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">P-MOS</text>
+<line x1="150" y1="155" x2="150" y2="203" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="203" x2="324" y2="203" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="203" r="5" fill="#73b8ff"/>
+<circle cx="324" cy="203" r="7" fill="#73b8ff"/>
+<text x="300" y="233" font-size="22" fill="#73b8ff" font-weight="400" text-anchor="middle">GPIO 引脚</text>
+<line x1="150" y1="203" x2="150" y2="247" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="247" r="4" fill="#b9c6d9"/>
+<circle cx="150" cy="292" r="4" fill="#b9c6d9"/>
+<line x1="150" y1="247" x2="174" y2="283" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="195" y="274" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">N-MOS</text>
+<line x1="150" y1="292" x2="150" y2="323" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="324" x2="150" y2="336" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="128" y1="336" x2="172" y2="336" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="136" y1="344" x2="164" y2="344" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="144" y1="352" x2="156" y2="352" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="375" y="145" font-size="23" fill="#eef3fb" font-weight="700" text-anchor="start">主动拉高，输出高电平</text>
+<text x="375" y="188" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">上管通，下管断</text>
+</g>
+<g transform="translate(815,140)">
+<rect x="0" y="0" width="750" height="390" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="24" y="43" font-size="31" fill="#c6a5ff" font-weight="700" text-anchor="start">开漏：写 1</text>
+<text x="150" y="83" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="middle">VDD ≈ 3.3 V</text>
+<line x1="150" y1="94" x2="150" y2="110" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="110" x2="150" y2="120" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<rect x="140" y="120" width="20" height="33" rx="0" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<line x1="150" y1="153" x2="150" y2="163" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<text x="198" y="142" font-size="22" fill="#ffd17a" font-weight="400" text-anchor="start">外部上拉 R</text>
+<line x1="150" y1="163" x2="150" y2="203" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="203" x2="324" y2="203" stroke="#c6a5ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="203" r="5" fill="#73b8ff"/>
+<circle cx="324" cy="203" r="7" fill="#c6a5ff"/>
+<text x="300" y="233" font-size="22" fill="#c6a5ff" font-weight="400" text-anchor="middle">GPIO 引脚</text>
+<line x1="150" y1="203" x2="150" y2="247" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="247" r="4" fill="#b9c6d9"/>
+<circle cx="150" cy="292" r="4" fill="#b9c6d9"/>
+<line x1="150" y1="247" x2="174" y2="283" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="195" y="274" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">N-MOS</text>
+<line x1="150" y1="292" x2="150" y2="323" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="324" x2="150" y2="336" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="128" y1="336" x2="172" y2="336" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="136" y1="344" x2="164" y2="344" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="144" y1="352" x2="156" y2="352" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="375" y="145" font-size="23" fill="#eef3fb" font-weight="700" text-anchor="start">输出级高阻（N-MOS 断开）</text>
+<text x="375" y="188" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">本图有 R 上拉 → 引脚为高</text>
+<text x="375" y="231" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">P-MOS 始终关闭，不主动拉高</text>
+</g>
+<g transform="translate(35,550)">
+<rect x="0" y="0" width="750" height="390" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="24" y="43" font-size="31" fill="#73b8ff" font-weight="700" text-anchor="start">推挽：写 0</text>
+<text x="150" y="83" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="middle">VDD ≈ 3.3 V</text>
+<line x1="150" y1="94" x2="150" y2="110" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="110" r="4" fill="#b9c6d9"/>
+<circle cx="150" cy="155" r="4" fill="#b9c6d9"/>
+<line x1="150" y1="110" x2="174" y2="146" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="195" y="139" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">P-MOS</text>
+<line x1="150" y1="155" x2="150" y2="203" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="203" x2="324" y2="203" stroke="#73b8ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="203" r="5" fill="#73b8ff"/>
+<circle cx="324" cy="203" r="7" fill="#73b8ff"/>
+<text x="300" y="233" font-size="22" fill="#73b8ff" font-weight="400" text-anchor="middle">GPIO 引脚</text>
+<line x1="150" y1="203" x2="150" y2="247" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="247" r="4" fill="#76dfb0"/>
+<circle cx="150" cy="292" r="4" fill="#76dfb0"/>
+<line x1="150" y1="247" x2="150" y2="292" stroke="#76dfb0" stroke-width="4" stroke-linecap="round"/>
+<text x="195" y="274" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">N-MOS</text>
+<line x1="150" y1="292" x2="150" y2="323" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="324" x2="150" y2="336" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="128" y1="336" x2="172" y2="336" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="136" y1="344" x2="164" y2="344" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="144" y1="352" x2="156" y2="352" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="375" y="145" font-size="23" fill="#eef3fb" font-weight="700" text-anchor="start">主动拉低，输出低电平</text>
+<text x="375" y="188" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">上管断，下管通</text>
+</g>
+<g transform="translate(815,550)">
+<rect x="0" y="0" width="750" height="390" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="24" y="43" font-size="31" fill="#c6a5ff" font-weight="700" text-anchor="start">开漏：写 0</text>
+<text x="150" y="83" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="middle">VDD ≈ 3.3 V</text>
+<line x1="150" y1="94" x2="150" y2="110" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="110" x2="150" y2="120" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<rect x="140" y="120" width="20" height="33" rx="0" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<line x1="150" y1="153" x2="150" y2="163" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<text x="198" y="142" font-size="22" fill="#ffd17a" font-weight="400" text-anchor="start">外部上拉 R</text>
+<line x1="150" y1="163" x2="150" y2="203" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="203" x2="324" y2="203" stroke="#c6a5ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="203" r="5" fill="#73b8ff"/>
+<circle cx="324" cy="203" r="7" fill="#c6a5ff"/>
+<text x="300" y="233" font-size="22" fill="#c6a5ff" font-weight="400" text-anchor="middle">GPIO 引脚</text>
+<line x1="150" y1="203" x2="150" y2="247" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="247" r="4" fill="#76dfb0"/>
+<circle cx="150" cy="292" r="4" fill="#76dfb0"/>
+<line x1="150" y1="247" x2="150" y2="292" stroke="#76dfb0" stroke-width="4" stroke-linecap="round"/>
+<text x="195" y="274" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">N-MOS</text>
+<line x1="150" y1="292" x2="150" y2="323" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="324" x2="150" y2="336" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="128" y1="336" x2="172" y2="336" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="136" y1="344" x2="164" y2="344" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="144" y1="352" x2="156" y2="352" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="375" y="145" font-size="23" fill="#eef3fb" font-weight="700" text-anchor="start">N-MOS 导通，主动拉低</text>
+<text x="375" y="188" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">电流经 R → 下管 → GND</text>
+<text x="375" y="231" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">P-MOS 始终关闭</text>
+</g>
+<text x="45" y="998" font-size="27" fill="#ffd17a" font-weight="400" text-anchor="start">关键：开漏写 1 是“放手”，不是主动供电。外部器件也可把释放的引脚拉低。</text>
+</svg>

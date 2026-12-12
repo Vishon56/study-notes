@@ -1,0 +1,12 @@
+{
+    "C_Cpp.intelliSenseEngine":  "disabled",
+    "stm32cube-ide-clangd.path":  "C:/Users/reng9/AppData/Local/stm32cube/bundles/st-arm-clangd/21.1.0+st.2/bin/starm-clangd.exe",
+    "stm32cube-ide-clangd.arguments":  [
+                                           "--compile-commands-dir=${workspaceFolder}",
+                                           "--background-index"
+                                       ],
+    "editor.tabCompletion":  "on",
+    "cmake.configureOnOpen":  false,
+    "stm32cube-ide-clangd.enableLinting":  true,
+    "task.allowAutomaticTasks":  "on"
+}

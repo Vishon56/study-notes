@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" role="img" aria-labelledby="title desc">
+<title id="title">两个 break：一个停止读入，一个停止模拟</title><desc id="desc">沿用当前 cin 版：先 line += status，再检查 status 是否含 E。输入片段依次是 WWW、LWEWW、LL。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#A76815"/></marker></defs>
+<rect width="1120" height="660" rx="18" fill="#F7F3E8"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#253041">
+<text x="30" y="43" font-size="27" fill="#253041" font-weight="700">两个 break：一个停止读入，一个停止模拟</text>
+<text x="30" y="76" font-size="17" fill="#596779" font-weight="400">沿用当前 cin 版：先 line += status，再检查 status 是否含 E。输入片段依次是 WWW、LWEWW、LL。</text>
+<rect x="28" y="104" width="1064" height="174" rx="12" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="48" y="141" font-size="23" fill="#237494" font-weight="700">① 读入循环：保存含 E 的整个片段，然后 break</text>
+<text x="48" y="180" font-size="21" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">status = &quot;LWEWW&quot;；line += status;</text>
+<text x="48" y="219" font-size="21" fill="#253041" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace">status.find(&#x27;E&#x27;) != string::npos</text>
+<text x="48" y="254" font-size="21" fill="#BB4545" font-weight="400">找到 E → 退出 while；下一个片段 LL 不再读取。</text>
+<text x="32" y="323" font-size="21" fill="#253041" font-weight="700">已保存的 line</text>
+<g data-row="saved_line" data-sequence="W|W|W|L|W|E|W|W" data-start="0">
+<text x="301.0" y="292" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">0</text>
+<rect x="263" y="301" width="72" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="299.0" y="330" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="377.0" y="292" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">1</text>
+<rect x="339" y="301" width="72" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="375.0" y="330" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="453.0" y="292" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">2</text>
+<rect x="415" y="301" width="72" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="451.0" y="330" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="529.0" y="292" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">3</text>
+<rect x="491" y="301" width="72" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="527.0" y="330" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">L</text>
+<text x="605.0" y="292" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">4</text>
+<rect x="567" y="301" width="72" height="44" rx="5" fill="#EAF3F7" stroke="#237494" stroke-width="1.4"/>
+<text x="603.0" y="330" font-size="23" fill="#237494" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="681.0" y="292" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">5</text>
+<rect x="643" y="301" width="72" height="44" rx="5" fill="#FBEDEC" stroke="#BB4545" stroke-width="1.4"/>
+<text x="679.0" y="330" font-size="23" fill="#BB4545" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">E</text>
+<text x="757.0" y="292" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">6</text>
+<rect x="719" y="301" width="72" height="44" rx="5" fill="#EDF0F2" stroke="#7F8893" stroke-width="1.4"/>
+<text x="755.0" y="330" font-size="23" fill="#7F8893" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+<text x="833.0" y="292" font-size="15" fill="#596779" font-weight="400" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">7</text>
+<rect x="795" y="301" width="72" height="44" rx="5" fill="#EDF0F2" stroke="#7F8893" stroke-width="1.4"/>
+<text x="831.0" y="330" font-size="23" fill="#7F8893" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace" text-anchor="middle">W</text>
+</g>
+<text x="263" y="379" font-size="19" fill="#247653" font-weight="400">下标 0～4：正常处理</text>
+<text x="696" y="379" font-size="20" fill="#BB4545" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace">E</text>
+<text x="762" y="379" font-size="19" fill="#596779" font-weight="400">其后不处理</text>
+<path d="M723 395L723 424" stroke="#A76815" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="443" width="1064" height="135" rx="12" fill="#FFFFFF" stroke="#D6CDBE" stroke-width="1.4"/>
+<text x="48" y="482" font-size="23" fill="#BB4545" font-weight="700" font-family="Consolas, Microsoft YaHei, monospace">② 模拟循环：if (line[i] == &#x27;E&#x27;) break;</text>
+<text x="48" y="520" font-size="22" fill="#253041" font-weight="400">只统计 E 前的 WWWLW：己方 4 分，对方 1 分。</text>
+<text x="48" y="556" font-size="20" fill="#596779" font-weight="400">E 后的 WW 已经存在于字符串里，但不会被计分。</text>
+<text x="32" y="620" font-size="21" fill="#253041" font-weight="700">结论：输入循环的 break 不会删除已拼接内容；模拟时还必须在 E 处停下。</text>
+</g></svg>

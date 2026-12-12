@@ -1,0 +1,6 @@
+{
+  "recommendations": [
+    "stmicroelectronics.stm32cube-ide-clangd",
+    "ms-ceintl.vscode-language-pack-zh-hans"
+  ]
+}

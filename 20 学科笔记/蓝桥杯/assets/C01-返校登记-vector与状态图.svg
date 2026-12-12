@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120">
+  <defs>
+    <marker id="arrow2" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#526477"/>
+    </marker>
+    <style>
+      .title { font: 700 34px 'Microsoft YaHei', sans-serif; fill: #253041; }
+      .subtitle { font: 19px 'Microsoft YaHei', sans-serif; fill: #5f6d7a; }
+      .label { font: 700 20px 'Microsoft YaHei', sans-serif; fill: #253041; }
+      .small { font: 17px 'Microsoft YaHei', sans-serif; fill: #526477; }
+      .code { font: 20px Consolas, monospace; fill: #253041; }
+      .cell { fill: #fffdf7; stroke: #526477; stroke-width: 3; }
+      .idx { font: 18px Consolas, monospace; fill: #6f7c87; text-anchor: middle; }
+      .value { font: 700 28px Consolas, monospace; fill: #253041; text-anchor: middle; dominant-baseline: middle; }
+      .head { fill: #e6eef3; stroke: #526477; stroke-width: 2; }
+      .row { fill: #fffdf7; stroke: #9aa7b2; stroke-width: 1.5; }
+      .hot { fill: #fff0cc; }
+      .done { fill: #e8f3ee; }
+      .table { font: 18px Consolas, 'Microsoft YaHei', monospace; fill: #253041; text-anchor: middle; dominant-baseline: middle; }
+      .arrow { fill: none; stroke: #526477; stroke-width: 3; marker-end: url(#arrow2); }
+    </style>
+  </defs>
+  <rect width="1500" height="1120" rx="24" fill="#f7f3e8"/>
+  <text x="750" y="56" class="title" text-anchor="middle">C01 样例：vector 内存布局与状态变化</text>
+  <text x="750" y="92" class="subtitle" text-anchor="middle">输入：N = 5，K = 4，a = {6, 1, 7, 0, 2}</text>
+
+  <text x="110" y="160" class="label">vector&lt;long long&gt; a(5)</text>
+  <text x="110" y="194" class="small">5 个元素在动态存储区中连续排列；下标从 0 开始</text>
+
+  <text x="395" y="242" class="idx">0</text>
+  <text x="535" y="242" class="idx">1</text>
+  <text x="675" y="242" class="idx">2</text>
+  <text x="815" y="242" class="idx">3</text>
+  <text x="955" y="242" class="idx">4</text>
+  <rect x="325" y="260" width="140" height="92" class="cell"/>
+  <rect x="465" y="260" width="140" height="92" class="cell"/>
+  <rect x="605" y="260" width="140" height="92" class="cell"/>
+  <rect x="745" y="260" width="140" height="92" class="cell"/>
+  <rect x="885" y="260" width="140" height="92" class="cell"/>
+  <text x="395" y="307" class="value">6</text>
+  <text x="535" y="307" class="value">1</text>
+  <text x="675" y="307" class="value">7</text>
+  <text x="815" y="307" class="value">0</text>
+  <text x="955" y="307" class="value">2</text>
+  <path d="M110 306 H295" class="arrow"/>
+  <text x="110" y="292" class="code">a.data()</text>
+  <text x="1090" y="286" class="small">每个格保存该小时到达人数</text>
+  <text x="1090" y="320" class="small">没有访问 a[5]，因此不会越界</text>
+
+  <text x="110" y="430" class="label">逐小时状态（办理顺序不能交换）</text>
+
+  <rect x="110" y="460" width="160" height="58" class="head"/>
+  <rect x="270" y="460" width="190" height="58" class="head"/>
+  <rect x="460" y="460" width="220" height="58" class="head"/>
+  <rect x="680" y="460" width="210" height="58" class="head"/>
+  <rect x="890" y="460" width="220" height="58" class="head"/>
+  <rect x="1110" y="460" width="250" height="58" class="head"/>
+  <text x="190" y="489" class="table">小时 i</text>
+  <text x="365" y="489" class="table">上轮剩余</text>
+  <text x="570" y="489" class="table">本小时 a[i]</text>
+  <text x="785" y="489" class="table">登记前</text>
+  <text x="1000" y="489" class="table">历史最大值</text>
+  <text x="1235" y="489" class="table">登记后剩余</text>
+
+  <g>
+    <rect x="110" y="518" width="1250" height="76" class="row"/>
+    <rect x="680" y="518" width="210" height="76" class="hot"/>
+    <rect x="1110" y="518" width="250" height="76" class="done"/>
+    <text x="190" y="556" class="table">0</text><text x="365" y="556" class="table">0</text><text x="570" y="556" class="table">6</text><text x="785" y="556" class="table">0 + 6 = 6</text><text x="1000" y="556" class="table">6</text><text x="1235" y="556" class="table">6 - 4 = 2</text>
+  </g>
+  <g>
+    <rect x="110" y="594" width="1250" height="76" class="row"/>
+    <rect x="680" y="594" width="210" height="76" class="hot"/>
+    <rect x="1110" y="594" width="250" height="76" class="done"/>
+    <text x="190" y="632" class="table">1</text><text x="365" y="632" class="table">2</text><text x="570" y="632" class="table">1</text><text x="785" y="632" class="table">2 + 1 = 3</text><text x="1000" y="632" class="table">6</text><text x="1235" y="632" class="table">max(0,3-4)=0</text>
+  </g>
+  <g>
+    <rect x="110" y="670" width="1250" height="76" class="row"/>
+    <rect x="680" y="670" width="210" height="76" class="hot"/>
+    <rect x="1110" y="670" width="250" height="76" class="done"/>
+    <text x="190" y="708" class="table">2</text><text x="365" y="708" class="table">0</text><text x="570" y="708" class="table">7</text><text x="785" y="708" class="table">0 + 7 = 7</text><text x="1000" y="708" class="table">7</text><text x="1235" y="708" class="table">7 - 4 = 3</text>
+  </g>
+  <g>
+    <rect x="110" y="746" width="1250" height="76" class="row"/>
+    <rect x="680" y="746" width="210" height="76" class="hot"/>
+    <rect x="1110" y="746" width="250" height="76" class="done"/>
+    <text x="190" y="784" class="table">3</text><text x="365" y="784" class="table">3</text><text x="570" y="784" class="table">0</text><text x="785" y="784" class="table">3 + 0 = 3</text><text x="1000" y="784" class="table">7</text><text x="1235" y="784" class="table">max(0,3-4)=0</text>
+  </g>
+  <g>
+    <rect x="110" y="822" width="1250" height="76" class="row"/>
+    <rect x="680" y="822" width="210" height="76" class="hot"/>
+    <rect x="1110" y="822" width="250" height="76" class="done"/>
+    <text x="190" y="860" class="table">4</text><text x="365" y="860" class="table">0</text><text x="570" y="860" class="table">2</text><text x="785" y="860" class="table">0 + 2 = 2</text><text x="1000" y="860" class="table">7</text><text x="1235" y="860" class="table">max(0,2-4)=0</text>
+  </g>
+
+  <rect x="250" y="958" width="1000" height="100" rx="18" fill="#fff0cc" stroke="#b7791f" stroke-width="3"/>
+  <text x="750" y="995" class="label" text-anchor="middle">最终状态</text>
+  <text x="750" y="1034" class="code" text-anchor="middle">maxQueue = 7，waiting = 0，所以输出：7 0</text>
+</svg>

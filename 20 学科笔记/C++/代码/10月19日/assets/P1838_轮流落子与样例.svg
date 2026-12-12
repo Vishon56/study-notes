@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1790" viewBox="0 0 1100 1790" role="img"><title>P1838：样例七步落子</title><desc>初始状态到七步落子的棋盘逻辑值。小a用零，uim用一。最终最右列全部为零。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#566477"/></marker></defs>
+<rect width="1100" height="1790" fill="#F7F3E8"/>
+<text x="35" y="50" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="30" fill="#9B5F11" text-anchor="start" font-weight="700">5237649：0 和 1 按落子顺序轮换</text>
+<text x="35" y="91" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="400">-1 空格   /   0 小 a   /   1 uim；橙框表示本步刚写入的格子。</text>
+<rect x="35" y="126" width="510" height="382" rx="9" fill="#FFFEFA" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="53" y="163" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="24" fill="#253041" text-anchor="start" font-weight="700">初始：九个格子都是 -1</text>
+<text x="53" y="198" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="20" fill="#566477" text-anchor="start" font-weight="400">还没有任何玩家落子</text>
+<rect x="165" y="230" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="0" data-row="0" data-col="0" data-value="-1"/>
+<text x="202" y="278" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="247" y="230" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="0" data-row="0" data-col="1" data-value="-1"/>
+<text x="284" y="278" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="329" y="230" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="0" data-row="0" data-col="2" data-value="-1"/>
+<text x="366" y="278" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="165" y="312" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="0" data-row="1" data-col="0" data-value="-1"/>
+<text x="202" y="360" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="247" y="312" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="0" data-row="1" data-col="1" data-value="-1"/>
+<text x="284" y="360" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="329" y="312" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="0" data-row="1" data-col="2" data-value="-1"/>
+<text x="366" y="360" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="165" y="394" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="0" data-row="2" data-col="0" data-value="-1"/>
+<text x="202" y="442" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="247" y="394" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="0" data-row="2" data-col="1" data-value="-1"/>
+<text x="284" y="442" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="329" y="394" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="0" data-row="2" data-col="2" data-value="-1"/>
+<text x="366" y="442" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="575" y="126" width="510" height="382" rx="9" fill="#FFFEFA" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="593" y="163" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="24" fill="#253041" text-anchor="start" font-weight="700">第 1 步：i = 0，玩家 = 0</text>
+<text x="593" y="198" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">编号 5 → board[1][1] = 0</text>
+<rect x="705" y="230" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="1" data-row="0" data-col="0" data-value="-1"/>
+<text x="742" y="278" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="787" y="230" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="1" data-row="0" data-col="1" data-value="-1"/>
+<text x="824" y="278" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="869" y="230" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="1" data-row="0" data-col="2" data-value="-1"/>
+<text x="906" y="278" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="705" y="312" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="1" data-row="1" data-col="0" data-value="-1"/>
+<text x="742" y="360" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="787" y="312" width="74" height="74" rx="9" fill="#FFF0DF" stroke="#A84B15" stroke-width="3" data-step="1" data-row="1" data-col="1" data-value="0"/>
+<text x="824" y="360" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="869" y="312" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="1" data-row="1" data-col="2" data-value="-1"/>
+<text x="906" y="360" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="705" y="394" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="1" data-row="2" data-col="0" data-value="-1"/>
+<text x="742" y="442" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="787" y="394" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="1" data-row="2" data-col="1" data-value="-1"/>
+<text x="824" y="442" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="869" y="394" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="1" data-row="2" data-col="2" data-value="-1"/>
+<text x="906" y="442" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<text x="593" y="495" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="19" fill="#566477" text-anchor="start" font-weight="400">本步写入 小 a 的 0，其余格子保留。</text>
+<rect x="35" y="531" width="510" height="382" rx="9" fill="#FFFEFA" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="53" y="568" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="24" fill="#253041" text-anchor="start" font-weight="700">第 2 步：i = 1，玩家 = 1</text>
+<text x="53" y="603" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">编号 2 → board[0][1] = 1</text>
+<rect x="165" y="635" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="2" data-row="0" data-col="0" data-value="-1"/>
+<text x="202" y="683" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="247" y="635" width="74" height="74" rx="9" fill="#FFF0DF" stroke="#A84B15" stroke-width="3" data-step="2" data-row="0" data-col="1" data-value="1"/>
+<text x="284" y="683" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="329" y="635" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="2" data-row="0" data-col="2" data-value="-1"/>
+<text x="366" y="683" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="165" y="717" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="2" data-row="1" data-col="0" data-value="-1"/>
+<text x="202" y="765" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="247" y="717" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="2" data-row="1" data-col="1" data-value="0"/>
+<text x="284" y="765" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="329" y="717" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="2" data-row="1" data-col="2" data-value="-1"/>
+<text x="366" y="765" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="165" y="799" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="2" data-row="2" data-col="0" data-value="-1"/>
+<text x="202" y="847" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="247" y="799" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="2" data-row="2" data-col="1" data-value="-1"/>
+<text x="284" y="847" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="329" y="799" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="2" data-row="2" data-col="2" data-value="-1"/>
+<text x="366" y="847" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<text x="53" y="900" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="19" fill="#566477" text-anchor="start" font-weight="400">本步写入 uim 的 1，其余格子保留。</text>
+<rect x="575" y="531" width="510" height="382" rx="9" fill="#FFFEFA" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="593" y="568" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="24" fill="#253041" text-anchor="start" font-weight="700">第 3 步：i = 2，玩家 = 0</text>
+<text x="593" y="603" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">编号 3 → board[0][2] = 0</text>
+<rect x="705" y="635" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="3" data-row="0" data-col="0" data-value="-1"/>
+<text x="742" y="683" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="787" y="635" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="3" data-row="0" data-col="1" data-value="1"/>
+<text x="824" y="683" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="869" y="635" width="74" height="74" rx="9" fill="#FFF0DF" stroke="#A84B15" stroke-width="3" data-step="3" data-row="0" data-col="2" data-value="0"/>
+<text x="906" y="683" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="705" y="717" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="3" data-row="1" data-col="0" data-value="-1"/>
+<text x="742" y="765" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="787" y="717" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="3" data-row="1" data-col="1" data-value="0"/>
+<text x="824" y="765" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="869" y="717" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="3" data-row="1" data-col="2" data-value="-1"/>
+<text x="906" y="765" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="705" y="799" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="3" data-row="2" data-col="0" data-value="-1"/>
+<text x="742" y="847" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="787" y="799" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="3" data-row="2" data-col="1" data-value="-1"/>
+<text x="824" y="847" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="869" y="799" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="3" data-row="2" data-col="2" data-value="-1"/>
+<text x="906" y="847" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<text x="593" y="900" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="19" fill="#566477" text-anchor="start" font-weight="400">本步写入 小 a 的 0，其余格子保留。</text>
+<rect x="35" y="936" width="510" height="382" rx="9" fill="#FFFEFA" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="53" y="973" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="24" fill="#253041" text-anchor="start" font-weight="700">第 4 步：i = 3，玩家 = 1</text>
+<text x="53" y="1008" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">编号 7 → board[2][0] = 1</text>
+<rect x="165" y="1040" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="4" data-row="0" data-col="0" data-value="-1"/>
+<text x="202" y="1088" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="247" y="1040" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="4" data-row="0" data-col="1" data-value="1"/>
+<text x="284" y="1088" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="329" y="1040" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="4" data-row="0" data-col="2" data-value="0"/>
+<text x="366" y="1088" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="165" y="1122" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="4" data-row="1" data-col="0" data-value="-1"/>
+<text x="202" y="1170" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="247" y="1122" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="4" data-row="1" data-col="1" data-value="0"/>
+<text x="284" y="1170" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="329" y="1122" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="4" data-row="1" data-col="2" data-value="-1"/>
+<text x="366" y="1170" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="165" y="1204" width="74" height="74" rx="9" fill="#FFF0DF" stroke="#A84B15" stroke-width="3" data-step="4" data-row="2" data-col="0" data-value="1"/>
+<text x="202" y="1252" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="247" y="1204" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="4" data-row="2" data-col="1" data-value="-1"/>
+<text x="284" y="1252" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="329" y="1204" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="4" data-row="2" data-col="2" data-value="-1"/>
+<text x="366" y="1252" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<text x="53" y="1305" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="19" fill="#566477" text-anchor="start" font-weight="400">本步写入 uim 的 1，其余格子保留。</text>
+<rect x="575" y="936" width="510" height="382" rx="9" fill="#FFFEFA" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="593" y="973" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="24" fill="#253041" text-anchor="start" font-weight="700">第 5 步：i = 4，玩家 = 0</text>
+<text x="593" y="1008" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">编号 6 → board[1][2] = 0</text>
+<rect x="705" y="1040" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="5" data-row="0" data-col="0" data-value="-1"/>
+<text x="742" y="1088" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="787" y="1040" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="5" data-row="0" data-col="1" data-value="1"/>
+<text x="824" y="1088" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="869" y="1040" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="5" data-row="0" data-col="2" data-value="0"/>
+<text x="906" y="1088" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="705" y="1122" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="5" data-row="1" data-col="0" data-value="-1"/>
+<text x="742" y="1170" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="787" y="1122" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="5" data-row="1" data-col="1" data-value="0"/>
+<text x="824" y="1170" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="869" y="1122" width="74" height="74" rx="9" fill="#FFF0DF" stroke="#A84B15" stroke-width="3" data-step="5" data-row="1" data-col="2" data-value="0"/>
+<text x="906" y="1170" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="705" y="1204" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="5" data-row="2" data-col="0" data-value="1"/>
+<text x="742" y="1252" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="787" y="1204" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="5" data-row="2" data-col="1" data-value="-1"/>
+<text x="824" y="1252" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="869" y="1204" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="5" data-row="2" data-col="2" data-value="-1"/>
+<text x="906" y="1252" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<text x="593" y="1305" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="19" fill="#566477" text-anchor="start" font-weight="400">本步写入 小 a 的 0，其余格子保留。</text>
+<rect x="35" y="1341" width="510" height="382" rx="9" fill="#FFFEFA" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="53" y="1378" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="24" fill="#253041" text-anchor="start" font-weight="700">第 6 步：i = 5，玩家 = 1</text>
+<text x="53" y="1413" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">编号 4 → board[1][0] = 1</text>
+<rect x="165" y="1445" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="6" data-row="0" data-col="0" data-value="-1"/>
+<text x="202" y="1493" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="247" y="1445" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="6" data-row="0" data-col="1" data-value="1"/>
+<text x="284" y="1493" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="329" y="1445" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="6" data-row="0" data-col="2" data-value="0"/>
+<text x="366" y="1493" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="165" y="1527" width="74" height="74" rx="9" fill="#FFF0DF" stroke="#A84B15" stroke-width="3" data-step="6" data-row="1" data-col="0" data-value="1"/>
+<text x="202" y="1575" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="247" y="1527" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="6" data-row="1" data-col="1" data-value="0"/>
+<text x="284" y="1575" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="329" y="1527" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="6" data-row="1" data-col="2" data-value="0"/>
+<text x="366" y="1575" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="165" y="1609" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="6" data-row="2" data-col="0" data-value="1"/>
+<text x="202" y="1657" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="247" y="1609" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="6" data-row="2" data-col="1" data-value="-1"/>
+<text x="284" y="1657" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="329" y="1609" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="6" data-row="2" data-col="2" data-value="-1"/>
+<text x="366" y="1657" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<text x="53" y="1710" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="19" fill="#566477" text-anchor="start" font-weight="400">本步写入 uim 的 1，其余格子保留。</text>
+<rect x="575" y="1341" width="510" height="382" rx="9" fill="#FFFEFA" stroke="#8E9AA8" stroke-width="1.5" />
+<text x="593" y="1378" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="24" fill="#253041" text-anchor="start" font-weight="700">第 7 步：i = 6，玩家 = 0</text>
+<text x="593" y="1413" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">编号 9 → board[2][2] = 0</text>
+<rect x="705" y="1445" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="7" data-row="0" data-col="0" data-value="-1"/>
+<text x="742" y="1493" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="787" y="1445" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="7" data-row="0" data-col="1" data-value="1"/>
+<text x="824" y="1493" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="869" y="1445" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="7" data-row="0" data-col="2" data-value="0"/>
+<text x="906" y="1493" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="705" y="1527" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="7" data-row="1" data-col="0" data-value="1"/>
+<text x="742" y="1575" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="787" y="1527" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="7" data-row="1" data-col="1" data-value="0"/>
+<text x="824" y="1575" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="869" y="1527" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="7" data-row="1" data-col="2" data-value="0"/>
+<text x="906" y="1575" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="705" y="1609" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="7" data-row="2" data-col="0" data-value="1"/>
+<text x="742" y="1657" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#1F5B96" text-anchor="middle" font-weight="700">1</text>
+<rect x="787" y="1609" width="74" height="74" rx="9" fill="white" stroke="#8E9AA8" stroke-width="1.5" data-step="7" data-row="2" data-col="1" data-value="-1"/>
+<text x="824" y="1657" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#566477" text-anchor="middle" font-weight="400">-1</text>
+<rect x="869" y="1609" width="74" height="74" rx="9" fill="#FFF0DF" stroke="#A84B15" stroke-width="3" data-step="7" data-row="2" data-col="2" data-value="0"/>
+<text x="906" y="1657" font-family="Consolas,Microsoft YaHei,sans-serif" font-size="32" fill="#A84B15" text-anchor="middle" font-weight="700">0</text>
+<rect x="864" y="1440" width="84" height="248" rx="12" fill="none" stroke="#226846" stroke-width="4"/>
+<text x="593" y="1710" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="20" fill="#226846" text-anchor="start" font-weight="700">最右列：0、0、0 → 小 a 获胜</text>
+<text x="35" y="1771" font-family="Microsoft YaHei,Consolas,sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="400">注意：编号为 2 和 7 的格子都属于 uim，棋盘并不是固定的 0、1 棋盘格。</text>
+</svg>

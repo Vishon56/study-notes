@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1110" viewBox="0 0 1600 1110" role="img" aria-labelledby="title desc">
+<title id="title">GPIO 输入通路：上下拉与施密特触发器</title><desc id="desc">数字输入：外部引脚经带滞回的输入缓冲采样到IDR；弱上拉、弱下拉按配置择一启用或都关闭；保护结构只作概念说明。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect x="0" y="0" width="1600" height="1110" rx="0" fill="#0f1724"/>
+<text x="45" y="66" font-size="42" fill="#eef3fb" font-weight="700" text-anchor="start">GPIO 输入：先确定电压，再读取 0 / 1</text>
+<text x="45" y="109" font-size="25" fill="#b9c6d9" font-weight="400" text-anchor="start">STM32F103 · 输入模式关闭输出驱动；上下拉是弱偏置，外部信号仍可改变电平。</text>
+<rect x="35" y="140" width="940" height="595" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="60" y="181" font-size="29" fill="#73b8ff" font-weight="700" text-anchor="start">数字输入等效通路</text>
+<text x="350" y="223" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="middle">VDD ≈ 3.3 V</text>
+<line x1="350" y1="237" x2="350" y2="250" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<line x1="350" y1="250" x2="350" y2="260" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<rect x="340" y="260" width="20" height="38" rx="0" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<line x1="350" y1="298" x2="350" y2="308" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<text x="402" y="287" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="start">弱上拉</text>
+<line x1="350" y1="308" x2="350" y2="326" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="350" cy="326" r="4" fill="#ffd17a"/>
+<circle cx="350" cy="364" r="4" fill="#ffd17a"/>
+<line x1="350" y1="326" x2="374" y2="355" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<line x1="350" y1="364" x2="350" y2="410" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="402" y="352" font-size="21" fill="#b9c6d9" font-weight="400" text-anchor="start">按配置选通</text>
+<rect x="67" y="386" width="42" height="48" rx="0" fill="#0f1724" stroke="#73b8ff" stroke-width="2"/>
+<text x="89" y="467" font-size="23" fill="#73b8ff" font-weight="400" text-anchor="middle">外部引脚</text>
+<line x1="109" y1="410" x2="548" y2="410" stroke="#73b8ff" stroke-width="5" stroke-linecap="round"/>
+<polygon points="548.0,410.0 534.0,403.0 534.0,417.0" fill="#73b8ff"/>
+<circle cx="350" cy="410" r="7" fill="#73b8ff"/>
+<polygon points="555,350 555,470 675,410" fill="#21344d" stroke="#c6a5ff" stroke-width="3"/>
+<line x1="582" y1="405" x2="597" y2="405" stroke="#c6a5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="597" y1="405" x2="597" y2="387" stroke="#c6a5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="597" y1="387" x2="628" y2="387" stroke="#c6a5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="595" y1="426" x2="620" y2="426" stroke="#c6a5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="620" y1="426" x2="620" y2="408" stroke="#c6a5ff" stroke-width="3" stroke-linecap="round"/>
+<line x1="620" y1="408" x2="643" y2="408" stroke="#c6a5ff" stroke-width="3" stroke-linecap="round"/>
+<text x="610" y="510" font-size="23" fill="#c6a5ff" font-weight="400" text-anchor="middle">施密特触发器</text>
+<line x1="680" y1="410" x2="756" y2="410" stroke="#73b8ff" stroke-width="5" stroke-linecap="round"/>
+<polygon points="756.0,410.0 742.0,403.0 742.0,417.0" fill="#73b8ff"/>
+<rect x="765" y="370" width="170" height="80" rx="8" fill="#21344d" stroke="#73b8ff" stroke-width="2"/>
+<text x="850" y="402" font-size="22" fill="#73b8ff" font-weight="400" text-anchor="middle">输入寄存器</text>
+<text x="850" y="435" font-size="23" fill="#eef3fb" font-weight="700" text-anchor="middle">IDR：0 / 1</text>
+<text x="850" y="484" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="middle">程序读取</text>
+<line x1="350" y1="410" x2="350" y2="454" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="350" cy="454" r="4" fill="#ffd17a"/>
+<circle cx="350" cy="492" r="4" fill="#ffd17a"/>
+<line x1="350" y1="454" x2="374" y2="483" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<line x1="350" y1="492" x2="350" y2="510" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="350" y1="510" x2="350" y2="520" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<rect x="340" y="520" width="20" height="38" rx="0" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<line x1="350" y1="558" x2="350" y2="568" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<text x="402" y="547" font-size="23" fill="#ffd17a" font-weight="400" text-anchor="start">弱下拉</text>
+<line x1="350" y1="568" x2="350" y2="600" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="350" y1="601" x2="350" y2="613" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="328" y1="613" x2="372" y2="613" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="336" y1="621" x2="364" y2="621" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="344" y1="629" x2="356" y2="629" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="402" y="616" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">VSS / GND</text>
+<text x="60" y="683" font-size="23" fill="#76dfb0" font-weight="400" text-anchor="start">两只电阻是可选支路，不表示同时启用；浮空时两个支路均关闭。</text>
+<rect x="1000" y="140" width="565" height="275" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="1025" y="183" font-size="28" fill="#c6a5ff" font-weight="700" text-anchor="start">施密特触发器做什么？</text>
+<text x="1025" y="233" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">按门限把电压判为数字状态</text>
+<text x="1025" y="278" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">上升 / 下降使用不同门限（滞回）</text>
+<text x="1025" y="323" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">减少门限附近的小幅反复翻转</text>
+<text x="1025" y="368" font-size="24" fill="#ffd17a" font-weight="400" text-anchor="start">不是 ADC，也不等于机械消抖</text>
+<rect x="1000" y="435" width="565" height="300" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="1025" y="479" font-size="28" fill="#ffd17a" font-weight="700" text-anchor="start">保护结构做什么？</text>
+<text x="1025" y="527" font-size="23" fill="#eef3fb" font-weight="400" text-anchor="start">抵御规定范围内的静电 / 瞬态冲击</text>
+<text x="1025" y="567" font-size="23" fill="#eef3fb" font-weight="400" text-anchor="start">实际结构随引脚类型不同</text>
+<text x="1025" y="607" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">有保护 ≠ 可以任意接入高电压</text>
+<text x="1025" y="647" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">接 5 V 前必须查具体引脚规格</text>
+<text x="1025" y="687" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">本图不表示晶体管级完整结构</text>
+<rect x="35" y="760" width="1530" height="305" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="60" y="805" font-size="28" fill="#76dfb0" font-weight="700" text-anchor="start">配置后，外部没有有效驱动时：</text>
+<rect x="60" y="830" width="480" height="146" rx="9" fill="#21344d" stroke="#34445d" stroke-width="2"/>
+<text x="80" y="867" font-size="28" fill="#73b8ff" font-weight="700" text-anchor="start">上拉输入</text>
+<text x="80" y="908" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">电阻接 VDD → 默认高</text>
+<text x="80" y="948" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">按钮接地可读 0</text>
+<rect x="565" y="830" width="480" height="146" rx="9" fill="#21344d" stroke="#34445d" stroke-width="2"/>
+<text x="585" y="867" font-size="28" fill="#73b8ff" font-weight="700" text-anchor="start">下拉输入</text>
+<text x="585" y="908" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">电阻接 GND → 默认低</text>
+<text x="585" y="948" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">按钮接 3.3 V 可读 1</text>
+<rect x="1070" y="830" width="480" height="146" rx="9" fill="#21344d" stroke="#34445d" stroke-width="2"/>
+<text x="1090" y="867" font-size="28" fill="#73b8ff" font-weight="700" text-anchor="start">浮空输入</text>
+<text x="1090" y="908" font-size="24" fill="#eef3fb" font-weight="400" text-anchor="start">内部不上拉、不下拉</text>
+<text x="1090" y="948" font-size="23" fill="#b9c6d9" font-weight="400" text-anchor="start">悬空时读值不保证</text>
+<text x="60" y="1027" font-size="25" fill="#ffd17a" font-weight="400" text-anchor="start">PB12 上拉按钮按下：VDD → 弱上拉电阻 → PB12 → 按钮 → GND（电阻限制电流）</text>
+</svg>

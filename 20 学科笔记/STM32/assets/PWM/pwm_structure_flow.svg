@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1320" viewBox="0 0 2400 1320">
+<rect x="0" y="0" width="2400" height="1320" fill="#101722"/>
+<text x="70" y="89.6" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="56" fill="#edf3fb">PWM：从时钟到引脚，再对应配置步骤</text>
+<text x="70" y="167.25" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="35" fill="#b3c5d9">STM32F103 · TIM2_CH1 → PA0 默认映射 · 向上计数 / PWM 模式 1 / 高有效</text>
+<rect x="340" y="225" width="550" height="170" fill="#1c2939"/>
+<text x="615.0" y="287.9" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="44" fill="#75d9ed">PSC 预分频</text>
+<text x="615.0" y="353.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#edf3fb">每 PSC + 1 个时钟加一</text>
+<rect x="980" y="225" width="550" height="170" fill="#1c2939"/>
+<text x="1255.0" y="287.9" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="44" fill="#75d9ed">CNT 计数器</text>
+<text x="1255.0" y="353.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#edf3fb">0 → 1 → … → ARR → 0</text>
+<rect x="1620" y="225" width="550" height="170" fill="#1c2939"/>
+<text x="1895.0" y="287.9" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="44" fill="#75d9ed">ARR 周期上限</text>
+<text x="1895.0" y="353.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#edf3fb">一周期共 ARR + 1 拍</text>
+<text x="70" y="312.95" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="37" fill="#f2bd78">CK_INT</text>
+<line x1="260" y1="310" x2="325" y2="310" stroke="#75d9ed" stroke-width="5"/>
+<line x1="307" y1="298" x2="325" y2="310" stroke="#75d9ed" stroke-width="5"/>
+<line x1="307" y1="322" x2="325" y2="310" stroke="#75d9ed" stroke-width="5"/>
+<line x1="905" y1="310" x2="965" y2="310" stroke="#75d9ed" stroke-width="5"/>
+<line x1="947" y1="298" x2="965" y2="310" stroke="#75d9ed" stroke-width="5"/>
+<line x1="947" y1="322" x2="965" y2="310" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1620" y1="310" x2="1550" y2="310" stroke="#f2bd78" stroke-width="5"/>
+<line x1="1550" y1="310" x2="1550" y2="420" stroke="#f2bd78" stroke-width="5"/>
+<line x1="1550" y1="420" x2="1255" y2="420" stroke="#f2bd78" stroke-width="5"/>
+<line x1="1255" y1="420" x2="1255" y2="395" stroke="#f2bd78" stroke-width="5"/>
+<text x="1580" y="446.2" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="32" fill="#f2bd78">ARR 限定 CNT 的计数周期</text>
+<line x1="1255" y1="395" x2="1255" y2="505" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1255" y1="505" x2="250" y2="505" stroke="#75d9ed" stroke-width="5"/>
+<line x1="250" y1="505" x2="250" y2="555" stroke="#75d9ed" stroke-width="5"/>
+<rect x="70" y="555" width="475" height="165" fill="#1c2939"/>
+<text x="307.5" y="614.75" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="35" fill="#8ad6ab">CNT 与 CCRx 比较</text>
+<text x="307.5" y="680.15" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">CNT &lt; CCR：有效</text>
+<line x1="560" y1="635" x2="645" y2="635" stroke="#75d9ed" stroke-width="5"/>
+<line x1="627" y1="623" x2="645" y2="635" stroke="#75d9ed" stroke-width="5"/>
+<line x1="627" y1="647" x2="645" y2="635" stroke="#75d9ed" stroke-width="5"/>
+<rect x="665" y="555" width="475" height="165" fill="#1c2939"/>
+<text x="902.5" y="614.75" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="35" fill="#8ad6ab">OCxREF 内部信号</text>
+<text x="902.5" y="680.15" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">模式 1 决定有效区间</text>
+<line x1="1155" y1="635" x2="1240" y2="635" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1222" y1="623" x2="1240" y2="635" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1222" y1="647" x2="1240" y2="635" stroke="#75d9ed" stroke-width="5"/>
+<rect x="1260" y="555" width="475" height="165" fill="#1c2939"/>
+<text x="1497.5" y="614.75" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="35" fill="#8ad6ab">极性 / 通道使能</text>
+<text x="1497.5" y="680.15" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">高有效 + CC1E</text>
+<line x1="1750" y1="635" x2="1835" y2="635" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1817" y1="623" x2="1835" y2="635" stroke="#75d9ed" stroke-width="5"/>
+<line x1="1817" y1="647" x2="1835" y2="635" stroke="#75d9ed" stroke-width="5"/>
+<rect x="1855" y="555" width="475" height="165" fill="#1c2939"/>
+<text x="2092.5" y="614.75" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="35" fill="#8ad6ab">GPIO 复用输出</text>
+<text x="2092.5" y="680.15" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="29" fill="#edf3fb">TIM2_CH1 → PA0</text>
+<text x="70" y="790.1" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="36" fill="#b3c5d9">同一 TIM2：共用 PSC / CNT / ARR，各通道分别使用 CCR1～CCR4。</text>
+<rect x="70" y="855" width="720" height="165" fill="#1c2939"/>
+<text x="95" y="912.2" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="42" fill="#f2bd78">① 开时钟</text>
+<text x="95" y="983.0" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#edf3fb">TIM2：APB1；GPIOA：APB2</text>
+<rect x="840" y="855" width="720" height="165" fill="#1c2939"/>
+<text x="865" y="912.2" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="42" fill="#f2bd78">② 配 GPIO</text>
+<text x="865" y="983.0" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#edf3fb">PA0：GPIO_Mode_AF_PP</text>
+<rect x="1610" y="855" width="720" height="165" fill="#1c2939"/>
+<text x="1635" y="912.2" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="42" fill="#f2bd78">③ 选时钟源</text>
+<text x="1635" y="983.0" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#edf3fb">TIM_InternalClockConfig</text>
+<rect x="70" y="1055" width="720" height="165" fill="#1c2939"/>
+<text x="95" y="1112.2" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="42" fill="#f2bd78">④ 配时基</text>
+<text x="95" y="1183.0" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#edf3fb">PSC、ARR、向上计数</text>
+<rect x="840" y="1055" width="720" height="165" fill="#1c2939"/>
+<text x="865" y="1112.2" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="42" fill="#f2bd78">⑤ 配输出比较</text>
+<text x="865" y="1183.0" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#edf3fb">PWM1、CCR1、极性、输出使能</text>
+<rect x="1610" y="1055" width="720" height="165" fill="#1c2939"/>
+<text x="1635" y="1112.2" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="42" fill="#f2bd78">⑥ 装载并启动</text>
+<text x="1635" y="1183.0" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#edf3fb">预装载 → 更新事件 → TIM_Cmd</text>
+<text x="70" y="1285.5" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#b3c5d9">概念重绘 · 先开时钟，完成配置后启动 · 硬件 PWM 不需要 NVIC 中断</text>
+</svg>

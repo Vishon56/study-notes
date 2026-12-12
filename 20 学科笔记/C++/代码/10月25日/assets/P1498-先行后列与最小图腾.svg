@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="810" viewBox="0 0 1280 810" role="img"><title>P1498：先行后列与最小两行四列图腾</title><rect width="1280" height="810" fill="#F7F3E8"/>
+<text x="42" y="53" font-family="Microsoft YaHei,sans-serif" font-size="34" text-anchor="start" fill="#253041" font-weight="700">先选行，再选这一行里的字符</text>
+<text x="42" y="99" font-family="Consolas,Microsoft YaHei" font-size="25" text-anchor="start" fill="#253041" font-weight="400">vector&lt;string&gt; martix(h, string(w, &#x27; &#x27;));</text>
+<text x="42" y="138" font-family="Microsoft YaHei,sans-serif" font-size="22" text-anchor="start" fill="#253041" font-weight="400">外层h行；每行w个字符。martix[x][y]中的x向下、y向右，下标从0开始。</text>
+<text x="88" y="211" font-family="Microsoft YaHei,sans-serif" font-size="24" text-anchor="start" fill="#253041" font-weight="700">最小图腾：h=2，w=4</text>
+<text x="115" y="254" font-family="Microsoft YaHei,sans-serif" font-size="21" text-anchor="start" fill="#253041" font-weight="400">y：列号，向右 →</text>
+<g data-grid="base">
+<text x="157.0" y="292" font-family="Consolas,Microsoft YaHei" font-size="18" text-anchor="middle" fill="#56636C" font-weight="400">y</text>
+<text x="235.0" y="292" font-family="Consolas,Microsoft YaHei" font-size="18" text-anchor="middle" fill="#56636C" font-weight="400">y+1</text>
+<text x="313.0" y="292" font-family="Consolas,Microsoft YaHei" font-size="18" text-anchor="middle" fill="#56636C" font-weight="400">y+2</text>
+<text x="391.0" y="292" font-family="Consolas,Microsoft YaHei" font-size="18" text-anchor="middle" fill="#56636C" font-weight="400">y+3</text>
+<text x="100" y="353.0" font-family="Consolas,Microsoft YaHei" font-size="18" text-anchor="end" fill="#56636C" font-weight="400">x</text>
+<g data-row="0" data-col="0" data-value="space">
+<rect x="118" y="307" width="78" height="78" rx="0" fill="#D6EDDF" stroke="#CBD2D5"/>
+<text x="157.0" y="355.0" font-family="Consolas,Microsoft YaHei" font-size="29" text-anchor="middle" fill="#56636C" font-weight="400">·</text>
+</g>
+<g data-row="0" data-col="1" data-value="slash">
+<rect x="196" y="307" width="78" height="78" rx="0" fill="#D6EDDF" stroke="#CBD2D5"/>
+<text x="235.0" y="355.0" font-family="Consolas,Microsoft YaHei" font-size="29" text-anchor="middle" fill="#253041" font-weight="400">/</text>
+</g>
+<g data-row="0" data-col="2" data-value="backslash">
+<rect x="274" y="307" width="78" height="78" rx="0" fill="#D6EDDF" stroke="#CBD2D5"/>
+<text x="313.0" y="355.0" font-family="Consolas,Microsoft YaHei" font-size="29" text-anchor="middle" fill="#253041" font-weight="400">\</text>
+</g>
+<g data-row="0" data-col="3" data-value="space">
+<rect x="352" y="307" width="78" height="78" rx="0" fill="#D6EDDF" stroke="#CBD2D5"/>
+<text x="391.0" y="355.0" font-family="Consolas,Microsoft YaHei" font-size="29" text-anchor="middle" fill="#56636C" font-weight="400">·</text>
+</g>
+<text x="100" y="431.0" font-family="Consolas,Microsoft YaHei" font-size="18" text-anchor="end" fill="#56636C" font-weight="400">x+1</text>
+<g data-row="1" data-col="0" data-value="slash">
+<rect x="118" y="385" width="78" height="78" rx="0" fill="#DCEBFA" stroke="#CBD2D5"/>
+<text x="157.0" y="433.0" font-family="Consolas,Microsoft YaHei" font-size="29" text-anchor="middle" fill="#253041" font-weight="400">/</text>
+</g>
+<g data-row="1" data-col="1" data-value="underscore">
+<rect x="196" y="385" width="78" height="78" rx="0" fill="#DCEBFA" stroke="#CBD2D5"/>
+<text x="235.0" y="433.0" font-family="Consolas,Microsoft YaHei" font-size="29" text-anchor="middle" fill="#253041" font-weight="400">_</text>
+</g>
+<g data-row="1" data-col="2" data-value="underscore">
+<rect x="274" y="385" width="78" height="78" rx="0" fill="#DCEBFA" stroke="#CBD2D5"/>
+<text x="313.0" y="433.0" font-family="Consolas,Microsoft YaHei" font-size="29" text-anchor="middle" fill="#253041" font-weight="400">_</text>
+</g>
+<g data-row="1" data-col="3" data-value="backslash">
+<rect x="352" y="385" width="78" height="78" rx="0" fill="#DCEBFA" stroke="#CBD2D5"/>
+<text x="391.0" y="433.0" font-family="Consolas,Microsoft YaHei" font-size="29" text-anchor="middle" fill="#253041" font-weight="400">\</text>
+</g>
+</g>
+<text x="118" y="507" font-family="Microsoft YaHei,sans-serif" font-size="19" text-anchor="start" fill="#56636C" font-weight="400">· 是空格的显示记号，程序中不输出圆点。</text>
+<text x="118" y="548" font-family="Microsoft YaHei,sans-serif" font-size="18" text-anchor="start" fill="#56636C" font-weight="400">逻辑网格；不表示所有string连续拼在内存中。</text>
+<rect x="550" y="185" width="686" height="56" rx="9" fill="#D6EDDF" stroke="#CBD2D5"/>
+<text x="570" y="221" font-family="Consolas,Microsoft YaHei" font-size="23" text-anchor="start" fill="#253041" font-weight="400">martix[x][y+1] = &#x27;/&#x27;;</text>
+<rect x="550" y="250" width="686" height="56" rx="9" fill="#D6EDDF" stroke="#CBD2D5"/>
+<text x="570" y="286" font-family="Consolas,Microsoft YaHei" font-size="23" text-anchor="start" fill="#253041" font-weight="400">martix[x][y+2] = &#x27;\\&#x27;;</text>
+<rect x="550" y="315" width="686" height="56" rx="9" fill="#DCEBFA" stroke="#CBD2D5"/>
+<text x="570" y="351" font-family="Consolas,Microsoft YaHei" font-size="23" text-anchor="start" fill="#253041" font-weight="400">martix[x+1][y] = &#x27;/&#x27;;</text>
+<rect x="550" y="380" width="686" height="56" rx="9" fill="#DCEBFA" stroke="#CBD2D5"/>
+<text x="570" y="416" font-family="Consolas,Microsoft YaHei" font-size="23" text-anchor="start" fill="#253041" font-weight="400">martix[x+1][y+1] = &#x27;_&#x27;;</text>
+<rect x="550" y="445" width="686" height="56" rx="9" fill="#DCEBFA" stroke="#CBD2D5"/>
+<text x="570" y="481" font-family="Consolas,Microsoft YaHei" font-size="23" text-anchor="start" fill="#253041" font-weight="400">martix[x+1][y+2] = &#x27;_&#x27;;</text>
+<rect x="550" y="510" width="686" height="56" rx="9" fill="#DCEBFA" stroke="#CBD2D5"/>
+<text x="570" y="546" font-family="Consolas,Microsoft YaHei" font-size="23" text-anchor="start" fill="#253041" font-weight="400">martix[x+1][y+3] = &#x27;\\&#x27;;</text>
+<rect x="42" y="625" width="1194" height="64" rx="10" fill="#F9E6C6" stroke="#CBD2D5"/>
+<text x="64" y="665" font-family="Microsoft YaHei,sans-serif" font-size="23" text-anchor="start" fill="#253041" font-weight="700">arr[1][2]：下标1的行、下标2的列；日常数法是第2行、第3列。</text>
+<text x="42" y="735" font-family="Consolas,Microsoft YaHei" font-size="23" text-anchor="start" fill="#253041" font-weight="400">martix[x+1][y] 向下移动一行；martix[x][y+1] 向右移动一列。</text>
+<text x="42" y="777" font-family="Microsoft YaHei,sans-serif" font-size="20" text-anchor="start" fill="#56636C" font-weight="400">x、y只是变量名；行列含义来自“第一个下标选行，第二个下标选字符”。</text>
+</svg>

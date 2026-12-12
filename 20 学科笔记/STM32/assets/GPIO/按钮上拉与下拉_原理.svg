@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1020" viewBox="0 0 1600 1020" role="img" aria-labelledby="title desc">
+<title id="title">按钮的上拉与下拉输入原理</title><desc id="desc">左侧本次使用PB12内部上拉、常开按钮接GND；右侧为下拉输入对照。松开与按下的读值相反。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect x="0" y="0" width="1600" height="1020" rx="0" fill="#0f1724"/>
+<text x="45" y="67" font-size="42" fill="#eef3fb" font-weight="700" text-anchor="start">按钮输入为什么要上拉 / 下拉？</text>
+<text x="45" y="111" font-size="25" fill="#b9c6d9" font-weight="400" text-anchor="start">给“按钮松开、线路断开”时的输入一个确定电平。图中按钮都处于松开状态。</text>
+<g transform="translate(35,148)">
+<rect x="0" y="0" width="750" height="780" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="25" y="47" font-size="31" fill="#76dfb0" font-weight="700" text-anchor="start">本次接法：PB12 上拉输入</text>
+<text x="180" y="113" font-size="25" fill="#b9c6d9" font-weight="400" text-anchor="middle">3.3 V</text>
+<line x1="180" y1="128" x2="180" y2="174" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="174" x2="180" y2="184" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<rect x="170" y="184" width="20" height="52" rx="0" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<line x1="180" y1="236" x2="180" y2="246" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<text x="225" y="213" font-size="25" fill="#ffd17a" font-weight="400" text-anchor="start">芯片内部弱上拉 R</text>
+<line x1="180" y1="246" x2="180" y2="321" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="180" cy="321" r="6" fill="#76dfb0"/>
+<line x1="180" y1="321" x2="355" y2="321" stroke="#76dfb0" stroke-width="4" stroke-linecap="round"/>
+<rect x="355" y="287" width="250" height="70" rx="9" fill="#21344d" stroke="#76dfb0" stroke-width="2"/>
+<text x="480" y="331" font-size="25" fill="#76dfb0" font-weight="400" text-anchor="middle">PB12 / 数字输入</text>
+<line x1="180" y1="321" x2="180" y2="394" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="180" cy="394" r="4" fill="#76dfb0"/>
+<circle cx="180" cy="466" r="4" fill="#76dfb0"/>
+<line x1="180" y1="394" x2="204" y2="457" stroke="#76dfb0" stroke-width="4" stroke-linecap="round"/>
+<text x="225" y="433" font-size="25" fill="#b9c6d9" font-weight="400" text-anchor="start">常开按钮 → GND</text>
+<line x1="180" y1="466" x2="180" y2="510" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="512" x2="180" y2="524" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="158" y1="524" x2="202" y2="524" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="166" y1="532" x2="194" y2="532" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="174" y1="540" x2="186" y2="540" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="25" y="601" font-size="26" fill="#eef3fb" font-weight="700" text-anchor="start">松开：读 1（上拉提供默认高电平）</text>
+<text x="25" y="646" font-size="26" fill="#eef3fb" font-weight="700" text-anchor="start">按下：读 0（按钮把输入接到地）</text>
+<text x="25" y="705" font-size="22" fill="#76dfb0" font-weight="400" text-anchor="start">HAL_GPIO_ReadPin(GPIOB, GPIO_PIN_12)</text>
+<text x="25" y="745" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">内部 R 为说明原理而画出，不必再接一只外部电阻。</text>
+</g>
+<g transform="translate(815,148)">
+<rect x="0" y="0" width="750" height="780" rx="15" fill="#182438" stroke="#34445d" stroke-width="2"/>
+<text x="25" y="47" font-size="31" fill="#c6a5ff" font-weight="700" text-anchor="start">对照方案：下拉输入</text>
+<text x="180" y="113" font-size="25" fill="#b9c6d9" font-weight="400" text-anchor="middle">3.3 V</text>
+<line x1="180" y1="128" x2="180" y2="174" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="180" cy="174" r="4" fill="#76dfb0"/>
+<circle cx="180" cy="246" r="4" fill="#76dfb0"/>
+<line x1="180" y1="174" x2="204" y2="237" stroke="#76dfb0" stroke-width="4" stroke-linecap="round"/>
+<text x="225" y="213" font-size="25" fill="#b9c6d9" font-weight="400" text-anchor="start">常开按钮</text>
+<line x1="180" y1="246" x2="180" y2="321" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<circle cx="180" cy="321" r="6" fill="#c6a5ff"/>
+<line x1="180" y1="321" x2="355" y2="321" stroke="#c6a5ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="355" y="287" width="250" height="70" rx="9" fill="#21344d" stroke="#c6a5ff" stroke-width="2"/>
+<text x="480" y="331" font-size="25" fill="#c6a5ff" font-weight="400" text-anchor="middle">PB12 / 数字输入</text>
+<line x1="180" y1="321" x2="180" y2="394" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="394" x2="180" y2="404" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<rect x="170" y="404" width="20" height="52" rx="0" fill="#0f1724" stroke="#ffd17a" stroke-width="2"/>
+<line x1="180" y1="456" x2="180" y2="466" stroke="#ffd17a" stroke-width="4" stroke-linecap="round"/>
+<text x="225" y="433" font-size="25" fill="#ffd17a" font-weight="400" text-anchor="start">芯片内部弱下拉 R</text>
+<line x1="180" y1="466" x2="180" y2="510" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="180" y1="512" x2="180" y2="524" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="158" y1="524" x2="202" y2="524" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="166" y1="532" x2="194" y2="532" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<line x1="174" y1="540" x2="186" y2="540" stroke="#b9c6d9" stroke-width="4" stroke-linecap="round"/>
+<text x="25" y="601" font-size="26" fill="#eef3fb" font-weight="700" text-anchor="start">松开：读 0（下拉提供默认低电平）</text>
+<text x="25" y="646" font-size="26" fill="#eef3fb" font-weight="700" text-anchor="start">按下：读 1（按钮把输入接到 3.3 V）</text>
+<text x="25" y="705" font-size="22" fill="#c6a5ff" font-weight="400" text-anchor="start">HAL_GPIO_ReadPin(GPIOB, GPIO_PIN_12)</text>
+<text x="25" y="745" font-size="22" fill="#b9c6d9" font-weight="400" text-anchor="start">内部 R 为说明原理而画出，不必再接一只外部电阻。</text>
+</g>
+<text x="45" y="981" font-size="26" fill="#ffd17a" font-weight="400" text-anchor="start">两幅是不同接法的比较，只选一种；你的 PB12—按钮—GND 接法应配上拉输入。</text>
+</svg>

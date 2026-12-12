@@ -1,0 +1,7 @@
+{
+  "stm32cube-ide-clangd.arguments": [
+    "--compile-commands-dir=${workspaceFolder}",
+    "--background-index"
+  ],
+  "stm32cube-ide-clangd.enableLinting": true
+}

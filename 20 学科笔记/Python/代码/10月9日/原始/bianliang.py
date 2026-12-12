@@ -1,0 +1,4 @@
+zhoulei = "gay"
+print(zhoulei)
+
+

@@ -1,0 +1,416 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1240" viewBox="0 0 1480 1240" role="img"><title>P5461：n=2递归展开与返回</title><desc>四个快照与13次调用按源码的左下、右上、右下顺序展开；返回当前父层后继续下一句，最多三个mercy调用同时活跃。</desc>
+<rect width="1480" height="1240" fill="#F7F3E8"/>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M 0 0 L 8 4 L 0 8" fill="#56636C"/></marker></defs>
+<text x="40" y="53" font-family="Microsoft YaHei, sans-serif" font-size="34" fill="#253041" text-anchor="start" font-weight="bold">递归会走下去，也会一层层回来</text>
+<text x="40" y="95" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#253041" text-anchor="start" font-weight="normal">n = 2，边长4；所有格子初始为1。下图省略始终共用的 square 参数。</text>
+<rect x="40" y="129" width="320" height="317" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="56" y="163" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="bold">① 根调用先清零左上</text>
+<text x="56" y="192" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#56636C" text-anchor="start" font-weight="normal">#1 清零4格后，准备调用#2</text>
+<g data-matrix="root_clear">
+<g data-row="0" data-col="0" data-value="0" data-depth="0">
+<rect x="120" y="232" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="140.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="1" data-value="0" data-depth="0">
+<rect x="160" y="232" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="180.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="2" data-value="1" data-depth="0">
+<rect x="200" y="232" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="220.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="0" data-col="3" data-value="1" data-depth="0">
+<rect x="240" y="232" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="260.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="1" data-col="0" data-value="0" data-depth="0">
+<rect x="120" y="272" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="140.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="1" data-col="1" data-value="0" data-depth="0">
+<rect x="160" y="272" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="180.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="1" data-col="2" data-value="1" data-depth="0">
+<rect x="200" y="272" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="220.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="1" data-col="3" data-value="1" data-depth="0">
+<rect x="240" y="272" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="260.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="0" data-value="1" data-depth="0">
+<rect x="120" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="140.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="1" data-value="1" data-depth="0">
+<rect x="160" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="180.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="2" data-value="1" data-depth="0">
+<rect x="200" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="220.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="3" data-value="1" data-depth="0">
+<rect x="240" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="260.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="0" data-value="1" data-depth="0">
+<rect x="120" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="140.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="1" data-value="1" data-depth="0">
+<rect x="160" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="180.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="2" data-value="1" data-depth="0">
+<rect x="200" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="220.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="3" data-value="1" data-depth="0">
+<rect x="240" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="260.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<text x="140.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">0</text>
+<text x="180.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">1</text>
+<text x="220.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">2</text>
+<text x="260.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">3</text>
+<text x="106" y="258.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">0</text>
+<text x="106" y="298.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">1</text>
+<text x="106" y="338.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">2</text>
+<text x="106" y="378.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">3</text>
+</g>
+<text x="200" y="424" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="middle" font-weight="normal">4个0 / 12个1</text>
+<path d="M 367 290 L 391 290" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="400" y="129" width="320" height="317" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="416" y="163" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="bold">② 左下子树全部返回</text>
+<text x="416" y="192" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#56636C" text-anchor="start" font-weight="normal">#2 清零(2,0)，叶调用#3～#5</text>
+<g data-matrix="left_done">
+<g data-row="0" data-col="0" data-value="0" data-depth="0">
+<rect x="480" y="232" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="500.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="1" data-value="0" data-depth="0">
+<rect x="520" y="232" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="540.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="2" data-value="1" data-depth="0">
+<rect x="560" y="232" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="580.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="0" data-col="3" data-value="1" data-depth="0">
+<rect x="600" y="232" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="620.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="1" data-col="0" data-value="0" data-depth="0">
+<rect x="480" y="272" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="500.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="1" data-col="1" data-value="0" data-depth="0">
+<rect x="520" y="272" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="540.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="1" data-col="2" data-value="1" data-depth="0">
+<rect x="560" y="272" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="580.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="1" data-col="3" data-value="1" data-depth="0">
+<rect x="600" y="272" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="620.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="0" data-value="0" data-depth="0">
+<rect x="480" y="312" width="40" height="40" rx="0" fill="#DCEBFA" stroke="#CAD1D3"/>
+<text x="500.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="2" data-col="1" data-value="1" data-depth="0">
+<rect x="520" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="540.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="2" data-value="1" data-depth="0">
+<rect x="560" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="580.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="3" data-value="1" data-depth="0">
+<rect x="600" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="620.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="0" data-value="1" data-depth="0">
+<rect x="480" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="500.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="1" data-value="1" data-depth="0">
+<rect x="520" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="540.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="2" data-value="1" data-depth="0">
+<rect x="560" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="580.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="3" data-value="1" data-depth="0">
+<rect x="600" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="620.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<text x="500.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">0</text>
+<text x="540.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">1</text>
+<text x="580.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">2</text>
+<text x="620.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">3</text>
+<text x="466" y="258.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">0</text>
+<text x="466" y="298.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">1</text>
+<text x="466" y="338.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">2</text>
+<text x="466" y="378.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">3</text>
+</g>
+<text x="560" y="424" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="middle" font-weight="normal">5个0 / 11个1</text>
+<path d="M 727 290 L 751 290" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="760" y="129" width="320" height="317" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="776" y="163" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="bold">③ 右上子树全部返回</text>
+<text x="776" y="192" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#56636C" text-anchor="start" font-weight="normal">#6 清零(0,2)，叶调用#7～#9</text>
+<g data-matrix="top_done">
+<g data-row="0" data-col="0" data-value="0" data-depth="0">
+<rect x="840" y="232" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="860.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="1" data-value="0" data-depth="0">
+<rect x="880" y="232" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="900.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="2" data-value="0" data-depth="0">
+<rect x="920" y="232" width="40" height="40" rx="0" fill="#F9E6C6" stroke="#CAD1D3"/>
+<text x="940.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="3" data-value="1" data-depth="0">
+<rect x="960" y="232" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="980.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="1" data-col="0" data-value="0" data-depth="0">
+<rect x="840" y="272" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="860.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="1" data-col="1" data-value="0" data-depth="0">
+<rect x="880" y="272" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="900.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="1" data-col="2" data-value="1" data-depth="0">
+<rect x="920" y="272" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="940.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="1" data-col="3" data-value="1" data-depth="0">
+<rect x="960" y="272" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="980.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="0" data-value="0" data-depth="0">
+<rect x="840" y="312" width="40" height="40" rx="0" fill="#DCEBFA" stroke="#CAD1D3"/>
+<text x="860.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="2" data-col="1" data-value="1" data-depth="0">
+<rect x="880" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="900.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="2" data-value="1" data-depth="0">
+<rect x="920" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="940.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="3" data-value="1" data-depth="0">
+<rect x="960" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="980.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="0" data-value="1" data-depth="0">
+<rect x="840" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="860.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="1" data-value="1" data-depth="0">
+<rect x="880" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="900.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="2" data-value="1" data-depth="0">
+<rect x="920" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="940.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="3" data-value="1" data-depth="0">
+<rect x="960" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="980.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<text x="860.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">0</text>
+<text x="900.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">1</text>
+<text x="940.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">2</text>
+<text x="980.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">3</text>
+<text x="826" y="258.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">0</text>
+<text x="826" y="298.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">1</text>
+<text x="826" y="338.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">2</text>
+<text x="826" y="378.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">3</text>
+</g>
+<text x="920" y="424" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="middle" font-weight="normal">6个0 / 10个1</text>
+<path d="M 1087 290 L 1111 290" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1120" y="129" width="320" height="317" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1136" y="163" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="bold">④ 右下返回，得到答案</text>
+<text x="1136" y="192" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#56636C" text-anchor="start" font-weight="normal">#10 清零(2,2)，叶调用#11～#13</text>
+<g data-matrix="all_done">
+<g data-row="0" data-col="0" data-value="0" data-depth="0">
+<rect x="1200" y="232" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="1220.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="1" data-value="0" data-depth="0">
+<rect x="1240" y="232" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="1260.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="2" data-value="0" data-depth="0">
+<rect x="1280" y="232" width="40" height="40" rx="0" fill="#F9E6C6" stroke="#CAD1D3"/>
+<text x="1300.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="0" data-col="3" data-value="1" data-depth="0">
+<rect x="1320" y="232" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1340.0" y="259.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="1" data-col="0" data-value="0" data-depth="0">
+<rect x="1200" y="272" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="1220.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="1" data-col="1" data-value="0" data-depth="0">
+<rect x="1240" y="272" width="40" height="40" rx="0" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="1260.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="1" data-col="2" data-value="1" data-depth="0">
+<rect x="1280" y="272" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1300.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="1" data-col="3" data-value="1" data-depth="0">
+<rect x="1320" y="272" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1340.0" y="299.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="0" data-value="0" data-depth="0">
+<rect x="1200" y="312" width="40" height="40" rx="0" fill="#DCEBFA" stroke="#CAD1D3"/>
+<text x="1220.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="2" data-col="1" data-value="1" data-depth="0">
+<rect x="1240" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1260.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="2" data-col="2" data-value="0" data-depth="0">
+<rect x="1280" y="312" width="40" height="40" rx="0" fill="#E9DFF6" stroke="#CAD1D3"/>
+<text x="1300.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g data-row="2" data-col="3" data-value="1" data-depth="0">
+<rect x="1320" y="312" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1340.0" y="339.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="0" data-value="1" data-depth="0">
+<rect x="1200" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1220.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="1" data-value="1" data-depth="0">
+<rect x="1240" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1260.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="2" data-value="1" data-depth="0">
+<rect x="1280" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1300.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<g data-row="3" data-col="3" data-value="1" data-depth="0">
+<rect x="1320" y="352" width="40" height="40" rx="0" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1340.0" y="379.0" font-family="Consolas, Microsoft YaHei" font-size="22" fill="#253041" text-anchor="middle" font-weight="normal">1</text>
+</g>
+<text x="1220.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">0</text>
+<text x="1260.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">1</text>
+<text x="1300.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">2</text>
+<text x="1340.0" y="219" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="middle" font-weight="normal">3</text>
+<text x="1186" y="258.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">0</text>
+<text x="1186" y="298.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">1</text>
+<text x="1186" y="338.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">2</text>
+<text x="1186" y="378.0" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#56636C" text-anchor="end" font-weight="normal">3</text>
+</g>
+<text x="1280" y="424" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="middle" font-weight="normal">7个0 / 9个1</text>
+<text x="40" y="496" font-family="Microsoft YaHei, sans-serif" font-size="25" fill="#253041" text-anchor="start" font-weight="bold">调用树：编号是进入函数的先后顺序，不是同时存在的调用</text>
+<text x="40" y="529" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#56636C" text-anchor="start" font-weight="normal">每个非叶结点：清零自己的左上块 → 左下 → 右上 → 右下。实线表示调用。</text>
+<path d="M 740 626 L 260 691" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 740 626 L 740 691" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 740 626 L 1220 691" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 260 753 L 110 823" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 260 753 L 260 823" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 260 753 L 410 823" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 740 753 L 590 823" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 740 753 L 740 823" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 740 753 L 890 823" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 1220 753 L 1070 823" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 1220 753 L 1220 823" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 1220 753 L 1370 823" fill="none" stroke="#56636C" stroke-width="2" marker-end="url(#arrow)"/>
+<g data-call="1" data-x="0" data-y="0" data-size="4">
+<rect x="610.0" y="564" width="260" height="62" rx="10" fill="#D6EDDF" stroke="#CAD1D3"/>
+<text x="740" y="588" font-family="Consolas, Microsoft YaHei" font-size="21" fill="#253041" text-anchor="middle" font-weight="bold">#1  (0,0,4)</text>
+<text x="740" y="613" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="normal">清零左上，再递归三块</text>
+</g>
+<g data-call="2" data-x="2" data-y="0" data-size="2">
+<rect x="130.0" y="691" width="260" height="62" rx="10" fill="#DCEBFA" stroke="#CAD1D3"/>
+<text x="260" y="715" font-family="Consolas, Microsoft YaHei" font-size="21" fill="#253041" text-anchor="middle" font-weight="bold">#2  (2,0,2)</text>
+<text x="260" y="740" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="normal">清零左上，再递归三块</text>
+</g>
+<g data-call="3" data-x="3" data-y="0" data-size="1">
+<rect x="43.0" y="823" width="134" height="62" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="110" y="847" font-family="Consolas, Microsoft YaHei" font-size="18" fill="#253041" text-anchor="middle" font-weight="bold">#3  (3,0,1)</text>
+<text x="110" y="872" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#253041" text-anchor="middle" font-weight="normal">return；保留1</text>
+</g>
+<g data-call="4" data-x="2" data-y="1" data-size="1">
+<rect x="193.0" y="823" width="134" height="62" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="260" y="847" font-family="Consolas, Microsoft YaHei" font-size="18" fill="#253041" text-anchor="middle" font-weight="bold">#4  (2,1,1)</text>
+<text x="260" y="872" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#253041" text-anchor="middle" font-weight="normal">return；保留1</text>
+</g>
+<g data-call="5" data-x="3" data-y="1" data-size="1">
+<rect x="343.0" y="823" width="134" height="62" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="410" y="847" font-family="Consolas, Microsoft YaHei" font-size="18" fill="#253041" text-anchor="middle" font-weight="bold">#5  (3,1,1)</text>
+<text x="410" y="872" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#253041" text-anchor="middle" font-weight="normal">return；保留1</text>
+</g>
+<g data-call="6" data-x="0" data-y="2" data-size="2">
+<rect x="610.0" y="691" width="260" height="62" rx="10" fill="#F9E6C6" stroke="#CAD1D3"/>
+<text x="740" y="715" font-family="Consolas, Microsoft YaHei" font-size="21" fill="#253041" text-anchor="middle" font-weight="bold">#6  (0,2,2)</text>
+<text x="740" y="740" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="normal">清零左上，再递归三块</text>
+</g>
+<g data-call="7" data-x="1" data-y="2" data-size="1">
+<rect x="523.0" y="823" width="134" height="62" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="590" y="847" font-family="Consolas, Microsoft YaHei" font-size="18" fill="#253041" text-anchor="middle" font-weight="bold">#7  (1,2,1)</text>
+<text x="590" y="872" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#253041" text-anchor="middle" font-weight="normal">return；保留1</text>
+</g>
+<g data-call="8" data-x="0" data-y="3" data-size="1">
+<rect x="673.0" y="823" width="134" height="62" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="740" y="847" font-family="Consolas, Microsoft YaHei" font-size="18" fill="#253041" text-anchor="middle" font-weight="bold">#8  (0,3,1)</text>
+<text x="740" y="872" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#253041" text-anchor="middle" font-weight="normal">return；保留1</text>
+</g>
+<g data-call="9" data-x="1" data-y="3" data-size="1">
+<rect x="823.0" y="823" width="134" height="62" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="890" y="847" font-family="Consolas, Microsoft YaHei" font-size="18" fill="#253041" text-anchor="middle" font-weight="bold">#9  (1,3,1)</text>
+<text x="890" y="872" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#253041" text-anchor="middle" font-weight="normal">return；保留1</text>
+</g>
+<g data-call="10" data-x="2" data-y="2" data-size="2">
+<rect x="1090.0" y="691" width="260" height="62" rx="10" fill="#E9DFF6" stroke="#CAD1D3"/>
+<text x="1220" y="715" font-family="Consolas, Microsoft YaHei" font-size="21" fill="#253041" text-anchor="middle" font-weight="bold">#10  (2,2,2)</text>
+<text x="1220" y="740" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#253041" text-anchor="middle" font-weight="normal">清零左上，再递归三块</text>
+</g>
+<g data-call="11" data-x="3" data-y="2" data-size="1">
+<rect x="1003.0" y="823" width="134" height="62" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1070" y="847" font-family="Consolas, Microsoft YaHei" font-size="18" fill="#253041" text-anchor="middle" font-weight="bold">#11  (3,2,1)</text>
+<text x="1070" y="872" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#253041" text-anchor="middle" font-weight="normal">return；保留1</text>
+</g>
+<g data-call="12" data-x="2" data-y="3" data-size="1">
+<rect x="1153.0" y="823" width="134" height="62" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1220" y="847" font-family="Consolas, Microsoft YaHei" font-size="18" fill="#253041" text-anchor="middle" font-weight="bold">#12  (2,3,1)</text>
+<text x="1220" y="872" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#253041" text-anchor="middle" font-weight="normal">return；保留1</text>
+</g>
+<g data-call="13" data-x="3" data-y="3" data-size="1">
+<rect x="1303.0" y="823" width="134" height="62" rx="10" fill="#FFFFFF" stroke="#CAD1D3"/>
+<text x="1370" y="847" font-family="Consolas, Microsoft YaHei" font-size="18" fill="#253041" text-anchor="middle" font-weight="bold">#13  (3,3,1)</text>
+<text x="1370" y="872" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#253041" text-anchor="middle" font-weight="normal">return；保留1</text>
+</g>
+<text x="740" y="923" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#253041" text-anchor="middle" font-weight="normal">9个叶调用都只return，不改值；清零动作只出现在4个非叶调用中。</text>
+<rect x="40" y="956" width="440" height="131" rx="10" fill="#DCEBFA" stroke="#CAD1D3"/>
+<text x="58" y="989" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#253041" text-anchor="start" font-weight="bold">① #3 return → #2</text>
+<text x="58" y="1029" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="start" font-weight="normal">回到(2,0,2)，接着进入#4。</text>
+<text x="58" y="1063" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#56636C" text-anchor="start" font-weight="normal">父层仍是x=2、y=0、half=1。</text>
+<rect x="520" y="956" width="440" height="131" rx="10" fill="#F9E6C6" stroke="#CAD1D3"/>
+<text x="538" y="989" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#253041" text-anchor="start" font-weight="bold">② #5 return → #2 → #1</text>
+<text x="538" y="1029" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="start" font-weight="normal">#2已没有下一句，回到根#1。</text>
+<text x="538" y="1063" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#56636C" text-anchor="start" font-weight="normal">根接着调用右上#6；不是重新开始。</text>
+<rect x="1000" y="956" width="440" height="131" rx="10" fill="#E9DFF6" stroke="#CAD1D3"/>
+<text x="1018" y="989" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#253041" text-anchor="start" font-weight="bold">③ #13 → #10 → #1 → main</text>
+<text x="1018" y="1029" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="start" font-weight="normal">右下最后一个叶调用结束，逐层退出。</text>
+<text x="1018" y="1063" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#56636C" text-anchor="start" font-weight="normal">main继续输出同一张矩阵。</text>
+<rect x="40" y="1117" width="1400" height="85" rx="10" fill="#FFF7DF" stroke="#D6BC7C"/>
+<text x="62" y="1150" font-family="Consolas, Microsoft YaHei" font-size="23" fill="#253041" text-anchor="start" font-weight="normal">进入#3时的活跃栈：#1 (0,0,4) → #2 (2,0,2) → #3 (3,0,1)</text>
+<text x="62" y="1183" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#253041" text-anchor="start" font-weight="normal">最多同时3层mercy；13是整次运行累计调用数。每层坐标独立，square引用同一张矩阵。</text>
+</svg>

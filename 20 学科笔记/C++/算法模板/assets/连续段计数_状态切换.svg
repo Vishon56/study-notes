@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img"><title>连续段计数：两个状态与四种转移</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#496879"/></marker></defs>
+<rect width="1000" height="650" rx="18" fill="#F7F3E8"/>
+<text x="40" y="52" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#253041" text-anchor="start" font-weight="700">连续段计数：先看旧状态，再留下新状态</text>
+<text x="40" y="92" font-family="Consolas, Microsoft YaHei, monospace" font-size="21" fill="#253041" text-anchor="start" font-weight="400">对应代码：bool inWord = false;  // 每行开始时初始化一次</text>
+<rect x="70" y="260" width="350" height="150" rx="12" fill="#E5EBED" stroke="#9FAAAE" stroke-width="2"/>
+<rect x="580" y="260" width="350" height="150" rx="12" fill="#DFEFE4" stroke="#608975" stroke-width="2"/>
+<text x="245" y="310" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#253041" text-anchor="middle" font-weight="700">单词外</text>
+<text x="245" y="353" font-family="Consolas, Microsoft YaHei, monospace" font-size="25" fill="#253041" text-anchor="middle" font-weight="400">inWord = false</text>
+<text x="245" y="386" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="middle" font-weight="400">尚未开始，或已被非字母打断</text>
+<text x="755" y="310" font-family="Microsoft YaHei, sans-serif" font-size="30" fill="#253041" text-anchor="middle" font-weight="700">单词内</text>
+<text x="755" y="353" font-family="Consolas, Microsoft YaHei, monospace" font-size="25" fill="#253041" text-anchor="middle" font-weight="400">inWord = true</text>
+<text x="755" y="386" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="middle" font-weight="400">已经开始，尚未遇到非字母</text>
+<path d="M150 260 C70 145 400 145 330 260" fill="none" stroke="#496879" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="245" y="133" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#253041" text-anchor="middle" font-weight="400">遇到非字母：保持 false，不计数</text>
+<path d="M660 260 C580 145 910 145 840 260" fill="none" stroke="#496879" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="755" y="133" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#253041" text-anchor="middle" font-weight="400">遇到字母：保持 true，不计数</text>
+<path d="M420 310 C475 220 525 220 580 310" fill="none" stroke="#496879" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="500" y="194" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#253041" text-anchor="middle" font-weight="700">遇到字母</text>
+<text x="500" y="223" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#253041" text-anchor="middle" font-weight="400">cnt++，再设 true</text>
+<path d="M580 370 C530 465 470 465 420 370" fill="none" stroke="#496879" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="500" y="490" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="middle" font-weight="400">遇到非字母：设 false，不计数</text>
+<rect x="40" y="540" width="920" height="76" rx="12" fill="#FFF7DB" stroke="#C69C49" stroke-width="2"/>
+<text x="60" y="570" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#253041" text-anchor="start" font-weight="700">只有“段外 → 段内”这一次转换会加1。</text>
+<text x="60" y="601" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#253041" text-anchor="start" font-weight="400">if 读取旧状态；赋值语句把处理结果保留给下一轮。</text>
+</svg>
